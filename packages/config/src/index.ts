@@ -4,8 +4,14 @@ import generalPractitionerData from './data-services/49-general-practitioner-dat
 import mentalHealthCareInformation from './data-services/50-mental-health-care-information.json' with { type: 'json' };
 import documentsPdfa from './data-services/51-documents-pdfa.json' with { type: 'json' };
 import longTermHealthcare from './data-services/61-long-term-healthcare-information.json' with { type: 'json' };
-import vaccinationImmunization from './data-services/63-vaccination-immunization.json' with { type: 'json' };
-import healthCategoriesConfig from './health-categories.json' with { type: 'json' };
+import vaccinationImmunization from './data-services/66-vaccination-immunization.json' with { type: 'json' };
+import imageAvailability from './data-services/9000002-image-availability.json' with { type: 'json' };
+import {
+    healthCategoriesConfig,
+    LiteralHealthCategory,
+    LiteralMainHealthCategory,
+    LiteralSubHealthCategory,
+} from './health-categories.js';
 
 const dataServicesConfig = {
     commonClinicalDataset,
@@ -14,13 +20,20 @@ const dataServicesConfig = {
     vaccinationImmunization,
     longTermHealthcare,
     mentalHealthCareInformation,
+    imageAvailability,
 };
 
 export { dataServicesConfig, healthCategoriesConfig };
 
-export type MainHealthCategoryConfig = (typeof healthCategoriesConfig)[number];
-export type HealthCategoryConfig = MainHealthCategoryConfig['categories'][number];
-export type SubHealthCategoryConfig = HealthCategoryConfig['subcategories'][number];
-
 export type DataServiceConfig = (typeof dataServicesConfig)[keyof typeof dataServicesConfig];
 export type DataServiceEndpointConfig = DataServiceConfig['endpoints'][number];
+
+export type {
+    HealthCategoryConfig,
+    MainHealthCategoryConfig,
+    SubHealthCategoryConfig,
+} from './health-categories.js';
+
+export type MainHealthCategoryId = LiteralMainHealthCategory['id'];
+export type HealthCategoryId = LiteralHealthCategory['id'];
+export type SubHealthCategoryId = LiteralSubHealthCategory['id'];

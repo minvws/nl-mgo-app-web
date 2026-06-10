@@ -4,14 +4,6 @@
         {
             "children": [
                 {
-                    "id": "r3.zib_family_situation.performer",
-                    "label": "Auteur",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
-                },
-                {
                     "id": "r3.zib_family_situation.effective_date_time",
                     "label": "Datum",
                     "type": "SINGLE_VALUE",
@@ -32,10 +24,14 @@
                 {
                     "id": "r3.zib_family_situation.children",
                     "label": "Kinderen",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                },
+                {
+                    "id": "r3.zib_family_situation.component",
+                    "label": "Onderliggende metingen",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_family_situation.subject",
@@ -51,6 +47,12 @@
                     "value": {
                         "display": "Beide inwonende kinderen zijn zeer zelfstandig."
                     }
+                },
+                {
+                    "id": "r3.zib_family_situation.performer",
+                    "label": "Zorgverlener",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         }

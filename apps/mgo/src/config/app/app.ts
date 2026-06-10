@@ -3,12 +3,14 @@ import { SetRequired } from 'type-fest';
 
 interface RawAppConfig {
     enable_debug_logging?: boolean;
+    enable_debug_mode?: boolean;
     enable_missing_translation_errors?: boolean;
     load_url: string;
     dva_url: string;
     pft_url: string;
     organizations_url: string;
     data_service_endpoints_url: string;
+    data_service_auth_organization_ids?: string[];
 }
 type ConfigKey = keyof RawAppConfig;
 type TypeAsString<T> = T extends string ? 'string' : T extends boolean ? 'boolean' : never;
@@ -31,6 +33,18 @@ function getValue<K extends ConfigKey>(
     return value as AppConfig[K];
 }
 
+function getStringArrayValue<K extends ConfigKey>(
+    config: RawAppConfig,
+    key: K,
+    defaultValue: AppConfig[K]
+): AppConfig[K] {
+    const value = config[key] ?? defaultValue;
+    if (!Array.isArray(value) || value.some((x) => typeof x !== 'string')) {
+        throw new Error(`Config setting ${key} must be an array of strings.`);
+    }
+    return value as AppConfig[K];
+}
+
 const readConfig = (): Readonly<AppConfig> => {
     const config = (window as any).config as RawAppConfig | undefined; // eslint-disable-line @typescript-eslint/no-explicit-any
 
@@ -40,6 +54,7 @@ const readConfig = (): Readonly<AppConfig> => {
 
     return Object.freeze({
         enable_debug_logging: getValue(config, 'enable_debug_logging', 'boolean', false),
+        enable_debug_mode: getValue(config, 'enable_debug_mode', 'boolean', false),
         enable_missing_translation_errors: getValue(
             config,
             'enable_missing_translation_errors',
@@ -51,6 +66,11 @@ const readConfig = (): Readonly<AppConfig> => {
         pft_url: getValue(config, 'pft_url', 'string'),
         organizations_url: getValue(config, 'organizations_url', 'string'),
         data_service_endpoints_url: getValue(config, 'data_service_endpoints_url', 'string'),
+        data_service_auth_organization_ids: getStringArrayValue(
+            config,
+            'data_service_auth_organization_ids',
+            []
+        ),
     });
 };
 

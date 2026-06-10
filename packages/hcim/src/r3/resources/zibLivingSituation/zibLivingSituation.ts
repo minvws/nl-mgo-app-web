@@ -3,6 +3,8 @@ import { parse } from '@minvws/mgo-hcim-parse';
 import { generateUiSchema } from '@minvws/mgo-hcim-ui';
 import { type ResourceConfig } from '../../../resourceTypes.js';
 import { parseNlCoreObservationBase } from '../nlCoreObservation/nlCoreObservation.js';
+import { card } from './card.js';
+import { summary } from './summary.js';
 
 const profile = 'http://nictiz.nl/fhir/StructureDefinition/zib-LivingSituation'; // NOSONAR
 
@@ -42,4 +44,6 @@ export const zibLivingSituation = {
     profile,
     parse: parseZibLivingSituation,
     uiSchema: generateUiSchema,
+    summary,
+    card,
 } satisfies ResourceConfig<'R3', Observation, ZibLivingSituation>;

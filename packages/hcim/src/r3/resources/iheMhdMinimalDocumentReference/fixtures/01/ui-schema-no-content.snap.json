@@ -14,26 +14,20 @@
                 {
                     "id": "r3.ihe_mhd_minimal_document_reference.security_label",
                     "label": "Beveiligingslabel",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.ihe_mhd_minimal_document_reference.class",
                     "label": "Categorie",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.ihe_mhd_minimal_document_reference.relates_to",
                     "label": "Gerelateerd aan",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.ihe_mhd_minimal_document_reference.identifier",
@@ -59,10 +53,8 @@
                 {
                     "id": "r3.ihe_mhd_minimal_document_reference.content",
                     "label": "Inhoud",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.ihe_mhd_minimal_document_reference.subject",
@@ -110,34 +102,26 @@
                 {
                     "id": "r3.ihe_mhd_minimal_document_reference.context.practice_setting",
                     "label": "Aanvullende details",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.ihe_mhd_minimal_document_reference.context.facility_type",
                     "label": "Faciliteit",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.ihe_mhd_minimal_document_reference.context.source_patient_info",
                     "label": "Patiënt informatie",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.ihe_mhd_minimal_document_reference.context.period",
                     "label": "Periode",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         }

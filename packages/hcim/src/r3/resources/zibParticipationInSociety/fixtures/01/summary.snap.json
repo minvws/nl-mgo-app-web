@@ -1,0 +1,73 @@
+{
+    "id": "r3.zib_participation_in_society",
+    "label": "Meedoen in samenleving",
+    "children": [
+        {
+            "children": [
+                {
+                    "id": "r3.zib_participation_in_society.component.work_situation.value_string",
+                    "label": "Werk",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "ICT-er"
+                    }
+                },
+                {
+                    "id": "r3.zib_participation_in_society.component.social_network.value_string",
+                    "label": "Mensen om je heen",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "Heeft veel aanloop van buren"
+                    }
+                },
+                {
+                    "id": "r3.zib_participation_in_society.component.hobby.value_string",
+                    "label": "Vrijetijdsbesteding",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "Nordic walking"
+                    }
+                },
+                {
+                    "id": "r3.zib_participation_in_society.comment",
+                    "label": "Toelichting",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "Bezoekt activiteitencentrum 2 maal per week."
+                    }
+                }
+            ]
+        },
+        {
+            "id": "summary.group_recorded_by",
+            "label": "Vastgelegd door",
+            "children": [
+                {
+                    "id": "fhir.x.performer",
+                    "label": "Zorgverlener",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                },
+                {
+                    "id": "summary.organization",
+                    "label": "Zorgaanbieder",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                }
+            ]
+        },
+        {
+            "id": "Opties",
+            "label": "Opties",
+            "excludeFromPrint": true,
+            "children": [
+                {
+                    "id": "summary.show_details",
+                    "type": "REFERENCE_LINK",
+                    "label": "Bekijk alle gegevens",
+                    "reference": "Observation/zib-participationinsociety-01"
+                }
+            ]
+        }
+    ]
+}

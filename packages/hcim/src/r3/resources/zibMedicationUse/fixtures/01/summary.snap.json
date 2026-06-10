@@ -3,7 +3,6 @@
     "label": "Paracetamol tablet 500mg",
     "children": [
         {
-            "id": "summary.r3.zib_medication_use.default",
             "children": [
                 {
                     "id": "summary.r3.zib_instructions_for_use.text",
@@ -68,10 +67,8 @@
                 {
                     "id": "r3.zib_medication_use.effective_period",
                     "label": "Einddatum",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         },
@@ -90,10 +87,8 @@
                 {
                     "id": "summary.organization",
                     "label": "Zorgaanbieder",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         },
@@ -103,9 +98,9 @@
             "excludeFromPrint": true,
             "children": [
                 {
-                    "id": "summary.r3.zib_medication_use.show_details",
+                    "id": "summary.show_details",
                     "type": "REFERENCE_LINK",
-                    "label": "Bekijk alle medicijngegevens",
+                    "label": "Bekijk alle gegevens",
                     "reference": "MedicationStatement/zib-medicationuse-01"
                 }
             ]

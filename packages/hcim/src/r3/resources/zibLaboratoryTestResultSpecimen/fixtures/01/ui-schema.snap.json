@@ -6,10 +6,8 @@
                 {
                     "id": "r3.zib_laboratory_test_result_specimen.received_time",
                     "label": "Aanname datum tijd",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_laboratory_test_result_specimen.subject",
@@ -21,10 +19,8 @@
                 {
                     "id": "r3.zib_laboratory_test_result_specimen.parent",
                     "label": "Monster",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_laboratory_test_result_specimen.type",
@@ -51,10 +47,8 @@
                 {
                     "id": "r3.zib_laboratory_test_result_specimen.note",
                     "label": "Toelichting",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         },
@@ -73,34 +67,26 @@
                 {
                     "id": "r3.zib_laboratory_test_result_specimen.collection.method",
                     "label": "Afnameprocedure",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_laboratory_test_result_specimen.collection.body_site.morphology",
                     "label": "Morfologie",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_laboratory_test_result_specimen.collection.quantity",
                     "label": "Verzamelvolume",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_laboratory_test_result_specimen.collection.body_site.laterality",
                     "label": "Zijde",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         },
@@ -123,10 +109,8 @@
                 {
                     "id": "r3.zib_laboratory_test_result_specimen.container.identifier",
                     "label": "Monstervolgnummer",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         }

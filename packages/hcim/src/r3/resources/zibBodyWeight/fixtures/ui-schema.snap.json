@@ -4,16 +4,6 @@
         {
             "children": [
                 {
-                    "id": "r3.zib_body_weight.performer",
-                    "label": "Auteur",
-                    "type": "MULTIPLE_VALUES",
-                    "value": [
-                        {
-                            "display": "Vaste Huisarts 1"
-                        }
-                    ]
-                },
-                {
                     "id": "r3.zib_body_weight.effective_date_time",
                     "label": "Gewicht datum tijd",
                     "type": "SINGLE_VALUE",
@@ -61,18 +51,24 @@
                 {
                     "id": "r3.zib_body_weight.effective_period",
                     "label": "Periode",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_body_weight.comment",
                     "label": "Toelichting",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                },
+                {
+                    "id": "r3.zib_body_weight.performer",
+                    "label": "Zorgverlener",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "Vaste Huisarts 1"
+                        }
+                    ]
                 }
             ]
         }

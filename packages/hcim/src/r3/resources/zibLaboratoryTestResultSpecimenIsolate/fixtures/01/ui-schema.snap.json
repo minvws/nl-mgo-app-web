@@ -77,42 +77,32 @@
                 {
                     "id": "r3.zib_laboratory_test_result_specimen_isolate.collection.method",
                     "label": "Afnameprocedure",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_laboratory_test_result_specimen_isolate.collection.body_site.value",
                     "label": "Anatomische locatie",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_laboratory_test_result_specimen_isolate.collection.body_site.morphology",
                     "label": "Morfologie",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_laboratory_test_result_specimen_isolate.collection.quantity",
                     "label": "Verzamelvolume",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_laboratory_test_result_specimen_isolate.collection.body_site.laterality",
                     "label": "Zijde",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         },
@@ -135,10 +125,8 @@
                 {
                     "id": "r3.zib_laboratory_test_result_specimen_isolate.container.identifier",
                     "label": "Monstervolgnummer",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         }

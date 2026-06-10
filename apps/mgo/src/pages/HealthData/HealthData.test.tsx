@@ -8,6 +8,18 @@ import { screen, waitFor } from '@testing-library/react';
 import { beforeEach, expect, test, vi, type MockedFunction } from 'vitest';
 import { HealthData } from './HealthData';
 
+const hoisted = vi.hoisted(() => ({
+    createUiSchemaPdfBlob: vi.fn(async () => new Blob(['pdf'])),
+}));
+
+vi.mock('$/components/PdfDownloadLink/PdfDownloadLink');
+
+vi.mock('./useUiSchemaPdfBlob/useUiSchemaPdfBlob', () => ({
+    useUiSchemaPdfBlob: () => ({
+        createUiSchemaPdfBlob: hoisted.createUiSchemaPdfBlob,
+    }),
+}));
+
 vi.mock('$/intl');
 vi.mock('$/routing/useParamsData/useParamsData');
 vi.mock('$/hooks/useHcim/useHcim', () => {
@@ -33,6 +45,7 @@ const mockUseParamsData = useParamsData as MockedFunction<typeof useParamsData>;
 
 beforeEach(() => {
     mockUseParamsData.mockReset();
+    hoisted.createUiSchemaPdfBlob.mockClear();
 });
 
 test('can show the summary', async () => {
@@ -49,6 +62,23 @@ test('can show the summary', async () => {
     setupWithAppProviders(<HealthData summary />);
     await waitFor(() => expect(document.title).toContain(testMessage(healthCategory.heading)));
     screen.getByRole('heading', { name: /summary/i });
+});
+
+test('passes details schema to createUiSchemaPdfBlob', async () => {
+    mockUseParamsData.mockImplementation(() => ({
+        organization: undefined,
+        healthCategory: { heading: faker.lorem.word() } as HealthCategoryConfig,
+        resource: faker.custom.resource(),
+    }));
+
+    const { user } = setupWithAppProviders(<HealthData />);
+
+    await user.click(screen.getByRole('button', { name: appMessage('export_pdf.menu.save_pdf') }));
+
+    expect(hoisted.createUiSchemaPdfBlob).toHaveBeenCalledOnce();
+    expect(hoisted.createUiSchemaPdfBlob).toHaveBeenCalledWith({
+        schema: { id: 'details', label: 'details', children: [] },
+    });
 });
 
 test('can show the details', async () => {

@@ -144,7 +144,7 @@
                 },
                 {
                     "id": "r3.ihe_mhd_minimal_document_reference.context.period",
-                    "label": "Begin datum",
+                    "label": "Begindatum",
                     "type": "SINGLE_VALUE",
                     "value": {
                         "display": "22 december 2004 om 22:00:00 GMT+1"
@@ -152,7 +152,7 @@
                 },
                 {
                     "id": "r3.ihe_mhd_minimal_document_reference.context.period",
-                    "label": "Eind datum",
+                    "label": "Einddatum",
                     "type": "SINGLE_VALUE",
                     "value": {
                         "display": "22 december 2004 om 22:01:00 GMT+1"

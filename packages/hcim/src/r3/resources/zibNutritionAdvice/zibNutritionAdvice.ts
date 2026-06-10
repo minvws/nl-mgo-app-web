@@ -3,6 +3,8 @@ import { parse } from '@minvws/mgo-hcim-parse';
 import { generateUiSchema } from '@minvws/mgo-hcim-ui';
 import { map } from '@minvws/mgo-utils';
 import { type ResourceConfig } from '../../../resourceTypes.js';
+import { card } from './card.js';
+import { summary } from './summary.js';
 
 const profile = 'http://nictiz.nl/fhir/StructureDefinition/zib-NutritionAdvice'; // NOSONAR
 
@@ -45,4 +47,6 @@ export const zibNutritionAdvice = {
     profile,
     parse: parseZibNutritionAdvice,
     uiSchema: generateUiSchema,
+    card,
+    summary,
 } satisfies ResourceConfig<'R3', NutritionOrder, ZibNutritionAdvice>;

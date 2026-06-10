@@ -8,7 +8,7 @@ test('creates a options group for the summary ui schema', () => {
     const resource = {
         referenceId: 'MedicationStatement/zib-medicationuse-01',
     } as unknown as MgoResourceMeta;
-    const summaryOptionsGroup = summaryOptions(uiHelperContext, 'r3.zib_medication_use', resource);
+    const summaryOptionsGroup = summaryOptions(uiHelperContext, resource);
 
     expect(summaryOptionsGroup).toMatchSnapshot();
 });

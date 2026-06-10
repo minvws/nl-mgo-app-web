@@ -1,3 +1,4 @@
+import { DataServiceAuth } from '$/pages/DataServiceAuth/DataServiceAuth';
 import { HealthCategory } from '$/pages/HealthCategory/HealthCategory';
 import { HealthData } from '$/pages/HealthData/HealthData';
 import { NotFound } from '$/pages/NotFound/NotFound';
@@ -23,6 +24,10 @@ const routeConfig = [
         path: '/',
         element: <PublicRoute />,
         children: [
+            {
+                path: '/callback/data-service-auth',
+                element: <DataServiceAuth />,
+            },
             {
                 element: <PageLayout hideMenu />,
                 children: [

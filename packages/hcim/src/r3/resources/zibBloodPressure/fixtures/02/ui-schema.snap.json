@@ -4,16 +4,6 @@
         {
             "children": [
                 {
-                    "id": "r3.zib_blood_pressure.performer",
-                    "label": "Auteur",
-                    "type": "MULTIPLE_VALUES",
-                    "value": [
-                        {
-                            "display": "Vaste Huisarts 1"
-                        }
-                    ]
-                },
-                {
                     "id": "r3.zib_blood_pressure.effective_date_time",
                     "label": "Bloeddruk datum tijd",
                     "type": "SINGLE_VALUE",
@@ -65,18 +55,24 @@
                 {
                     "id": "r3.zib_blood_pressure.effective_period",
                     "label": "Periode",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_blood_pressure.comment",
                     "label": "Toelichting",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                },
+                {
+                    "id": "r3.zib_blood_pressure.performer",
+                    "label": "Zorgverlener",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "Vaste Huisarts 1"
+                        }
+                    ]
                 }
             ]
         },

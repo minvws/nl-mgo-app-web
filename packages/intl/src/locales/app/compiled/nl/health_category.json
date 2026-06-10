@@ -164,7 +164,7 @@
   "hc_documents.heading": [
     {
       "type": 0,
-      "value": "Documenten"
+      "value": "Documenten en beelden"
     }
   ],
   "hc_documents.heading_detail": [
@@ -188,7 +188,7 @@
   "hc_documents.subheading": [
     {
       "type": 0,
-      "value": "Brieven, verslagen, foto’s en scans van zorgverleners."
+      "value": "Brieven, verslagen en beelden zoals röntgenfoto’s en scans."
     }
   ],
   "hc_lab_results.heading": [
@@ -290,31 +290,31 @@
   "hc_mental.heading": [
     {
       "type": 0,
-      "value": "Mentaal welzijn"
+      "value": "Welzijn"
     }
   ],
   "hc_mental.heading_detail": [
     {
       "type": 0,
-      "value": "Alle mentaal welzijn gegevens"
+      "value": "Alle welzijn gegevens"
     }
   ],
   "hc_mental.heading_summary": [
     {
       "type": 0,
-      "value": "Mentaal welzijn gegevens"
+      "value": "Welzijn gegevens"
     }
   ],
   "hc_mental.subheading": [
     {
       "type": 0,
-      "value": "Hoe het geestelijk met u gaat. Zoals angst, stress of somberheid."
+      "value": "Hoe het geestelijk met u gaat. En wat u dagelijks zelf kunt."
     }
   ],
   "hc_patient.heading": [
     {
       "type": 0,
-      "value": "Persoonlijke gegevens"
+      "value": "Administratie"
     }
   ],
   "hc_patient.heading_detail": [
@@ -506,7 +506,7 @@
   "health_category.documents.documents": [
     {
       "type": 0,
-      "value": "Documenten"
+      "value": "Documenten en beelden"
     }
   ],
   "health_category.errornodata.heading": [
@@ -680,7 +680,7 @@
   "ihe_mhd_minimal_document_reference.heading": [
     {
       "type": 0,
-      "value": "Documenten"
+      "value": "Documenten en beelden"
     }
   ],
   "mhc_care_treatment.heading": [
@@ -794,7 +794,7 @@
   "zib_functional_or_mental_status.heading": [
     {
       "type": 0,
-      "value": "Mentaal welzijn"
+      "value": "Welzijn"
     }
   ],
   "zib_general_measurement.heading": [

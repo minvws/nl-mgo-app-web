@@ -44,13 +44,13 @@
   "common.error_heading": [
     {
       "type": 0,
-      "value": "Er ging iets mis"
+      "value": "Er ging iets fout"
     }
   ],
   "common.error_in_system": [
     {
       "type": 0,
-      "value": "Er ging iets mis in ons systeem."
+      "value": "Er ging iets fout in ons systeem."
     }
   ],
   "common.error_subheading": [
@@ -179,6 +179,12 @@
       "value": "Zoeken naar zorgaanbieders"
     }
   ],
+  "common.today": [
+    {
+      "type": 0,
+      "value": "Vandaag"
+    }
+  ],
   "common.try_again": [
     {
       "type": 0,
@@ -191,10 +197,22 @@
       "value": "Niet ingevuld"
     }
   ],
+  "common.unknown_date": [
+    {
+      "type": 0,
+      "value": "Geen datum bekend"
+    }
+  ],
   "common.voice_over_close": [
     {
       "type": 0,
       "value": "Sluiten"
+    }
+  ],
+  "common.yesterday": [
+    {
+      "type": 0,
+      "value": "Gisteren"
     }
   ]
 }

@@ -26,7 +26,7 @@
   "r3.e_afspraak_appointment.end": [
     {
       "type": 0,
-      "value": "Eind datum"
+      "value": "Einddatum"
     }
   ],
   "r3.e_afspraak_appointment.incoming_referral": [
@@ -116,7 +116,7 @@
   "r3.e_afspraak_appointment.start": [
     {
       "type": 0,
-      "value": "Begin datum"
+      "value": "Begindatum"
     }
   ],
   "r3.e_afspraak_appointment.status": [
@@ -809,16 +809,88 @@
       "value": "Alert"
     }
   ],
+  "r3.zib_alert.author": [
+    {
+      "type": 0,
+      "value": "Zorgverlener"
+    }
+  ],
+  "r3.zib_alert.code": [
+    {
+      "type": 0,
+      "value": "Waarschuwing"
+    }
+  ],
   "r3.zib_alert.identifier": [
     {
       "type": 0,
       "value": "Identificatie"
     }
   ],
+  "r3.zib_alert.period.end": [
+    {
+      "type": 0,
+      "value": "Einddatum"
+    }
+  ],
+  "r3.zib_alert.period.start": [
+    {
+      "type": 0,
+      "value": "Vastgesteld op"
+    }
+  ],
+  "r3.zib_allergy_intolerance.category.allergie_categorie_codelijst": [
+    {
+      "type": 0,
+      "value": "Soort allergie"
+    }
+  ],
+  "r3.zib_allergy_intolerance.clinical_status.allergie_status_codelijst": [
+    {
+      "type": 0,
+      "value": "Heeft u er nog last van"
+    }
+  ],
+  "r3.zib_allergy_intolerance.criticality.critical_extent_codelist": [
+    {
+      "type": 0,
+      "value": "Ernst van de allergie"
+    }
+  ],
+  "r3.zib_allergy_intolerance.last_occurrence": [
+    {
+      "type": 0,
+      "value": "Laatste reactie"
+    }
+  ],
+  "r3.zib_allergy_intolerance.note": [
+    {
+      "type": 0,
+      "value": "Toelichting"
+    }
+  ],
+  "r3.zib_allergy_intolerance.onset_date_time": [
+    {
+      "type": 0,
+      "value": "Vastgesteld op"
+    }
+  ],
+  "r3.zib_allergy_intolerance.reaction.manifestation": [
+    {
+      "type": 0,
+      "value": "Klachten"
+    }
+  ],
   "r3.zib_allergy_intolerance.reaction.severity.severity_codelist": [
     {
       "type": 0,
-      "value": "Ernst"
+      "value": "Ernst van de reactie"
+    }
+  ],
+  "r3.zib_allergy_intolerance.verification_status": [
+    {
+      "type": 0,
+      "value": "Is het vastgesteld?"
     }
   ],
   "r3.zib_blood_pressure.component.diastolic_bp.value_quantity": [
@@ -839,6 +911,12 @@
       "value": "Kleding"
     }
   ],
+  "r3.zib_drug_use.component.drug_or_medication_type.value_codeable_concept": [
+    {
+      "type": 0,
+      "value": "Middel"
+    }
+  ],
   "r3.zib_encounter.hospitalization": [
     {
       "type": 0,
@@ -857,10 +935,28 @@
       "value": "Kinderen"
     }
   ],
+  "r3.zib_family_situation.children.date_time": [
+    {
+      "type": 0,
+      "value": "Geboortedatum"
+    }
+  ],
   "r3.zib_family_situation.children.living_at_home": [
     {
       "type": 0,
       "value": "Thuiswonend"
+    }
+  ],
+  "r3.zib_family_situation.component.number_of_children_living_at_home.value_quantity": [
+    {
+      "type": 0,
+      "value": "Thuiswonende kinderen"
+    }
+  ],
+  "r3.zib_functional_or_mental_status.effective_period.start": [
+    {
+      "type": 0,
+      "value": "Vastgesteld op"
     }
   ],
   "r3.zib_help_from_others": [
@@ -897,12 +993,6 @@
     {
       "type": 0,
       "value": "Laboratoriumtest"
-    }
-  ],
-  "r3.zib_laboratory_test_result_observation.performer": [
-    {
-      "type": 0,
-      "value": "Zorgverlener"
     }
   ],
   "r3.zib_laboratory_test_result_observation.reference_range.type": [
@@ -953,10 +1043,34 @@
       "value": "Monstermateriaal"
     }
   ],
+  "r3.zib_living_situation": [
+    {
+      "type": 0,
+      "value": "Woonsituatie"
+    }
+  ],
+  "r3.zib_living_situation.comment": [
+    {
+      "type": 0,
+      "value": "Extra uitleg"
+    }
+  ],
   "r3.zib_living_situation.effective": [
     {
       "type": 0,
       "value": "Datum"
+    }
+  ],
+  "r3.zib_living_situation.effective_datetime": [
+    {
+      "type": 0,
+      "value": "Laats bijgewerkt"
+    }
+  ],
+  "r3.zib_living_situation.value_codeable_concept": [
+    {
+      "type": 0,
+      "value": "Woontype"
     }
   ],
   "r3.zib_medical_device.body_site.coding": [
@@ -1100,13 +1214,31 @@
   "r3.zib_nutrition_advice.orderer": [
     {
       "type": 0,
-      "value": "Auteur"
+      "value": "Zorgverlener"
+    }
+  ],
+  "r3.zib_participation_in_society": [
+    {
+      "type": 0,
+      "value": "Meedoen in samenleving"
     }
   ],
   "r3.zib_participation_in_society.component": [
     {
       "type": 0,
       "value": "Participatie in maatschappij"
+    }
+  ],
+  "r3.zib_participation_in_society.component.social_network.value_string": [
+    {
+      "type": 0,
+      "value": "Mensen om je heen"
+    }
+  ],
+  "r3.zib_participation_in_society.component.work_situation.value_string": [
+    {
+      "type": 0,
+      "value": "Werk"
     }
   ],
   "r3.zib_payer.beneficiary": [
@@ -1184,13 +1316,19 @@
   "r3.zib_procedure.based_on": [
     {
       "type": 0,
-      "value": "Verrichting"
+      "value": "Lichaamsdeel"
     }
   ],
   "r3.zib_procedure.body_site.procedure_laterality": [
     {
       "type": 0,
       "value": "Zijde"
+    }
+  ],
+  "r3.zib_procedure.code": [
+    {
+      "type": 0,
+      "value": "Behandeling"
     }
   ],
   "r3.zib_procedure.focal_device": [
@@ -1211,6 +1349,18 @@
       "value": "Verrichting datum"
     }
   ],
+  "r3.zib_procedure.performed_period.end": [
+    {
+      "type": 0,
+      "value": "Einddatum behandeling"
+    }
+  ],
+  "r3.zib_procedure.performed_period.start": [
+    {
+      "type": 0,
+      "value": "Startdatum behandeling"
+    }
+  ],
   "r3.zib_procedure.performer.actor": [
     {
       "type": 0,
@@ -1221,6 +1371,12 @@
     {
       "type": 0,
       "value": "Verrichting methode"
+    }
+  ],
+  "r3.zib_procedure.reason_reference": [
+    {
+      "type": 0,
+      "value": "Reden van behandelingen"
     }
   ],
   "r3.zib_procedure.report": [
@@ -1281,6 +1437,12 @@
     {
       "type": 0,
       "value": "Uitvoerder"
+    }
+  ],
+  "r3.zib_tobacco_use.component.typeOfTobaccoUsed.value_codeable_concept": [
+    {
+      "type": 0,
+      "value": "Status"
     }
   ],
   "r3.zib_treatment_directive.additional_sources": [

@@ -30,10 +30,8 @@
                 {
                     "id": "r3.zib_medical_device_request.status.order_status",
                     "label": "Order status",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_medical_device_request.code_reference",
@@ -63,34 +61,26 @@
                 {
                     "id": "r3.zib_medical_device_request.occurrence_timing.repeat.count",
                     "label": "Aantal herhalingen",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_medical_device_request.occurrence_timing.repeat.day_of_week",
                     "label": "Dag(en) van de week",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_medical_device_request.occurrence_timing.repeat.duration",
                     "label": "Duur van elke gebeurtenis",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_medical_device_request.occurrence_timing.repeat.duration_unit",
                     "label": "Duureenheid",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_medical_device_request.occurrence_timing.repeat.period_unit",
@@ -111,10 +101,8 @@
                 {
                     "id": "r3.zib_medical_device_request.occurrence_timing.event",
                     "label": "Gebeurtenistijdstippen",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_medical_device_request.occurrence_timing.repeat.period",
@@ -127,58 +115,44 @@
                 {
                     "id": "r3.zib_medical_device_request.occurrence_timing.repeat.frequency_max",
                     "label": "Maximale frequentie",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_medical_device_request.occurrence_timing.repeat.period_max",
                     "label": "Maximale herhalingsperiode",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_medical_device_request.occurrence_timing.repeat.countMax",
                     "label": "Maximum aantal herhalingen",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_medical_device_request.occurrence_timing.repeat.when",
                     "label": "Momenten van de dag",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_medical_device_request.occurrence_timing.repeat.offset",
                     "label": "Tijdsafwijking",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_medical_device_request.occurrence_timing.code",
                     "label": "Tijdschema-code",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_medical_device_request.occurrence_timing.repeat.time_of_day",
                     "label": "Tijdstip(pen) van de dag",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         }

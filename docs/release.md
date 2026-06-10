@@ -32,30 +32,30 @@ config:
     diagramPadding: 16
 ---
 gitGraph
-    commit
+    commit id: "1"
     branch feat/A
     checkout feat/A
-    commit
+    commit id: "2"
     checkout main
     branch feat/B
-    commit
+    commit id: "3"
     checkout feat/A
-    commit
+    commit id: "4"
     checkout main
     merge feat/A tag: "v1.1.0"
     branch feat/C
     branch release/v1.1.x
     checkout feat/B
-    commit
+    commit id: "5"
     checkout feat/C
-    commit
+    commit id: "6"
     checkout main
     merge feat/B
-    commit id:"fix: bug"
+    commit id:"8 - fix: bug"
     checkout release/v1.1.x
-    cherry-pick id:"fix: bug" tag: "v1.1.1"
+    cherry-pick id:"8 - fix: bug" tag: "v1.1.1"
     checkout feat/C
-    commit
+    commit id: "9"
     checkout main
     merge feat/C tag: "v1.2.0"
 ```
@@ -183,11 +183,48 @@ gitGraph
     commit tag: "v1.2.0"
 ```
 
-<br/>
+### Release candidates
 
-> Tags and (release) branches do not contain any information about whether a version is stable, which environment it is deployed to, or whether it has passed QA.
-> Every commit to the `main` branch should be in a releasable state — deployment environment and QA status should be tracked elsewhere.
-> For example, a `version.json` file included in the build artifact can record which version is deployed on a given environment, or this information can be tracked on the GitHub project board.
+Using release candidate tags is optional. They can be useful when a formal quality gate is required before promoting a version to a final release — for example when a release must pass QA, security, or privacy checks before it is considered stable.
+
+A release candidate is created by appending the `-rc` suffix to the intended final version. If fixes are required after the initial release candidate, the suffix is incremented.
+
+Example progression:
+
+- `v1.1.0-rc` — first release candidate for `v1.1.0`
+- `v1.1.0-rc.1` — second attempt after fixes
+- `v1.1.0-rc.2` — third attempt after further fixes
+- `v1.1.0` — final release, quality gate passed
+
+> The version number reflects the intended release, not the number of attempts. `v1.1.0-rc.2` and `v1.1.0` refer to the same intended version.
+
+When fixes are needed on a release candidate a release branch is created (if not already present) and fixes are applied following the same process as described in the [Bug fixes](#bug-fixes) section — the fix is made on `main` first and cherry-picked into the release branch. The release candidate tag is then created from the release branch.
+
+```mermaid
+---
+config:
+  theme: 'base'
+  gitGraph:
+    diagramPadding: 16
+---
+gitGraph
+    commit tag: "v1.1.0-rc" id: "1"
+    branch release/v1.1.x
+    checkout main
+    commit id: "2"
+    commit id: "fix: rc fix"
+    checkout release/v1.1.x
+    cherry-pick id:"fix: rc fix" tag: "v1.1.0-rc.1"
+    checkout main
+    commit tag: "v1.2.0-rc" id: "4"
+    checkout release/v1.1.x
+    checkout main
+    commit id: "fix: rc fix #2"
+    checkout release/v1.1.x
+    cherry-pick id:"fix: rc fix #2" tag: "v1.1.0-rc.2" tag: "v1.1.0"
+```
+
+> _Release branches are never merged back into the `main` branch._
 
 ### Release branches
 

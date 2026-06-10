@@ -6,6 +6,7 @@ import {
     nlCoreContactpointSummaryPhone,
     nlCoreHumannameSummary,
 } from '../../elements/index.js';
+import { card } from './card.js';
 import { NlCorePatient } from './nlCorePatient.js';
 
 const i18n = 'r3.nl_core_patient';
@@ -18,10 +19,9 @@ export const summary: SummarySchemaFunction<NlCorePatient> = (resource, context)
 
     return {
         id: i18n,
-        label: patientName?.text?.value || formatMessage('fhir.unknown'),
+        label: card(resource, context).title,
         children: [
             {
-                id: `summary.${i18n}.default`,
                 children: [
                     ...nlCoreHumannameSummary(patientName, context),
                     ui.date(`${i18n}.birth_date`, resource.birthDate),
@@ -51,11 +51,11 @@ export const summary: SummarySchemaFunction<NlCorePatient> = (resource, context)
 
             {
                 id: `summary.${i18n}.group_author`,
-                label: formatMessage(`summary.${i18n}.group_author`),
+                label: formatMessage(`summary.group_recorded_by`),
                 children: [common.organization(context, context.organization)],
             },
 
-            common.summaryOptions(context, i18n, resource),
+            common.summaryOptions(context, resource),
         ],
     };
 };

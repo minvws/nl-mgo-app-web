@@ -4,8 +4,11 @@ import { type Resource } from '$/store';
 import { type HealthUiSchema as HealthUiSchemaData } from '@minvws/mgo-hcim';
 import { Heading, Stack } from '@minvws/mgo-ui';
 import { useMemo } from 'react';
-import { HealthUiGroup } from './HealthUiGroup';
-import { HealthUiSchemaContext, type HealthUiSchemaContextState } from './HealthUiSchemaContext';
+import { HealthUiGroup } from './HealthUiGroup/HealthUiGroup';
+import {
+    HealthUiSchemaContext,
+    type HealthUiSchemaContextState,
+} from './HealthUiSchemaContext/HealthUiSchemaContext';
 
 export interface HealthUiSchemaProps {
     readonly resource: Resource;

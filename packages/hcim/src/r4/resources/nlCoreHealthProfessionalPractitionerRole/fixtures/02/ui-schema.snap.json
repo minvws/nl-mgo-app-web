@@ -6,18 +6,14 @@
                 {
                     "id": "r4.nl_core_health_professional_practitioner_role.specialty.specialty",
                     "label": "Specialisme",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r4.nl_core_health_professional_practitioner_role.organization",
                     "label": "Zorgaanbieder",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         },
@@ -28,18 +24,14 @@
                 {
                     "id": "r4.nl_core_health_professional_practitioner_role.telecom.email_addresses",
                     "label": "E-mailadres",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r4.nl_core_health_professional_practitioner_role.telecom.telephone_numbers",
                     "label": "Telefoonnummer",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         }

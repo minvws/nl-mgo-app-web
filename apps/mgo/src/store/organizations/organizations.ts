@@ -1,12 +1,25 @@
-import { Organization as OrganizationSearchResult } from '@minvws/mgo-org-search';
+import { dataServiceConfigs } from '$/config';
+import { DataService, Organization as OrganizationSearchResult } from '@minvws/mgo-org-search';
 import { createUniqueSlug } from '@minvws/mgo-utils';
-import { SetRequired } from 'type-fest';
+import { Merge } from 'type-fest';
 import { StateCreator } from 'zustand';
 import { ResourcesSlice } from '../resources/resources';
 
-export type OrganizationSearchResultWithDataServices = SetRequired<
+const supportedDataServiceIds = new Set(dataServiceConfigs.map((x) => x.id));
+
+export type DataServiceTokens = {
+    accessToken?: string;
+    refreshToken?: string;
+    correlationId?: string;
+};
+
+export type DataServiceWithToken = DataService & DataServiceTokens;
+
+export type OrganizationSearchResultWithDataServices = Merge<
     OrganizationSearchResult,
-    'dataServices'
+    {
+        dataServices: DataServiceWithToken[];
+    }
 >;
 
 export interface HealthcareOrganization extends Omit<
@@ -24,12 +37,35 @@ export interface OrganizationsSlice {
     hasOrganizations: () => boolean;
     hasOrganizationById: (id: string) => boolean;
     getOrganizationById: (id?: string) => HealthcareOrganization | undefined;
-    getOrganizationResourceEndpoint: (
+    getDataServiceById: (
+        organizationId?: string,
+        dataServiceId?: string
+    ) => OrganizationSearchResultWithDataServices['dataServices'][number] | undefined;
+    getDataServiceResourceEndpoint: (
         organizationId?: string,
         dataServiceId?: string
     ) => string | undefined;
+    getUnauthenticatedDataServiceIds: (organizationId?: string) => string[];
     getOrganizationBySlug: (slug?: string) => HealthcareOrganization | undefined;
+    updateOrganizationDataServiceTokens: (
+        organizationId: string,
+        dataServiceIds: string[],
+        tokens: DataServiceTokens
+    ) => void;
     removeOrganizationBySlug: (slug: string) => void;
+}
+
+function updateDataServiceTokens(
+    organization: HealthcareOrganization,
+    dataServiceIds: Set<string>,
+    tokens: DataServiceTokens
+) {
+    return {
+        ...organization,
+        dataServices: organization.dataServices.map((dataService) =>
+            dataServiceIds.has(dataService.id) ? { ...dataService, ...tokens } : dataService
+        ),
+    };
 }
 
 export const createOrganizationsSlice: StateCreator<
@@ -66,14 +102,48 @@ export const createOrganizationsSlice: StateCreator<
         return get().organizations.find((x) => x.id === id);
     },
 
-    getOrganizationResourceEndpoint: (organizationId, dataServiceId) => {
+    getDataServiceById: (organizationId, dataServiceId) => {
         const organization = get().getOrganizationById(organizationId);
-        return organization?.dataServices?.find((x) => x.id === dataServiceId)?.resourceEndpoint;
+        return organization?.dataServices?.find((x) => x.id === dataServiceId);
+    },
+
+    getDataServiceResourceEndpoint: (organizationId, dataServiceId) => {
+        return get().getDataServiceById(organizationId, dataServiceId)?.resourceEndpoint;
+    },
+
+    getUnauthenticatedDataServiceIds: (organizationId) => {
+        const organization = get().getOrganizationById(organizationId);
+
+        if (!organization) {
+            return [];
+        }
+
+        return organization.dataServices
+            .filter((dataService) => supportedDataServiceIds.has(dataService.id))
+            .filter((dataService) => !dataService.accessToken)
+            .map((dataService) => dataService.id);
     },
 
     getOrganizationBySlug: (slug) => {
         if (!slug) return;
         return get().organizations.find((x) => x.slug === slug);
+    },
+
+    updateOrganizationDataServiceTokens: (organizationId, dataServiceIds, tokens) => {
+        if (!organizationId || dataServiceIds.length === 0) {
+            return;
+        }
+
+        const targetDataServiceIds = new Set(dataServiceIds);
+        set(({ organizations }) => ({
+            organizations: organizations.map((organization) => {
+                if (organization.id !== organizationId) {
+                    return organization;
+                }
+
+                return updateDataServiceTokens(organization, targetDataServiceIds, tokens);
+            }),
+        }));
     },
 
     removeOrganizationBySlug: (slug) => {

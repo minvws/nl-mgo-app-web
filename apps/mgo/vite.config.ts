@@ -23,6 +23,34 @@ export default defineConfig({
             $test: resolvePath('./test'),
         },
     },
+    optimizeDeps: {
+        esbuildOptions: {
+            plugins: [
+                {
+                    name: 'patch-zod-allow-eval',
+                    setup(build) {
+                        // zod v4 probes for eval support with `new Function("")` at module init time,
+                        // which triggers a CSP violation in the browser console even though it is
+                        // wrapped in try/catch. Replace the probe so it short-circuits immediately.
+                        build.onLoad(
+                            { filter: /zod[/\\]v4[/\\]core[/\\]util\.js$/ },
+                            async (args) => {
+                                const { readFile } = await import('node:fs/promises');
+                                const source = await readFile(args.path, 'utf8');
+                                return {
+                                    contents: source.replace(
+                                        'new F("")',
+                                        '(() => { throw new Error() })()'
+                                    ),
+                                    loader: 'js',
+                                };
+                            }
+                        );
+                    },
+                },
+            ],
+        },
+    },
     server: {
         host: VITE_SERVER_HOST,
         port: VITE_SERVER_PORT,
@@ -59,8 +87,7 @@ export default defineConfig({
                 `worker-src 'self'`,
                 `form-action 'none'`,
                 // 'unsafe-inline' DEV ONLY - is needed as the vite development server uses inline scripts
-                // 'wasm-unsafe-eval' is needed as the pdf renderer uses wasm
-                `script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' ${VITE_SERVER_HOST}:*`,
+                `script-src 'self' 'unsafe-inline' ${VITE_SERVER_HOST}:*`,
                 // 'unsafe-inline' DEV ONLY - is needed as the vite development server uses inline styles
                 `style-src 'self' 'unsafe-inline'`,
             ].join('; '),

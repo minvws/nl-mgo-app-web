@@ -160,7 +160,7 @@
     },
     {
       "type": 0,
-      "value": " weglaten?"
+      "value": " uit uw overzicht verwijderen?"
     }
   ],
   "dialog.remove_organization_no": [
@@ -172,7 +172,7 @@
   "dialog.remove_organization_subheading": [
     {
       "type": 0,
-      "value": "We halen uw dossier van deze zorgaanbieder niet op. U kunt deze later alsnog toevoegen via uw profiel."
+      "value": "De gegevens blijven altijd veilig bewaard bij de zorgaanbieder zelf."
     }
   ],
   "dialog.remove_organization_yes": [
@@ -184,7 +184,7 @@
   "errorstate.clientside.heading": [
     {
       "type": 0,
-      "value": "Er ging iets mis bij het ophalen. Controleer uw verbinding en probeer het opnieuw."
+      "value": "Er ging iets fout bij het ophalen. Controleer uw verbinding en probeer het opnieuw."
     }
   ],
   "errorstate.error": [
@@ -226,13 +226,13 @@
   "export_pdf.dialog.heading": [
     {
       "type": 0,
-      "value": "Pdf maken van deze lijst?"
+      "value": "Wilt u deze gegevens opslaan?"
     }
   ],
   "export_pdf.dialog.subheading_web": [
     {
       "type": 0,
-      "value": "U maakt een document met uw medische gegevens. Het document opent in een nieuw tabblad. Daarna kunt u het opslaan."
+      "value": "Maak een pdf-document met uw medische gegevens. Het document opent in een nieuw tabblad. Daarna kunt u het opslaan."
     }
   ],
   "export_pdf.footer": [
@@ -368,7 +368,41 @@
   "health_category.empty.subheading": [
     {
       "type": 0,
-      "value": "Hier is niets opgeslagen. Zodra uw zorgaanbieders informatie toevoegen, staat die hier."
+      "value": "Hier is niets opgeslagen. Als uw zorgaanbieders informatie toevoegen, staat die hier."
+    }
+  ],
+  "health_category.num_results": [
+    {
+      "offset": 0,
+      "options": {
+        "one": {
+          "value": [
+            {
+              "type": 1,
+              "value": "amount"
+            },
+            {
+              "type": 0,
+              "value": " resultaat"
+            }
+          ]
+        },
+        "other": {
+          "value": [
+            {
+              "type": 1,
+              "value": "amount"
+            },
+            {
+              "type": 0,
+              "value": " resultaten"
+            }
+          ]
+        }
+      },
+      "pluralType": "cardinal",
+      "type": 6,
+      "value": "amount"
     }
   ],
   "introduction.heading": [
@@ -380,7 +414,7 @@
   "introduction.subheading": [
     {
       "type": 0,
-      "value": "Bijvoorbeeld gegevens van de huisarts, het ziekenhuis en uw vaccinaties."
+      "value": "Bijvoorbeeld gegevens van uw huisarts, apotheek, ziekenhuis en vaccinaties."
     }
   ],
   "lab_results.heading": [
@@ -482,7 +516,7 @@
   "menu.organizations_heading": [
     {
       "type": 0,
-      "value": "Uw zorgaanbieders"
+      "value": "Zorgaanbieders"
     }
   ],
   "menu.organizations_subheading": [
@@ -660,7 +694,7 @@
   "organizations.heading": [
     {
       "type": 0,
-      "value": "Uw zorgaanbieders"
+      "value": "Zorgaanbieders"
     }
   ],
   "organizations.remove_organization": [
@@ -881,6 +915,18 @@
     {
       "type": 0,
       "value": "Ja, toevoegen"
+    }
+  ],
+  "search_organization.error.heading": [
+    {
+      "type": 0,
+      "value": "Er ging iets fout"
+    }
+  ],
+  "search_organization.error.subheading": [
+    {
+      "type": 0,
+      "value": "Het zoeken naar zorgaanbieders is niet gelukt. Probeer het opnieuw."
     }
   ],
   "search_organization.heading": [

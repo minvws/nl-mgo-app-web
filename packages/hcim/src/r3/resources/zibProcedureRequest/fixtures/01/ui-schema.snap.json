@@ -6,10 +6,8 @@
                 {
                     "id": "r3.zib_procedure_request.requester.agent",
                     "label": "Aangevraagd door",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_procedure_request.occurrence_period",
@@ -22,10 +20,8 @@
                 {
                     "id": "r3.zib_procedure_request.occurrence_period",
                     "label": "Eind datum",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_procedure_request.identifier",
@@ -57,10 +53,8 @@
                 {
                     "id": "r3.zib_procedure_request.status.order_status",
                     "label": "Order status",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_procedure_request.performer",
@@ -72,10 +66,8 @@
                 {
                     "id": "r3.zib_procedure_request.body_site",
                     "label": "Verrichting anatomische locatie",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_procedure_request.code",
@@ -92,10 +84,8 @@
                 {
                     "id": "r3.zib_procedure_request.performer_type.health_professional_role",
                     "label": "Zorgverlener rol",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         }

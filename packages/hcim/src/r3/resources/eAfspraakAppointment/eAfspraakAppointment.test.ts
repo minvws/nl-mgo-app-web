@@ -106,3 +106,16 @@ test('03: summary label defaults to standard resource label when there is no cod
     );
     expect(schema.label).toEqual(fhirMessage('r3.e_afspraak_appointment'));
 });
+
+test('01: card', async () => {
+    const mgoResource = eAfspraakAppointment.parse(input1 as Appointment);
+    const card = eAfspraakAppointment.card!(mgoResource, testSchemaContext({ isSummary: true }));
+    await expectJson(card).toMatchFileSnapshot('./fixtures/01/card.snap.json');
+});
+
+test('card label defaults to standard resource label when there is no appointmentType', () => {
+    const mgoResource = eAfspraakAppointment.parse(input1 as Appointment);
+    mgoResource.appointmentType = undefined;
+    const card = eAfspraakAppointment.card!(mgoResource, testSchemaContext({ isSummary: true }));
+    expect(card.title).toEqual(fhirMessage('r3.e_afspraak_appointment'));
+});

@@ -3,6 +3,7 @@ import { setEmptyEntries, type HealthUiSchema } from '@minvws/mgo-hcim-ui';
 import { isMgoResource } from '../../utils/isMgoResource/isMgoResource.js';
 import { getResourceConfig } from '../getResourceConfig/getResourceConfig.js';
 import { createSchemaContext, SchemaOptions } from '../schemaContext/schemaContext.js';
+import { getCard } from '../../index.js';
 
 export function getSummary<T extends MgoResourceMeta>(
     resource: T,
@@ -26,7 +27,7 @@ export function getSummary<T extends MgoResourceMeta>(
 
     if (!config.summary) {
         return {
-            label: resource.id ?? resource.profile,
+            label: getCard(resource, options).title,
             children: [
                 {
                     id: 'options',

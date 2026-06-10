@@ -1,0 +1,72 @@
+{
+    "label": "Alcohol gebruik",
+    "children": [
+        {
+            "children": [
+                {
+                    "id": "r3.zib_alcohol_use.value_codeable_concept",
+                    "label": "Alcohol gebruik status",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "Current drinker of alcohol (219006 in codesysteem http://snomed.info/sct)",
+                            "code": "219006",
+                            "system": "http://snomed.info/sct"
+                        }
+                    ]
+                },
+                {
+                    "id": "r3.zib_alcohol_use.component.amount.value_quantity",
+                    "label": "Hoeveelheid",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "4 glasses per week"
+                    }
+                },
+                {
+                    "id": "r3.zib_alcohol_use.identifier",
+                    "label": "Identificatie",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "18cc8831-8fdf-11ec-2010-020000000000"
+                        }
+                    ]
+                },
+                {
+                    "id": "r3.zib_alcohol_use.subject",
+                    "label": "Patiënt",
+                    "type": "REFERENCE_VALUE",
+                    "display": "Johan XXX_Helleman",
+                    "reference": "Patient/nl-core-patient-01"
+                },
+                {
+                    "id": "r3.zib_alcohol_use.effective_period",
+                    "label": "Start datum",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "1980"
+                    }
+                },
+                {
+                    "id": "r3.zib_alcohol_use.effective_period",
+                    "label": "Stop datum",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                },
+                {
+                    "id": "r3.zib_alcohol_use.comment",
+                    "label": "Toelichting",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                },
+                {
+                    "id": "r3.zib_alcohol_use.performer",
+                    "label": "Zorgverlener",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                }
+            ]
+        }
+    ]
+}

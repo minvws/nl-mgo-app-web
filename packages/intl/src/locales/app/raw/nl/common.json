@@ -6,8 +6,8 @@
     "common.data_not_retrieved_heading": "Gegevens niet opgehaald",
     "common.data_not_retrieved_subheading": "We kunnen door een probleem uw gegevens nu niet ophalen.",
     "common.delete": "verwijderen",
-    "common.error_heading": "Er ging iets mis",
-    "common.error_in_system": "Er ging iets mis in ons systeem.",
+    "common.error_heading": "Er ging iets fout",
+    "common.error_in_system": "Er ging iets fout in ons systeem.",
     "common.error_subheading": "Onze excuses, er lijkt een probleem te zijn met de verbinding met onze server. We werken eraan om het op te lossen. Probeer het later opnieuw.",
     "common.failed_to_load_data": "Gegevens ophalen mislukt",
     "common.loading": "Aan het laden...",
@@ -29,7 +29,10 @@
     "common.rijkslint_login_link": "Ministerie van Volksgezondheid, Welzijn en Sport; ga naar de login pagina van Mijn Gezondheidsoverzicht",
     "common.search": "Zoeken",
     "common.search_organizations": "Zoeken naar zorgaanbieders",
+    "common.today": "Vandaag",
     "common.try_again": "Probeer opnieuw",
     "common.unknown": "Niet ingevuld",
-    "common.voice_over_close": "Sluiten"
+    "common.unknown_date": "Geen datum bekend",
+    "common.voice_over_close": "Sluiten",
+    "common.yesterday": "Gisteren"
 }

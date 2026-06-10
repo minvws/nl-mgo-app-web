@@ -4,6 +4,7 @@ import { generateUiSchema } from '@minvws/mgo-hcim-ui';
 import { type ResourceConfig } from '../../../resourceTypes.js';
 import { parseZibLaboratoryTestResultObservationBase } from '../zibLaboratoryTestResultObservation/zibLaboratoryTestResultObservation.js';
 import { summary } from './summary.js';
+import { card } from './card.js';
 
 const profile = 'http://nictiz.nl/fhir/StructureDefinition/gp-LaboratoryResult'; // NOSONAR
 
@@ -24,4 +25,5 @@ export const gpLaboratoryResult: ResourceConfig<'R3', Observation, GpLaboratoryR
     parse: parseGpLaboratoryResult,
     uiSchema: generateUiSchema,
     summary,
+    card,
 };

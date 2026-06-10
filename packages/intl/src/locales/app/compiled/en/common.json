@@ -59,10 +59,16 @@
   ],
   "common.search_organizations": [
   ],
+  "common.today": [
+  ],
   "common.try_again": [
   ],
   "common.unknown": [
   ],
+  "common.unknown_date": [
+  ],
   "common.voice_over_close": [
+  ],
+  "common.yesterday": [
   ]
 }

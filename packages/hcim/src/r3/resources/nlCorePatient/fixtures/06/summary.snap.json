@@ -3,15 +3,12 @@
     "label": "Onbekend",
     "children": [
         {
-            "id": "summary.r3.nl_core_patient.default",
             "children": [
                 {
                     "id": "r3.nl_core_humanname.text",
                     "label": "Naam",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_patient.birth_date",
@@ -83,10 +80,8 @@
                 {
                     "id": "summary.organization",
                     "label": "Zorgaanbieder",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         },
@@ -96,9 +91,9 @@
             "excludeFromPrint": true,
             "children": [
                 {
-                    "id": "summary.r3.nl_core_patient.show_details",
+                    "id": "summary.show_details",
                     "type": "REFERENCE_LINK",
-                    "label": "Bekijk alle persoonsgegevens",
+                    "label": "Bekijk alle gegevens",
                     "reference": "Patient/zib-legalstatus-01"
                 }
             ]

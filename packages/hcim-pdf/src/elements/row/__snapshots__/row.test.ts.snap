@@ -1,0 +1,50 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`row 1`] = `
+{
+  "children": [
+    {
+      "kind": "element",
+      "margin": {
+        "bottom": 0,
+        "left": 0,
+        "right": 0,
+        "top": 0,
+      },
+      "padding": {
+        "bottom": 0,
+        "left": 0,
+        "right": 0,
+        "top": 0,
+      },
+      "schema": {
+        "content": "value",
+        "fontColor": "#000000",
+        "fontName": "Helvetica",
+        "fontSize": 10,
+        "lineHeight": 1.2,
+        "name": "text1",
+        "readOnly": true,
+        "type": "text",
+      },
+      "type": "text",
+    },
+  ],
+  "columnWidths": undefined,
+  "kind": "element",
+  "layout": "row",
+  "margin": {
+    "bottom": 0,
+    "left": 0,
+    "right": 0,
+    "top": 0,
+  },
+  "padding": {
+    "bottom": 0,
+    "left": 0,
+    "right": 0,
+    "top": 0,
+  },
+  "type": "row",
+}
+`;

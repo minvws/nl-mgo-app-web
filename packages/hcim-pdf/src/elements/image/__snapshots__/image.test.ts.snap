@@ -1,0 +1,29 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`image 1`] = `
+{
+  "kind": "element",
+  "margin": {
+    "bottom": 0,
+    "left": 0,
+    "right": 0,
+    "top": 0,
+  },
+  "padding": {
+    "bottom": 0,
+    "left": 0,
+    "right": 0,
+    "top": 0,
+  },
+  "schema": {
+    "content": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMBAJ+9s4kAAAAASUVORK5CYII=",
+    "height": 20,
+    "name": "image1",
+    "readOnly": true,
+    "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMBAJ+9s4kAAAAASUVORK5CYII=",
+    "type": "image",
+    "width": 40,
+  },
+  "type": "image",
+}
+`;

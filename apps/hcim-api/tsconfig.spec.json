@@ -4,7 +4,7 @@
         "outDir": "../../out-tsc/mgo-hcim-api/vitest",
         "tsBuildInfoFile": "../../out-tsc/mgo-hcim-api/tsconfig.spec.tsbuildinfo",
         "emitDeclarationOnly": false,
-        "types": ["vitest/globals", "vitest/importMeta", "vitest"],
+        "types": ["vitest/importMeta", "vitest"],
         "lib": ["es2022"]
     },
     "include": [

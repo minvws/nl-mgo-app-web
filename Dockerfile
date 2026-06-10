@@ -37,7 +37,9 @@ RUN pnpm exec nx run @minvws/mgo-mgo:build
 #
 FROM nginx:${NGINX_VERSION}-alpine-slim
 
-ARG IGNORE_MISSING_TRANSLATIONS=true
+ARG ENABLE_MISSING_TRANSLATION_ERRORS=false
+ARG ENABLE_DEBUG_LOGGING=false
+ARG ENABLE_DEBUG_MODE=true
 ARG LOAD_URL='https://lo-ad.test.mgo.irealisatie.nl'
 ARG DVA_URL='https://dvp-proxy.test.mgo.irealisatie.nl'
 ARG PFT_URL='https://app-api.test.mgo.irealisatie.nl'
@@ -58,7 +60,9 @@ COPY nginx.conf /etc/nginx/templates/nginx.conf.template
 # Write envs to the config file that is read by the app
 RUN echo -en "// This config was generated from the Dockerfile\n""\
 window.config = {\n""\
-  ignore_missing_translations: '$IGNORE_MISSING_TRANSLATIONS',\n""\
+  enable_missing_translation_errors: $ENABLE_MISSING_TRANSLATION_ERRORS,\n""\
+  enable_debug_logging: $ENABLE_DEBUG_LOGGING,\n""\
+  enable_debug_mode: $ENABLE_DEBUG_MODE,\n""\
   load_url: '$LOAD_URL',\n""\
   dva_url: '$DVA_URL',\n""\
   pft_url: '$PFT_URL',\n""\

@@ -85,10 +85,8 @@
                 {
                     "id": "r3.nl_core_contactpoint.telecom_type",
                     "label": "Telecom type",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_contactpoint.system",
@@ -123,10 +121,8 @@
                 {
                     "id": "r3.nl_core_contactpoint.telecom_type",
                     "label": "Telecom type",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_contactpoint.system",
@@ -189,26 +185,20 @@
                 {
                     "id": "r3.nl_core_address.type",
                     "label": "Adres type",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_address.line.unit_id",
                     "label": "Extra informatie",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_address.district",
                     "label": "Gemeente",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_address.line.house_number",
@@ -221,10 +211,8 @@
                 {
                     "id": "r3.nl_core_address.line.building_numbersuffix",
                     "label": "Huisnummertoevoeging",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_address.country",
@@ -275,18 +263,14 @@
                 {
                     "id": "r3.nl_core_organization.type.department_specialty",
                     "label": "Afdeling specialisme",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_organization.type.organization_type",
                     "label": "Organisatie type",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         }

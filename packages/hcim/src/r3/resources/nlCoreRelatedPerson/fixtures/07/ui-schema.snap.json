@@ -23,10 +23,8 @@
                 {
                     "id": "r3.nl_core_relatedperson.period",
                     "label": "Periode",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_relatedperson.relationship",
@@ -113,18 +111,14 @@
                 {
                     "id": "r3.nl_core_humanname.given.birth_name",
                     "label": "Voornaam",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_humanname.family.humanname_own_prefix",
                     "label": "Voorvoegsel geslachtsnaam",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_humanname.family.humanname_partner_prefix",
@@ -185,10 +179,8 @@
                 {
                     "id": "r3.nl_core_contactpoint.telecom_type",
                     "label": "Telecom type",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_contactpoint.system",
@@ -223,10 +215,8 @@
                 {
                     "id": "r3.nl_core_address.line.additional_locator",
                     "label": "Aanduiding bij huisnummer",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_address.address_type",
@@ -251,26 +241,20 @@
                 {
                     "id": "r3.nl_core_address.type",
                     "label": "Adres type",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_address.line.unit_id",
                     "label": "Extra informatie",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_address.district",
                     "label": "Gemeente",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_address.line.house_number",
@@ -283,10 +267,8 @@
                 {
                     "id": "r3.nl_core_address.line.building_numbersuffix",
                     "label": "Huisnummertoevoeging",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_address.country",

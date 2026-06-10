@@ -1,0 +1,92 @@
+{
+    "label": "Functionele of mentale status",
+    "children": [
+        {
+            "children": [
+                {
+                    "id": "r3.zib_functional_or_mental_status.effective_date_time",
+                    "label": "Datum",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                },
+                {
+                    "id": "r3.zib_functional_or_mental_status.effective_period",
+                    "label": "Einddatum",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                },
+                {
+                    "id": "r3.zib_functional_or_mental_status.medical_device",
+                    "label": "Hulpmiddel",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "Gehoorapparaat"
+                        }
+                    ]
+                },
+                {
+                    "id": "r3.zib_functional_or_mental_status.identifier",
+                    "label": "Identificatie",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "1a56e129-8fdf-11ec-2982-020000000000"
+                        }
+                    ]
+                },
+                {
+                    "id": "r3.zib_functional_or_mental_status.subject",
+                    "label": "Patiënt",
+                    "type": "REFERENCE_VALUE",
+                    "display": "Johan XXX_Helleman",
+                    "reference": "Patient/nl-core-patient-01"
+                },
+                {
+                    "id": "r3.zib_functional_or_mental_status.code",
+                    "label": "Status naam",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "Zich wassen (d510 in codesysteem http://hl7.org/fhir/sid/icf-nl)",
+                            "code": "d510",
+                            "system": "http://hl7.org/fhir/sid/icf-nl"
+                        }
+                    ]
+                },
+                {
+                    "id": "r3.zib_functional_or_mental_status.value_codeable_concept",
+                    "label": "Status waarde",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "ERNSTIGE stoornis (aanzienlijk, hoog, sterk, ...) 50-95% (d510.3 in codesysteem http://hl7.org/fhir/sid/icf-nl)",
+                            "code": "d510.3",
+                            "system": "http://hl7.org/fhir/sid/icf-nl"
+                        }
+                    ]
+                },
+                {
+                    "id": "r3.zib_functional_or_mental_status.comment",
+                    "label": "Toelichting",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                },
+                {
+                    "id": "r3.zib_functional_or_mental_status.effective_period",
+                    "label": "Vastgesteld op",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "2001"
+                    }
+                },
+                {
+                    "id": "r3.zib_functional_or_mental_status.performer",
+                    "label": "Zorgverlener",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                }
+            ]
+        }
+    ]
+}

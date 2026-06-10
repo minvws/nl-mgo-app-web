@@ -1,0 +1,42 @@
+{
+    "id": "imm-PharmaceuticalProduct-01",
+    "referenceId": "Medication/imm-PharmaceuticalProduct-01",
+    "resourceType": "Medication",
+    "profile": "http://nictiz.nl/fhir/StructureDefinition/imm-PharmaceuticalProduct",
+    "fhirVersion": "R4",
+    "identifier": null,
+    "batch": {
+        "lotNumber": {
+            "_type": "string",
+            "value": "AW1898"
+        }
+    },
+    "description": {
+        "_ext": true,
+        "_type": "string",
+        "value": "HEPATITIS A, GEINACTIVEERD, INTACT VIRUS"
+    },
+    "code": {
+        "text": null,
+        "coding": [
+            {
+                "_type": "coding",
+                "code": "J07BC02",
+                "display": "HEPATITIS A, GEINACTIVEERD, INTACT VIRUS",
+                "system": "http://www.whocc.no/atc"
+            }
+        ]
+    },
+    "form": {
+        "_type": "codeableConcept",
+        "text": null,
+        "coding": [
+            {
+                "code": "21",
+                "display": "SUSPENSIE VOOR INJECTIE",
+                "system": "urn:oid:2.16.840.1.113883.2.4.4.11"
+            }
+        ]
+    },
+    "ingredient": null
+}

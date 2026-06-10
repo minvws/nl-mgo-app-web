@@ -5,12 +5,14 @@ import { SubHealthCategoryConfig, type HealthCategoryConfig } from '$/config';
 import { useStore } from '$/store';
 import { faker } from '$test/faker';
 import { MgoResource } from '@minvws/mgo-hcim';
+import { AppMessagesIds } from '@minvws/mgo-intl';
 import { mockArray } from '@minvws/mgo-utils/test/shared';
 import { useHealthCategoriesQueries } from './useHealthCategoriesQueries';
 
 function mockSubcategoryConfig(profiles?: string[]): SubHealthCategoryConfig {
     return {
-        heading: faker.lorem.word(),
+        id: faker.string.uuid(),
+        heading: faker.lorem.word() as AppMessagesIds,
         profiles:
             profiles ??
             mockArray({
@@ -24,8 +26,8 @@ function mockHealthCategoryConfig(subcategories?: SubHealthCategoryConfig[]): He
     return {
         id: faker.string.uuid(),
         icon: faker.lorem.word(),
-        heading: faker.lorem.word(),
-        subheading: faker.lorem.word(),
+        heading: faker.lorem.word() as AppMessagesIds,
+        subheading: faker.lorem.word() as AppMessagesIds,
         subcategories:
             subcategories ??
             mockArray({
@@ -92,6 +94,8 @@ test('syncs results to the store using the query config meta', () => {
         organizationId: faker.string.uuid(),
         dataServiceId: faker.string.uuid(),
         endpointId: faker.lorem.word(),
+        accessToken: faker.lorem.word(),
+        correlationId: faker.lorem.word(),
     };
     hoisted.createHealthQueries.mockImplementation(() => [queryConfig]);
 

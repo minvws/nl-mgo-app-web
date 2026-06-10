@@ -34,10 +34,8 @@
                 {
                     "id": "r3.zib_medical_device_product.lot_number",
                     "label": "Product ID (batch or lot number (10) part of the UDI)",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_medical_device_product.type",

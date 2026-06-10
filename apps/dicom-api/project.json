@@ -1,0 +1,34 @@
+{
+    "$schema": "../../node_modules/nx/schemas/project-schema.json",
+    "projectType": "application",
+    "root": "apps/dicom-api",
+    "sourceRoot": "apps/dicom-api/src",
+
+    "targets": {
+        "build": {
+            "executor": "nx:noop",
+            "dependsOn": ["@minvws/mgo-dicom-api:build-js", "@minvws/mgo-dicom-api:build-schema"]
+        },
+        "build-js": {
+            "executor": "@nx/vite:build",
+            "dependsOn": ["^build"],
+            "outputs": ["{projectRoot}/build/mgo-dicom-api.iife.js"],
+            "options": {
+                "configFile": "apps/dicom-api/vite.api.config.ts",
+                "outputPath": "{projectRoot}/build",
+                "generatePackageJson": false
+            }
+        },
+        "build-schema": {
+            "executor": "nx:run-commands",
+            "dependsOn": ["^build", "build-js"],
+            "outputs": ["{projectRoot}/build/mgo-dicom-api.schema.json"],
+            "options": {
+                "cwd": "apps/dicom-api",
+                "commands": [
+                    "pnpm exec ts-json-schema -c tsconfig.types.json -o build/mgo-dicom-api.schema.json src/types.ts"
+                ]
+            }
+        }
+    }
+}

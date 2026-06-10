@@ -1,0 +1,64 @@
+[
+    {
+        "studyInstanceUid": "1.2.752.24.7.3059655634.36522",
+        "seriesInstanceUid": "1.2.752.24.3.3059655634.12760.29760",
+        "modality": "CR",
+        "seriesDescription": "Bekken AP",
+        "bodyPartExamined": "WERVELKOLOM",
+        "instances": [
+            {
+                "sopClassUid": "1.2.840.10008.5.1.4.1.1.1",
+                "sopInstanceUid": "1.2.752.24.3.3059655634.12760.29760.10000593745.1740488272",
+                "renderUrl": "https://example.com/studies/1.2.752.24.7.3059655634.36522/series/1.2.752.24.3.3059655634.12760.29760/instances/1.2.752.24.3.3059655634.12760.29760.10000593745.1740488272/rendered",
+                "thumbnailUrl": "https://example.com/studies/1.2.752.24.7.3059655634.36522/series/1.2.752.24.3.3059655634.12760.29760/instances/1.2.752.24.3.3059655634.12760.29760.10000593745.1740488272/rendered?viewport=128%2C128",
+                "frameUrls": null
+            }
+        ]
+    },
+    {
+        "studyInstanceUid": "1.2.752.24.7.3059655634.36522",
+        "seriesInstanceUid": "1.2.752.24.3.3059655634.12760.29761",
+        "modality": "CR",
+        "seriesDescription": "Bekken AP",
+        "bodyPartExamined": "WERVELKOLOM",
+        "instances": [
+            {
+                "sopClassUid": "1.2.840.10008.5.1.4.1.1.1",
+                "sopInstanceUid": "1.2.752.24.3.3059655634.12760.29761.10000593746.1740488272",
+                "renderUrl": "https://example.com/studies/1.2.752.24.7.3059655634.36522/series/1.2.752.24.3.3059655634.12760.29761/instances/1.2.752.24.3.3059655634.12760.29761.10000593746.1740488272/rendered",
+                "thumbnailUrl": "https://example.com/studies/1.2.752.24.7.3059655634.36522/series/1.2.752.24.3.3059655634.12760.29761/instances/1.2.752.24.3.3059655634.12760.29761.10000593746.1740488272/rendered?viewport=128%2C128",
+                "frameUrls": null
+            }
+        ]
+    },
+    {
+        "studyInstanceUid": "1.2.752.24.7.3059655634.36522",
+        "seriesInstanceUid": "1.2.752.24.3.3059655634.12760.29762",
+        "modality": "OT",
+        "bodyPartExamined": "WERVELKOLOM",
+        "instances": [
+            {
+                "sopClassUid": "1.2.840.10008.5.1.4.1.1.7",
+                "sopInstanceUid": "1.2.752.24.3.3059655634.12760.29762.10000593747.1740488272",
+                "renderUrl": "https://example.com/studies/1.2.752.24.7.3059655634.36522/series/1.2.752.24.3.3059655634.12760.29762/instances/1.2.752.24.3.3059655634.12760.29762.10000593747.1740488272/rendered",
+                "thumbnailUrl": "https://example.com/studies/1.2.752.24.7.3059655634.36522/series/1.2.752.24.3.3059655634.12760.29762/instances/1.2.752.24.3.3059655634.12760.29762.10000593747.1740488272/rendered?viewport=128%2C128",
+                "frameUrls": null
+            }
+        ]
+    },
+    {
+        "studyInstanceUid": "1.2.752.24.7.3059655634.36522",
+        "seriesInstanceUid": "1.2.752.24.3.3059655634.12760.29763",
+        "modality": "OT",
+        "bodyPartExamined": "WERVELKOLOM",
+        "instances": [
+            {
+                "sopClassUid": "1.2.840.10008.5.1.4.1.1.7",
+                "sopInstanceUid": "1.2.752.24.3.3059655634.12760.29763.10000593748.1740488272",
+                "renderUrl": "https://example.com/studies/1.2.752.24.7.3059655634.36522/series/1.2.752.24.3.3059655634.12760.29763/instances/1.2.752.24.3.3059655634.12760.29763.10000593748.1740488272/rendered",
+                "thumbnailUrl": "https://example.com/studies/1.2.752.24.7.3059655634.36522/series/1.2.752.24.3.3059655634.12760.29763/instances/1.2.752.24.3.3059655634.12760.29763.10000593748.1740488272/rendered?viewport=128%2C128",
+                "frameUrls": null
+            }
+        ]
+    }
+]

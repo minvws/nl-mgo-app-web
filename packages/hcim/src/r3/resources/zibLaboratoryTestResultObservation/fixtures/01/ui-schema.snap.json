@@ -6,18 +6,14 @@
                 {
                     "id": "r3.zib_laboratory_test_result_observation.based_on",
                     "label": "Aanvrager",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_laboratory_test_result_observation.related",
                     "label": "Gerelateerde uitslag",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_laboratory_test_result_observation.identifier",
@@ -94,34 +90,26 @@
                 {
                     "id": "r3.zib_laboratory_test_result_observation.method",
                     "label": "Testmethode",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_laboratory_test_result_observation.comment",
                     "label": "Toelichting",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_laboratory_test_result_observation.context",
                     "label": "Verband",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_laboratory_test_result_observation.performer",
                     "label": "Zorgverlener",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         },
@@ -178,10 +166,8 @@
                 {
                     "id": "r3.zib_laboratory_test_result_observation.reference_range.type",
                     "label": "Referentie type",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         }

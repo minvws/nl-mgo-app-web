@@ -9,6 +9,10 @@
         "lib": ["es2022"]
     },
     "include": ["src/*.ts", "src/**/*.ts", "src/**/*.json"],
-    "references": [],
+    "references": [
+        {
+            "path": "../intl/tsconfig.lib.json"
+        }
+    ],
     "exclude": ["src/**/*.test.ts"]
 }

@@ -23,7 +23,6 @@ export {
 } from './DescriptionButton/DescriptionButton';
 export { DescriptionCard, type DescriptionCardProps } from './DescriptionCard/DescriptionCard';
 export { DescriptionItem, type DescriptionItemProps } from './DescriptionItem/DescriptionItem';
-export { DescriptionList, type DescriptionListProps } from './DescriptionList/DescriptionList';
 export {
     Drawer,
     type DrawerContentProps,
@@ -53,7 +52,7 @@ export {
     type ListItemProps,
     type ListProps,
 } from './List';
-export { ListWrapper, type ListWrapperProps } from './ListWrapper/ListWrapper';
+export { GroupedList, type GroupedListProps } from './GroupedList/GroupedList';
 export { MarkdownContent, type MarkdownContentProps } from './MarkdownContent/MarkdownContent';
 export { MobileMenuButton, type MobileMenuButtonProps } from './MobileMenuButton/MobileMenuButton';
 export { MobileMenuItem, type MobileMenuItemProps } from './MobileMenuItem/MobileMenuItem';
@@ -77,3 +76,4 @@ export { SlideDown, type SlideDownProps } from './SlideDown/SlideDown';
 export { Spinner, type SpinnerProps } from './Spinner/Spinner';
 export { Stack, type StackProps } from './Stack/Stack';
 export { Text, type TextProps } from './Text/Text';
+export { Timeline, TimelineItem, type TimelineItemProps, type TimelineProps } from './Timeline';

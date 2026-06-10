@@ -3,6 +3,8 @@ import { parse } from '@minvws/mgo-hcim-parse';
 import { generateUiSchema } from '@minvws/mgo-hcim-ui';
 import { map } from '@minvws/mgo-utils';
 import { type ResourceConfig } from '../../../resourceTypes.js';
+import { summary } from './summary.js';
+import { card } from './card.js';
 
 const profile = 'http://nictiz.nl/fhir/StructureDefinition/zib-Alert'; // NOSONAR
 
@@ -36,4 +38,6 @@ export const zibAlert = {
     profile,
     parse: parseZibAlert,
     uiSchema: generateUiSchema,
+    summary: summary,
+    card: card,
 } satisfies ResourceConfig<'R3', Flag, ZibAlert>;

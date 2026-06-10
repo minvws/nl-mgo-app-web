@@ -69,7 +69,7 @@ test('retrieves relevant endpoints for a given category', async () => {
                 profiles: [profile],
             },
         ],
-    } as HealthCategoryConfig;
+    } as unknown as HealthCategoryConfig;
 
     const result = getRelevantEndpoints([category]);
 

@@ -1,4 +1,6 @@
+import { appConfig } from '$/config';
 import { useLogger } from '$/hooks';
+import { useDataServiceAuth } from '$/hooks/useDataServiceAuth/useDataServiceAuth';
 import { useIntl } from '$/intl';
 import { useNavigate } from '$/routing';
 import { useStore } from '$/store';
@@ -25,6 +27,7 @@ export const AddOrganizationDialog = ({
     const { log } = useLogger();
     const navigate = useNavigate();
     const addOrganization = useStore.use.addOrganization();
+    const { startAuthRedirect: startDataServiceAuth } = useDataServiceAuth();
 
     const resolveEndpoint = (key: string) => {
         if (!dataServiceEndpoints[key]) {
@@ -66,7 +69,15 @@ export const AddOrganizationDialog = ({
             })),
         };
         addOrganization(organizationToAdd);
-        navigate('/zorgaanbieders');
+
+        if (appConfig.data_service_auth_organization_ids.includes(organization.id)) {
+            startDataServiceAuth({
+                organizationId: organization.id,
+                dataServiceId: organization.dataServices![0]!.id,
+            });
+        } else {
+            navigate('/zorgaanbieders');
+        }
     };
 
     return (

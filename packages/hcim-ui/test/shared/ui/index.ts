@@ -1,3 +1,3 @@
 export { context } from './context.js';
-export { healthUiGroup, healthUiSchema } from './schema.js';
-export * from './uiElements.js';
+export * from './elements/index.js';
+export * from './schema/index.js';

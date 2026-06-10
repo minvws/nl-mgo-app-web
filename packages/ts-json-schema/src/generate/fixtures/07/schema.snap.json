@@ -1,0 +1,47 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "definitions": {
+        "FlaggedValue": {
+            "type": "object",
+            "properties": {
+                "_type": {
+                    "type": "string",
+                    "const": "tagged"
+                },
+                "flagged": {
+                    "type": "boolean"
+                }
+            },
+            "required": [
+                "_type",
+                "flagged"
+            ],
+            "additionalProperties": false
+        },
+        "SchemaTypes": {
+            "type": "object",
+            "properties": {
+                "value": {
+                    "$ref": "#/definitions/FlaggedValue"
+                }
+            },
+            "required": [
+                "value"
+            ],
+            "additionalProperties": false
+        },
+        "TaggedValue": {
+            "type": "object",
+            "properties": {
+                "_type": {
+                    "type": "string",
+                    "const": "tagged"
+                }
+            },
+            "required": [
+                "_type"
+            ],
+            "additionalProperties": false
+        }
+    }
+}

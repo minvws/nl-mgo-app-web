@@ -23,8 +23,13 @@ services:
             args:
                 - NODE_VERSION=22.19.0
                 - NGINX_VERSION=1.26.3
-                - IGNORE_MISSING_TRANSLATIONS
+                - ENABLE_MISSING_TRANSLATION_ERRORS
+                - ENABLE_DEBUG_LOGGING
+                - ENABLE_DEBUG_MODE
                 - LOAD_URL
                 - DVA_URL
+                - PFT_URL
+                - ORGANIZATIONS_URL
+                - DATA_SERVICE_ENDPOINTS_URL
         ports:
             - 8000:8080

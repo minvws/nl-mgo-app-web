@@ -6,10 +6,8 @@
                 {
                     "id": "r3.nl_core_practitionerrole.telecom",
                     "label": "Contactgegevens",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_practitionerrole.identifier",
@@ -36,10 +34,8 @@
                 {
                     "id": "r3.nl_core_practitionerrole.organization",
                     "label": "Zorgaanbieder",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         }

@@ -24,10 +24,8 @@
                 {
                     "id": "r3.zib_vaccination.report_origin",
                     "label": "Informatiebron",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_vaccination.patient",
@@ -39,10 +37,8 @@
                 {
                     "id": "r3.zib_vaccination.vaccine_code",
                     "label": "Product code",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_vaccination.note",
@@ -78,10 +74,8 @@
                 {
                     "id": "r3.zib_vaccination.practitioner.role.health_professional_role",
                     "label": "Zorgverlener rol",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         }

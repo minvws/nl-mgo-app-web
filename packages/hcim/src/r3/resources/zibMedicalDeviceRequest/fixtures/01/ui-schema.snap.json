@@ -21,10 +21,8 @@
                 {
                     "id": "r3.zib_medical_device_request.occurrence_period",
                     "label": "Eind datum",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_medical_device_request.identifier",
@@ -46,10 +44,8 @@
                 {
                     "id": "r3.zib_medical_device_request.status.order_status",
                     "label": "Order status",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_medical_device_request.code_codeable_concept",
@@ -66,10 +62,8 @@
                 {
                     "id": "r3.zib_medical_device_request.performer_type.health_professional_role",
                     "label": "Zorgverlener rol",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         }

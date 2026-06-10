@@ -29,6 +29,8 @@ export function createHealthQueries({ categories, organizations }: HealthCategor
                         dataServiceId: dataService.id,
                         resourceEndpoint: dataService.resourceEndpoint,
                         endpointId,
+                        accessToken: dataService.accessToken,
+                        correlationId: dataService.correlationId,
                     })
                 )
             );

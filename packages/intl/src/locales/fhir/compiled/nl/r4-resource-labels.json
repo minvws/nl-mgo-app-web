@@ -1,4 +1,148 @@
 {
+  "r4. imm_pharmaceutical_product.batch.lot_number": [
+    {
+      "type": 0,
+      "value": "Batchnummer"
+    }
+  ],
+  "r4.bbs_document_reference.content": [
+    {
+      "type": 0,
+      "value": "Inhoud"
+    }
+  ],
+  "r4.bbs_document_reference.content.format": [
+    {
+      "type": 0,
+      "value": "Formaat"
+    }
+  ],
+  "r4.bbs_document_reference.context": [
+    {
+      "type": 0,
+      "value": "Klinische context"
+    }
+  ],
+  "r4.bbs_document_reference.context.source_patient_info": [
+    {
+      "type": 0,
+      "value": "Patiënt informatie"
+    }
+  ],
+  "r4.imm_pharmaceutical_product": [
+    {
+      "type": 0,
+      "value": "Farmaceutisch product"
+    }
+  ],
+  "r4.imm_pharmaceutical_product.code.coding": [
+    {
+      "type": 0,
+      "value": "Product code"
+    }
+  ],
+  "r4.imm_pharmaceutical_product.code.text": [
+    {
+      "type": 0,
+      "value": "Product code"
+    }
+  ],
+  "r4.imm_pharmaceutical_product.description": [
+    {
+      "type": 0,
+      "value": "Omschrijving"
+    }
+  ],
+  "r4.imm_pharmaceutical_product.form": [
+    {
+      "type": 0,
+      "value": "Farmaceutische vorm"
+    }
+  ],
+  "r4.imm_pharmaceutical_product.ingredient": [
+    {
+      "type": 0,
+      "value": "Ingrediënt"
+    }
+  ],
+  "r4.imm_pharmaceutical_product.ingredient.item_reference": [
+    {
+      "type": 0,
+      "value": "Ingrediënt"
+    }
+  ],
+  "r4.imm_pharmaceutical_product.ingredient.strength": [
+    {
+      "type": 0,
+      "value": "Sterkte"
+    }
+  ],
+  "r4.imm_vaccination_event": [
+    {
+      "type": 0,
+      "value": "Vaccinatie"
+    }
+  ],
+  "r4.imm_vaccination_event.note.text": [
+    {
+      "type": 0,
+      "value": "Extra uitleg"
+    }
+  ],
+  "r4.imm_vaccination_event.occurrence_date_time": [
+    {
+      "type": 0,
+      "value": "Datum van de vaccinatie"
+    }
+  ],
+  "r4.imm_vaccination_event.performer.administrator.actor": [
+    {
+      "type": 0,
+      "value": "Zorgorganisatie"
+    }
+  ],
+  "r4.imm_vaccination_event.pharmaceutical_product": [
+    {
+      "type": 0,
+      "value": "Farmaceutisch product"
+    }
+  ],
+  "r4.imm_vaccination_event.protocol_applied": [
+    {
+      "type": 0,
+      "value": "Protocol toegepast"
+    }
+  ],
+  "r4.imm_vaccination_event.protocol_applied.target_disease.target_disease": [
+    {
+      "type": 0,
+      "value": "De vaccinatie is tegen deze ziekte"
+    }
+  ],
+  "r4.imm_vaccination_event.reason_code": [
+    {
+      "type": 0,
+      "value": "Vaccinatie"
+    }
+  ],
+  "r4.imm_vaccination_event.reason_code.vaccination_indication": [
+    {
+      "type": 0,
+      "value": "Vaccinatie indicatie"
+    }
+  ],
+  "r4.imm_vaccination_event.reason_code.vaccination_motive": [
+    {
+      "type": 0,
+      "value": "Vaccinatie aanleiding"
+    }
+  ],
+  "r4.imm_vaccination_event.status": [
+    {
+      "type": 0,
+      "value": "Vaccinatie gekregen?"
+    }
+  ],
   "r4.nl_core_address_information": [
     {
       "type": 0,
@@ -119,84 +263,6 @@
       "value": "Nationaliteit"
     }
   ],
-  "r4.nl_core_pharmaceutical_product.batch.lot_number": [
-    {
-      "type": 0,
-      "value": "Batch / Lotnummer"
-    }
-  ],
-  "r4.nl_core_pharmaceutical_product.code.coding": [
-    {
-      "type": 0,
-      "value": "Product code"
-    }
-  ],
-  "r4.nl_core_pharmaceutical_product.ingredient.item_reference": [
-    {
-      "type": 0,
-      "value": "Ingrediënt"
-    }
-  ],
-  "r4.nl_core_vaccination_event.identifier": [
-    {
-      "type": 0,
-      "value": "Identificatienummer"
-    }
-  ],
-  "r4.nl_core_vaccination_event.location": [
-    {
-      "type": 0,
-      "value": "Zorgaanbieder"
-    }
-  ],
-  "r4.nl_core_vaccination_event.performer": [
-    {
-      "type": 0,
-      "value": "Zorgverlener"
-    }
-  ],
-  "r4.nl_core_vaccination_event.pharmaceutical_product": [
-    {
-      "type": 0,
-      "value": "Inenting"
-    }
-  ],
-  "r4.nl_core_vaccination_event.protocol_applied": [
-    {
-      "type": 0,
-      "value": "Protocol toegepast"
-    }
-  ],
-  "r4.nl_core_vaccination_event.reason_code": [
-    {
-      "type": 0,
-      "value": "Vaccinatie reden"
-    }
-  ],
-  "r4.nl_core_vaccination_event.route": [
-    {
-      "type": 0,
-      "value": "Toedieningsweg"
-    }
-  ],
-  "r4.nl_core_vaccination_event.status": [
-    {
-      "type": 0,
-      "value": "Status"
-    }
-  ],
-  "r4.nl_core_vaccination_event.vaccination_indication": [
-    {
-      "type": 0,
-      "value": "Vaccinatie indicatie"
-    }
-  ],
-  "r4.nl_core_vaccination_event.vaccination_motive": [
-    {
-      "type": 0,
-      "value": "Vaccinatie aanleiding"
-    }
-  ],
   "r4.zib_name_information.family.humanname_own_name": [
     {
       "type": 0,
@@ -251,40 +317,10 @@
       "value": "Volledige naam"
     }
   ],
-  "r4.zib_pharmaceutical_product.batch": [
-    {
-      "type": 0,
-      "value": "Batch"
-    }
-  ],
-  "r4.zib_pharmaceutical_product.batch.expiration_date": [
-    {
-      "type": 0,
-      "value": "Batch vervaldatum"
-    }
-  ],
-  "r4.zib_pharmaceutical_product.batch.lot_number": [
-    {
-      "type": 0,
-      "value": "Batch lotnummer"
-    }
-  ],
-  "r4.zib_pharmaceutical_product.description": [
-    {
-      "type": 0,
-      "value": "Omschrijving"
-    }
-  ],
   "r4.zib_pharmaceutical_product.identifier": [
     {
       "type": 0,
       "value": "Serienummer"
-    }
-  ],
-  "r4.zib_pharmaceutical_product.ingredient.item": [
-    {
-      "type": 0,
-      "value": "Medicatie ingredient item"
     }
   ]
 }

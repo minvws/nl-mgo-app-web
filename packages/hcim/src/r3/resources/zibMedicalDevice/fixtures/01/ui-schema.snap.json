@@ -21,18 +21,14 @@
                 {
                     "id": "r3.zib_medical_device.source",
                     "label": "Bron",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_medical_device.when_used",
-                    "label": "Eind datum",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "label": "Einddatum",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_medical_device.identifier",
@@ -81,10 +77,8 @@
                 {
                     "id": "r3.zib_medical_device.health_professional",
                     "label": "Zorgverlener",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         },
@@ -107,18 +101,14 @@
                 {
                     "id": "r3.zib_medical_device.body_site.text",
                     "label": "Tekst",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_medical_device.body_site.laterality",
                     "label": "Zijde",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         }

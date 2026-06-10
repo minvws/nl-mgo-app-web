@@ -1,9 +1,5 @@
 import { faker } from '$test';
-import {
-    type HealthUiSchema,
-    type HealthUiSchemaFunction,
-    type SingleValue,
-} from '@minvws/mgo-hcim-ui';
+import { EmptyValue, type HealthUiSchema, type HealthUiSchemaFunction } from '@minvws/mgo-hcim-ui';
 import { expect, test, vi, type MockedFunction } from 'vitest';
 import { type ResourceConfig } from '../../resourceTypes.js';
 import { getResourceConfig } from '../getResourceConfig/getResourceConfig.js';
@@ -71,12 +67,14 @@ test('returns mock schema if there is no summary', () => {
     });
 });
 
-test('returns mock schema with profile label if there is no summary and no id', () => {
+test('returns mock schema with card title label if there is no summary and no id', () => {
+    const cardTitle = faker.lorem.words();
     mockGetResourceConfig.mockImplementation(
         () =>
             ({
                 summary: undefined,
-            }) as ResourceConfig<any, any, any> // eslint-disable-line @typescript-eslint/no-explicit-any
+                card: vi.fn(() => ({ title: cardTitle })),
+            }) as unknown as ResourceConfig<any, any, any> // eslint-disable-line @typescript-eslint/no-explicit-any
     );
 
     const mgoResource = {
@@ -86,7 +84,7 @@ test('returns mock schema with profile label if there is no summary and no id', 
     };
 
     const result = getSummary(mgoResource as MgoResource<'R3'>);
-    expect(result.label).toEqual(mgoResource.profile);
+    expect(result.label).toEqual(cardTitle);
 });
 
 test('returns the result of the summary ui schema and passed any extra resources', () => {
@@ -148,7 +146,7 @@ test('empty entries in the resulting summary ui schema are set with defaults', (
     });
 
     const result = getSummary(mgoResource as MgoResource<'R3'>);
-    const singleValueDisplay = (result?.children[0].children[0] as SingleValue).value?.display;
+    const singleValueDisplay = (result?.children[0].children[0] as EmptyValue)?.display;
 
     expect(singleValueDisplay).toBe(formatMessage('fhir.empty_value'));
 });

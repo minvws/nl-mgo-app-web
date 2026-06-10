@@ -18,10 +18,8 @@
                 {
                     "id": "r4.nl_core_health_professional_practitioner_role.organization",
                     "label": "Zorgaanbieder",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         },
@@ -56,10 +54,8 @@
                 {
                     "id": "r4.zib_contact_information_telephone_numbers.system.telecom_type",
                     "label": "Telecom type",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r4.zib_contact_information_telephone_numbers.value",
@@ -72,10 +68,8 @@
                 {
                     "id": "r4.zib_contact_information_telephone_numbers.comment",
                     "label": "Toelichting",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         }

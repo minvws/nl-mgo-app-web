@@ -1,0 +1,73 @@
+{
+    "id": "r3.zib_family_situation",
+    "label": "zib-familysituation-01",
+    "children": [
+        {
+            "children": [
+                {
+                    "id": "r3.zib_family_situation.component.family_composition.value_codeable_concept",
+                    "label": "Gezinssamenstelling",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                },
+                {
+                    "id": "r3.zib_family_situation.comment",
+                    "label": "Toelichting",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "Beide inwonende kinderen zijn zeer zelfstandig."
+                    }
+                }
+            ]
+        },
+        {
+            "id": "summary.r3.zib_family_situation.group_children",
+            "label": "Kinderen",
+            "children": [
+                {
+                    "id": "r3.zib_family_situation.component.number_of_children.value_quantity",
+                    "label": "Aantal kinderen",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                },
+                {
+                    "id": "r3.zib_family_situation.component.number_of_children_living_at_home.value_quantity",
+                    "label": "Thuiswonende kinderen",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                }
+            ]
+        },
+        {
+            "id": "summary.group_recorded_by",
+            "label": "Vastgelegd door",
+            "children": [
+                {
+                    "id": "fhir.x.performer",
+                    "label": "Zorgverlener",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                },
+                {
+                    "id": "summary.organization",
+                    "label": "Zorgaanbieder",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                }
+            ]
+        },
+        {
+            "id": "Opties",
+            "label": "Opties",
+            "excludeFromPrint": true,
+            "children": [
+                {
+                    "id": "summary.show_details",
+                    "type": "REFERENCE_LINK",
+                    "label": "Bekijk alle gegevens",
+                    "reference": "Observation/zib-familysituation-01"
+                }
+            ]
+        }
+    ]
+}

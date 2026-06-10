@@ -28,10 +28,8 @@
                 {
                     "id": "r3.nl_core_practitionerrole.organization",
                     "label": "Zorgaanbieder",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         },
@@ -42,10 +40,8 @@
                 {
                     "id": "r3.nl_core_contactpoint.telecom_type",
                     "label": "Telecom type",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_contactpoint.system",
@@ -80,10 +76,8 @@
                 {
                     "id": "r3.nl_core_contactpoint.telecom_type",
                     "label": "Telecom type",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_contactpoint.system",

@@ -11,6 +11,6 @@ export function getHealthCategoryConfigs(): HealthCategoryConfig[] {
     return healthCategoriesConfig.flatMap((mainCategory) => mainCategory.categories);
 }
 
-export function getMainHealthCategoryConfigs(): MainHealthCategoryConfig[] {
+export function getMainHealthCategoryConfigs(): readonly MainHealthCategoryConfig[] {
     return healthCategoriesConfig;
 }

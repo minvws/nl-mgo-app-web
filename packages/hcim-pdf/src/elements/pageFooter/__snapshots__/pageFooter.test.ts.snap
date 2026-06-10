@@ -1,0 +1,79 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`pageFooter 1`] = `
+{
+  "alignItems": "bottom",
+  "children": [
+    {
+      "kind": "element",
+      "margin": {
+        "bottom": 0,
+        "left": 0,
+        "right": 0,
+        "top": 0,
+      },
+      "padding": {
+        "bottom": 0,
+        "left": 0,
+        "right": 0,
+        "top": 0,
+      },
+      "schema": {
+        "content": "Disclaimer",
+        "fontColor": "#6D6D6D",
+        "fontSize": 10,
+        "lineHeight": 1.2,
+        "name": "footer-disclaimer1",
+        "readOnly": true,
+        "type": "text",
+      },
+      "type": "footer-disclaimer",
+    },
+    {
+      "kind": "element",
+      "margin": {
+        "bottom": 0,
+        "left": 0,
+        "right": 0,
+        "top": 0,
+      },
+      "padding": {
+        "bottom": 0,
+        "left": 0,
+        "right": 0,
+        "top": 0,
+      },
+      "schema": {
+        "alignment": "right",
+        "content": "Page {currentPage} of {totalPages}",
+        "fontColor": "#6D6D6D",
+        "fontSize": 10,
+        "lineHeight": 1.2,
+        "name": "footer-pagination2",
+        "readOnly": true,
+        "type": "text",
+      },
+      "type": "footer-pagination",
+    },
+  ],
+  "columnWidths": [
+    "fill",
+    26,
+  ],
+  "kind": "element",
+  "layout": "row",
+  "margin": {
+    "bottom": 0,
+    "left": 0,
+    "right": 0,
+    "top": 0,
+  },
+  "padding": {
+    "bottom": 0,
+    "left": 0,
+    "right": 0,
+    "top": 0,
+  },
+  "type": "page-footer",
+}
+`;

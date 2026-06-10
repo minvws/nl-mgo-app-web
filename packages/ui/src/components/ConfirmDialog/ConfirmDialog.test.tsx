@@ -25,7 +25,7 @@ test('renders confirm dialog', async () => {
 test('onConfirm is triggered', async () => {
     const user = userEvent.setup();
     const onConfirm = vi.fn();
-    const confirmButtonText = faker.word.sample();
+    const confirmButtonText = `Confirm ${faker.word.sample()}`;
 
     render(
         <ConfirmDialog.Root open>
@@ -53,7 +53,7 @@ test('onConfirm is triggered', async () => {
 
 test('loading state can be shown on confirm button', async () => {
     const onConfirm = vi.fn();
-    const confirmButtonText = faker.word.sample();
+    const confirmButtonText = `Confirm ${faker.word.sample()}`;
 
     render(
         <ConfirmDialog.Root open>

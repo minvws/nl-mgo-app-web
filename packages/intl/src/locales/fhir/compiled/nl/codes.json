@@ -82,5 +82,23 @@
       "type": 0,
       "value": "Gestopt"
     }
+  ],
+  "codes.rx.status.completed": [
+    {
+      "type": 0,
+      "value": "Voldaan"
+    }
+  ],
+  "codes.rx.status.entered-in-error": [
+    {
+      "type": 0,
+      "value": "Foutief ingevoerd"
+    }
+  ],
+  "codes.rx.status.not-done": [
+    {
+      "type": 0,
+      "value": "Niet uitgevoerd"
+    }
   ]
 }

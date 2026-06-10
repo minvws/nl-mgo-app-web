@@ -3,7 +3,6 @@
     "label": "Chloride [moles/volume] in blood",
     "children": [
         {
-            "id": "summary.r3.zib_laboratory_test_result_observation.default",
             "children": [
                 {
                     "id": "summary.r3.zib_laboratory_test_result_observation.effective",
@@ -84,20 +83,16 @@
             "label": "Test afgenomen door",
             "children": [
                 {
-                    "id": "summary.r3.zib_laboratory_test_result_observation.performer",
+                    "id": "fhir.x.performer",
                     "label": "Zorgverlener",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "summary.organization",
                     "label": "Zorgaanbieder",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         },
@@ -107,9 +102,9 @@
             "excludeFromPrint": true,
             "children": [
                 {
-                    "id": "summary.r3.zib_laboratory_test_result_observation.show_details",
+                    "id": "summary.show_details",
                     "type": "REFERENCE_LINK",
-                    "label": "Bekijk alle uitslaggegevens",
+                    "label": "Bekijk alle gegevens",
                     "reference": "Observation/zib-laboratorytestresult-observation-01"
                 }
             ]

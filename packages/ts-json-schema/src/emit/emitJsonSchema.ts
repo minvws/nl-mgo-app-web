@@ -1,7 +1,7 @@
 import { consoleLogger } from '@minvws/mgo-logging';
 import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { dirname, isAbsolute, resolve } from 'node:path';
-import { generateJsonSchema, GenerateJsonSchemaOptions } from '../generate/jsonSchema.js';
+import { generateJsonSchema, GenerateJsonSchemaOptions } from '../generate/generateJsonSchema.js';
 
 export interface TsJsonSchemaOptions extends GenerateJsonSchemaOptions {
     outputFile: string;

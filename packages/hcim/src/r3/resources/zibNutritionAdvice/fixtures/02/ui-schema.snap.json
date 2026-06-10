@@ -4,14 +4,6 @@
         {
             "children": [
                 {
-                    "id": "r3.zib_nutrition_advice.orderer",
-                    "label": "Auteur",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
-                },
-                {
                     "id": "r3.zib_nutrition_advice.date_time",
                     "label": "Datum",
                     "type": "SINGLE_VALUE",
@@ -43,6 +35,12 @@
                     "value": {
                         "display": "toelichting voeding advies"
                     }
+                },
+                {
+                    "id": "r3.zib_nutrition_advice.orderer",
+                    "label": "Zorgverlener",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         },
@@ -65,18 +63,14 @@
                 {
                     "id": "r3.zib_nutrition_advice.oral_diet.fluid_consistency_type",
                     "label": "Consistentie",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_nutrition_advice.oral_diet.type",
                     "label": "Dieet type",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_nutrition_advice.oral_diet.texture.food_type",

@@ -3,6 +3,8 @@ import { parse, parseObservationComponents } from '@minvws/mgo-hcim-parse';
 import { generateUiSchema } from '@minvws/mgo-hcim-ui';
 import { type ResourceConfig } from '../../../resourceTypes.js';
 import { parseNlCoreObservationBase } from '../nlCoreObservation/nlCoreObservation.js';
+import { card } from './card.js';
+import { summary } from './summary.js';
 
 const profile = 'http://nictiz.nl/fhir/StructureDefinition/zib-DrugUse'; // NOSONAR
 
@@ -10,15 +12,32 @@ const profile = 'http://nictiz.nl/fhir/StructureDefinition/zib-DrugUse'; // NOSO
  * @see: https://simplifier.net/packages/nictiz.fhir.nl.stu3.zib2017/2.2.18/files/2317175
  */
 function parseZibDrugUse(resource: Observation) {
-    const {
-        comment,
-        effectiveDateTime,
-        effectivePeriod,
-        identifier,
-        performer,
-        subject,
-        valueCodeableConcept,
-    } = parseNlCoreObservationBase(resource);
+    const { comment, effectivePeriod, identifier, performer, subject, valueCodeableConcept } =
+        parseNlCoreObservationBase(resource);
+
+    const component = parseObservationComponents(resource.component, {
+        drugOrMedicationType: {
+            coding: {
+                system: 'http://snomed.info/sct', // NOSONAR
+                code: '410942007',
+            },
+            type: 'codeableConcept',
+        },
+        routeOfAdministration: {
+            coding: {
+                system: 'http://snomed.info/sct', // NOSONAR
+                code: '410675002',
+            },
+            type: 'codeableConcept',
+        },
+        amount: {
+            coding: {
+                system: 'http://snomed.info/sct', // NOSONAR
+                code: '228390007',
+            },
+            type: 'string',
+        },
+    });
 
     return {
         ...parse.resourceMeta(resource, profile, 'R3'),
@@ -26,7 +45,6 @@ function parseZibDrugUse(resource: Observation) {
         // HCIM BasicElements-v1.0(2017EN)
         identifier,
         subject,
-        effectiveDateTime,
         effectivePeriod,
         performer,
 
@@ -34,29 +52,10 @@ function parseZibDrugUse(resource: Observation) {
         valueCodeableConcept,
         comment,
 
-        component: parseObservationComponents(resource.component, {
-            drugOrMedicationType: {
-                coding: {
-                    system: 'http://snomed.info/sct', // NOSONAR
-                    code: '410942007',
-                },
-                type: 'codeableConcept',
-            },
-            routeOfAdministration: {
-                coding: {
-                    system: 'http://snomed.info/sct', // NOSONAR
-                    code: '410675002',
-                },
-                type: 'codeableConcept',
-            },
-            amount: {
-                coding: {
-                    system: 'http://snomed.info/sct', // NOSONAR
-                    code: '228390007',
-                },
-                type: 'string',
-            },
-        }),
+        component: component && {
+            ...component,
+            drugOrMedicationType: component.drugOrMedicationType?.[0],
+        },
     };
 }
 
@@ -66,4 +65,6 @@ export const zibDrugUse = {
     profile,
     parse: parseZibDrugUse,
     uiSchema: generateUiSchema,
+    summary,
+    card,
 } satisfies ResourceConfig<'R3', Observation, ZibDrugUse>;

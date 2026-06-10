@@ -4,19 +4,19 @@
     "definitions": {
         "ParsedAbstractType": {
             "type": "object",
-            "additionalProperties": false,
             "properties": {
-                "parsed": {
-                    "type": "boolean"
-                },
                 "id": {
                     "type": "string"
+                },
+                "parsed": {
+                    "type": "boolean"
                 }
             },
             "required": [
                 "id",
                 "parsed"
-            ]
+            ],
+            "additionalProperties": false
         }
     }
 }

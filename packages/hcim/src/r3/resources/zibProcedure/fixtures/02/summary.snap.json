@@ -1,0 +1,90 @@
+{
+    "id": "r3.zib_procedure",
+    "label": "Surgical reduction of fracture (procedure)",
+    "children": [
+        {
+            "children": [
+                {
+                    "id": "r3.zib_procedure.code",
+                    "label": "Behandeling",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "Surgical reduction of fracture (procedure) (274051007 in codesysteem http://snomed.info/sct)",
+                            "code": "274051007",
+                            "system": "http://snomed.info/sct"
+                        }
+                    ]
+                },
+                {
+                    "id": "r3.zib_procedure.reason_reference",
+                    "label": "Reden van behandelingen",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                },
+                {
+                    "id": "r3.zib_procedure.location",
+                    "label": "Locatie",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                },
+                {
+                    "id": "r3.zib_procedure.report",
+                    "label": "Resultaat",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                },
+                {
+                    "id": "r3.zib_procedure.performer.actor",
+                    "label": "Uitgevoerd door",
+                    "type": "REFERENCE_VALUE",
+                    "display": "UMCG - Afdeling Orthopedie",
+                    "reference": "Organization/nl-core-organization-02"
+                },
+                {
+                    "id": "r3.zib_procedure.based_on",
+                    "label": "Lichaamsdeel",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                },
+                {
+                    "id": "r3.zib_procedure.performed_period",
+                    "label": "Startdatum behandeling",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                },
+                {
+                    "id": "r3.zib_procedure.performed_period",
+                    "label": "Einddatum behandeling",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                }
+            ]
+        },
+        {
+            "id": "summary.group_recorded_by",
+            "label": "Vastgelegd door",
+            "children": [
+                {
+                    "id": "summary.organization",
+                    "label": "Zorgaanbieder",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                }
+            ]
+        },
+        {
+            "id": "Opties",
+            "label": "Opties",
+            "excludeFromPrint": true,
+            "children": [
+                {
+                    "id": "summary.show_details",
+                    "type": "REFERENCE_LINK",
+                    "label": "Bekijk alle gegevens",
+                    "reference": "Procedure/zib-procedure-02"
+                }
+            ]
+        }
+    ]
+}

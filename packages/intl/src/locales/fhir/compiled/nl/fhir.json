@@ -40,13 +40,13 @@
   "fhir.period.end": [
     {
       "type": 0,
-      "value": "Eind datum"
+      "value": "Einddatum"
     }
   ],
   "fhir.period.start": [
     {
       "type": 0,
-      "value": "Begin datum"
+      "value": "Begindatum"
     }
   ],
   "fhir.range.high": [
@@ -454,7 +454,7 @@
   "fhir.x.performer": [
     {
       "type": 0,
-      "value": "Auteur"
+      "value": "Zorgverlener"
     }
   ],
   "fhir.x.period": [

@@ -10,6 +10,8 @@ import { map, Nullable } from '@minvws/mgo-utils';
 import { type ResourceConfig } from '../../../resourceTypes.js';
 import { omitUndefined } from '../../../utils/index.js';
 import { parseNlCoreObservationBase } from '../nlCoreObservation/nlCoreObservation.js';
+import { summary } from './summary.js';
+import { card } from './card.js';
 
 const profile = 'http://nictiz.nl/fhir/StructureDefinition/zib-FamilySituation'; // NOSONAR
 
@@ -38,6 +40,37 @@ function parseZibFamilySituation(resource: Observation) {
         code: '67822003',
     });
 
+    const component = parseObservationComponents(resource.component, {
+        familyComposition: {
+            coding: {
+                system: 'http://snomed.info/sct', // NOSONAR
+                code: '224130005',
+            },
+            type: 'codeableConcept',
+        },
+        numberOfChildren: {
+            coding: {
+                system: 'http://snomed.info/sct', // NOSONAR
+                code: '224118004',
+            },
+            type: 'quantity',
+        },
+        numberOfChildrenLivingAtHome: {
+            coding: {
+                system: 'http://snomed.info/sct', // NOSONAR
+                code: '55811000146107',
+            },
+            type: 'quantity',
+        },
+        careResponsibility: {
+            coding: {
+                system: 'http://snomed.info/sct', // NOSONAR
+                code: '406192005',
+            },
+            type: 'string',
+        },
+    });
+
     return {
         ...parse.resourceMeta(resource, profile, 'R3'),
 
@@ -52,37 +85,11 @@ function parseZibFamilySituation(resource: Observation) {
 
         // HCIM FamilySituation-v3.0(2017EN)
         comment,
-        component: {
-            ...parseObservationComponents(resource.component, {
-                familyComposition: {
-                    coding: {
-                        system: 'http://snomed.info/sct', // NOSONAR
-                        code: '224130005',
-                    },
-                    type: 'codeableConcept',
-                },
-                numberOfChildren: {
-                    coding: {
-                        system: 'http://snomed.info/sct', // NOSONAR
-                        code: '224118004',
-                    },
-                    type: 'quantity',
-                },
-                numberOfChildrenLivingAtHome: {
-                    coding: {
-                        system: 'http://snomed.info/sct', // NOSONAR
-                        code: '55811000146107',
-                    },
-                    type: 'quantity',
-                },
-                careResponsibility: {
-                    coding: {
-                        system: 'http://snomed.info/sct', // NOSONAR
-                        code: '406192005',
-                    },
-                    type: 'string',
-                },
-            }),
+        component: component && {
+            ...component,
+            familyComposition: component.familyComposition?.[0],
+            numberOfChildren: component.numberOfChildren?.[0],
+            numberOfChildrenLivingAtHome: component.numberOfChildrenLivingAtHome?.[0],
         },
         ...parseChildren(children),
     };
@@ -94,4 +101,6 @@ export const zibFamilySituation = {
     profile,
     parse: parseZibFamilySituation,
     uiSchema: generateUiSchema,
+    summary: summary,
+    card: card,
 } satisfies ResourceConfig<'R3', Observation, ZibFamilySituation>;

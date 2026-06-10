@@ -1,0 +1,75 @@
+{
+    "id": "r3.zib_alcohol_use",
+    "label": "Current drinker of alcohol",
+    "children": [
+        {
+            "children": [
+                {
+                    "id": "r3.zib_alcohol_use.value_codeable_concept",
+                    "label": "Alcohol gebruik status",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "Current drinker of alcohol",
+                            "code": "219006",
+                            "system": "http://snomed.info/sct"
+                        }
+                    ]
+                },
+                {
+                    "id": "r3.zib_alcohol_use.component.amount.value_quantity",
+                    "label": "Hoeveelheid",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "4 glasses per week"
+                    }
+                }
+            ]
+        },
+        {
+            "id": "summary.r3.zib_alcohol_use.group_period",
+            "label": "Periode",
+            "children": [
+                {
+                    "id": "r3.zib_alcohol_use.effective_period",
+                    "label": "Start datum",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "1980"
+                    }
+                },
+                {
+                    "id": "r3.zib_alcohol_use.effective_period",
+                    "label": "Stop datum",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                }
+            ]
+        },
+        {
+            "id": "summary.r3.zib_alcohol_use.group_performer",
+            "label": "Vastgelegd door",
+            "children": [
+                {
+                    "id": "summary.organization",
+                    "label": "Zorgaanbieder",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                }
+            ]
+        },
+        {
+            "id": "Opties",
+            "label": "Opties",
+            "excludeFromPrint": true,
+            "children": [
+                {
+                    "id": "summary.show_details",
+                    "type": "REFERENCE_LINK",
+                    "label": "Bekijk alle gegevens",
+                    "reference": "Observation/zib-alcoholuse-01"
+                }
+            ]
+        }
+    ]
+}

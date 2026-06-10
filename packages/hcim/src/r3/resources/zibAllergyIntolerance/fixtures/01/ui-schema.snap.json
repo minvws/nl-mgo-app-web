@@ -4,20 +4,32 @@
         {
             "children": [
                 {
-                    "id": "r3.zib_allergy_intolerance.category.allergie_categorie_codelijst",
-                    "label": "Allergie categorie",
+                    "id": "r3.zib_allergy_intolerance.recorder",
+                    "label": "Auteur",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                },
+                {
+                    "id": "r3.zib_allergy_intolerance.source",
+                    "label": "Bron",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                },
+                {
+                    "id": "r3.zib_allergy_intolerance.criticality.critical_extent_codelist",
+                    "label": "Ernst van de allergie",
                     "type": "MULTIPLE_VALUES",
                     "value": [
                         {
-                            "display": "Allergy to substance (419199007 in codesysteem http://snomed.info/sct)",
-                            "code": "419199007",
+                            "display": "Severe (24484000 in codesysteem http://snomed.info/sct)",
+                            "code": "24484000",
                             "system": "http://snomed.info/sct"
                         }
                     ]
                 },
                 {
                     "id": "r3.zib_allergy_intolerance.clinical_status.allergie_status_codelijst",
-                    "label": "Allergie status",
+                    "label": "Heeft u er nog last van",
                     "type": "MULTIPLE_VALUES",
                     "value": [
                         {
@@ -26,38 +38,6 @@
                             "system": "http://hl7.org/fhir/v3/ActStatus"
                         }
                     ]
-                },
-                {
-                    "id": "r3.zib_allergy_intolerance.verification_status",
-                    "label": "Allergie status",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "confirmed"
-                    }
-                },
-                {
-                    "id": "r3.zib_allergy_intolerance.recorder",
-                    "label": "Auteur",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
-                },
-                {
-                    "id": "r3.zib_allergy_intolerance.onset_date_time",
-                    "label": "Begin datum tijd",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "8 november 2008"
-                    }
-                },
-                {
-                    "id": "r3.zib_allergy_intolerance.source",
-                    "label": "Bron",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
                 },
                 {
                     "id": "r3.zib_allergy_intolerance.identifier",
@@ -70,24 +50,20 @@
                     ]
                 },
                 {
+                    "id": "r3.zib_allergy_intolerance.verification_status",
+                    "label": "Is het vastgesteld?",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "confirmed"
+                    }
+                },
+                {
                     "id": "r3.zib_allergy_intolerance.last_occurrence",
-                    "label": "Laatste reactie datum tijd",
+                    "label": "Laatste reactie",
                     "type": "SINGLE_VALUE",
                     "value": {
                         "display": "15 november 2009"
                     }
-                },
-                {
-                    "id": "r3.zib_allergy_intolerance.criticality.critical_extent_codelist",
-                    "label": "Mate van kritiek zijn",
-                    "type": "MULTIPLE_VALUES",
-                    "value": [
-                        {
-                            "display": "Severe (24484000 in codesysteem http://snomed.info/sct)",
-                            "code": "24484000",
-                            "system": "http://snomed.info/sct"
-                        }
-                    ]
                 },
                 {
                     "id": "r3.zib_allergy_intolerance.patient",
@@ -97,11 +73,29 @@
                     "reference": "Patient/nl-core-patient-01"
                 },
                 {
+                    "id": "r3.zib_allergy_intolerance.category.allergie_categorie_codelijst",
+                    "label": "Soort allergie",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "Allergy to substance (419199007 in codesysteem http://snomed.info/sct)",
+                            "code": "419199007",
+                            "system": "http://snomed.info/sct"
+                        }
+                    ]
+                },
+                {
                     "id": "r3.zib_allergy_intolerance.note",
                     "label": "Toelichting",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                },
+                {
+                    "id": "r3.zib_allergy_intolerance.onset_date_time",
+                    "label": "Vastgesteld op",
                     "type": "SINGLE_VALUE",
                     "value": {
-                        "display": "Niet bekend"
+                        "display": "8 november 2008"
                     }
                 },
                 {
@@ -124,7 +118,7 @@
             "children": [
                 {
                     "id": "r3.zib_allergy_intolerance.reaction.severity.severity_codelist",
-                    "label": "Ernst",
+                    "label": "Ernst van de reactie",
                     "type": "MULTIPLE_GROUPED_VALUES",
                     "value": [
                         [
@@ -137,32 +131,8 @@
                     ]
                 },
                 {
-                    "id": "r3.zib_allergy_intolerance.reaction.description",
-                    "label": "Reactie beschrijving",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
-                },
-                {
-                    "id": "r3.zib_allergy_intolerance.reaction.onset",
-                    "label": "Reactie tijdstip",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
-                },
-                {
-                    "id": "r3.zib_allergy_intolerance.reaction.substance",
-                    "label": "Specifieke stof",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
-                },
-                {
                     "id": "r3.zib_allergy_intolerance.reaction.manifestation",
-                    "label": "Symptoom",
+                    "label": "Klachten",
                     "type": "MULTIPLE_GROUPED_VALUES",
                     "value": [
                         [
@@ -175,12 +145,28 @@
                     ]
                 },
                 {
+                    "id": "r3.zib_allergy_intolerance.reaction.description",
+                    "label": "Reactie beschrijving",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                },
+                {
+                    "id": "r3.zib_allergy_intolerance.reaction.onset",
+                    "label": "Reactie tijdstip",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                },
+                {
+                    "id": "r3.zib_allergy_intolerance.reaction.substance",
+                    "label": "Specifieke stof",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                },
+                {
                     "id": "r3.zib_allergy_intolerance.reaction.exposure_route",
                     "label": "Wijze van blootstelling",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         }

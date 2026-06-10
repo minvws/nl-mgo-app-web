@@ -1,0 +1,73 @@
+{
+    "id": "r3.zib_alert",
+    "label": "Methicillin resistant staphylococcus aureus carrier",
+    "children": [
+        {
+            "children": [
+                {
+                    "id": "r3.zib_alert.code",
+                    "label": "Waarschuwing",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "Methicillin resistant staphylococcus aureus carrier",
+                            "code": "432415000",
+                            "system": "http://snomed.info/sct"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "summary.r3.zib_alert.group_period",
+            "label": "Periode",
+            "children": [
+                {
+                    "id": "r3.zib_alert.period",
+                    "label": "Vastgesteld op",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "1 juni 2010"
+                    }
+                },
+                {
+                    "id": "r3.zib_alert.period",
+                    "label": "Einddatum",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                }
+            ]
+        },
+        {
+            "id": "summary.r3.zib_alert.group_diagnosed_by",
+            "label": "Vastgeled door",
+            "children": [
+                {
+                    "id": "r3.zib_alert.author",
+                    "label": "Zorgverlener",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                },
+                {
+                    "id": "summary.organization",
+                    "label": "Zorgaanbieder",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                }
+            ]
+        },
+        {
+            "id": "Opties",
+            "label": "Opties",
+            "excludeFromPrint": true,
+            "children": [
+                {
+                    "id": "summary.show_details",
+                    "type": "REFERENCE_LINK",
+                    "label": "Bekijk alle gegevens",
+                    "reference": "Flag/zib-alert-01"
+                }
+            ]
+        }
+    ]
+}

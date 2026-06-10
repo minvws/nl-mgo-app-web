@@ -6,10 +6,8 @@
                 {
                     "id": "r3.nl_core_careplan.goal",
                     "label": "Behandeldoel",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_careplan.identifier",
@@ -31,18 +29,14 @@
                 {
                     "id": "r3.nl_core_careplan.period",
                     "label": "Periode",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_careplan.activity",
                     "label": "Verpleegkundige handeling",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         }

@@ -1,0 +1,130 @@
+{
+    "label": "Vaccinatieadvies",
+    "children": [
+        {
+            "children": [
+                {
+                    "id": "r3.zib_vaccination_recommendation.identifier",
+                    "label": "Identificatie",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "1f046007-8fdf-11ec-2006-020000000000"
+                        }
+                    ]
+                },
+                {
+                    "id": "r3.zib_vaccination_recommendation.subject",
+                    "label": "Onderwerp (Patiënt)",
+                    "type": "REFERENCE_VALUE",
+                    "display": "Johan XXX_Helleman",
+                    "reference": "Patient/nl-core-patient-01"
+                },
+                {
+                    "id": "r3.zib_vaccination_recommendation.order_status",
+                    "label": "Order status",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "Ordered (new in codesysteem http://hl7.org/fhir/v3/ActStatus)",
+                            "code": "new",
+                            "system": "http://hl7.org/fhir/v3/ActStatus"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "r3.zib_vaccination_recommendation.recommendation",
+            "label": "Vaccinatieadvies",
+            "children": [
+                {
+                    "id": "r3.zib_vaccination_recommendation.recommendation.date",
+                    "label": "Gewenste datum hervaccinatie",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "2019"
+                    }
+                },
+                {
+                    "id": "r3.zib_vaccination_recommendation.recommendation.vaccine_code",
+                    "label": "Product code",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "hepatitis A immunoglobulin (J06BB11 in codesysteem http://www.whocc.no/atc)",
+                            "code": "J06BB11",
+                            "system": "http://www.whocc.no/atc"
+                        }
+                    ]
+                },
+                {
+                    "id": "r3.zib_vaccination_recommendation.recommendation.date_criterion",
+                    "label": "Start date",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "2018"
+                        }
+                    ]
+                },
+                {
+                    "id": "r3.zib_vaccination_recommendation.recommendation.supporting_immunization",
+                    "label": "Vaccinatie",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "hepatitis A immunoglobulin"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "r3.zib_vaccination_recommendation.recommendation",
+            "label": "Vaccinatieadvies",
+            "children": [
+                {
+                    "id": "r3.zib_vaccination_recommendation.recommendation.date",
+                    "label": "Gewenste datum hervaccinatie",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "2022"
+                    }
+                },
+                {
+                    "id": "r3.zib_vaccination_recommendation.recommendation.vaccine_code",
+                    "label": "Product code",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "hepatitis B immunoglobulin (J06BB11 in codesysteem http://www.whocc.no/atc)",
+                            "code": "J06BB11",
+                            "system": "http://www.whocc.no/atc"
+                        }
+                    ]
+                },
+                {
+                    "id": "r3.zib_vaccination_recommendation.recommendation.date_criterion",
+                    "label": "Start date",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "2018"
+                        }
+                    ]
+                },
+                {
+                    "id": "r3.zib_vaccination_recommendation.recommendation.supporting_immunization",
+                    "label": "Vaccinatie",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "hepatitis B immunoglobulin"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

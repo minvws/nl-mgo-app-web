@@ -1,0 +1,431 @@
+import { type AppMessagesIds } from '@minvws/mgo-intl';
+
+export type SubHealthCategoryConfig = {
+    id: string;
+    heading: AppMessagesIds;
+    profiles: readonly string[];
+};
+
+export type HealthCategoryConfig = {
+    id: string;
+    icon: string;
+    heading: AppMessagesIds;
+    subheading: AppMessagesIds;
+    subcategories: readonly SubHealthCategoryConfig[];
+};
+
+export type MainHealthCategoryConfig = {
+    id: string;
+    heading: AppMessagesIds;
+    categories: readonly HealthCategoryConfig[];
+};
+
+const rawHealthCategoriesConfig = [
+    {
+        id: 'health',
+        heading: 'mhc_health.heading',
+        categories: [
+            {
+                id: 'problems',
+                icon: 'health_cross',
+                heading: 'hc_problems.heading',
+                subheading: 'hc_problems.subheading',
+                subcategories: [
+                    {
+                        id: 'medical_complaints',
+                        heading: 'zib_problem.heading',
+                        profiles: ['http://nictiz.nl/fhir/StructureDefinition/zib-Problem'],
+                    },
+                ],
+            },
+            {
+                id: 'allergies',
+                icon: 'allergy',
+                heading: 'hc_allergies.heading',
+                subheading: 'hc_allergies.subheading',
+                subcategories: [
+                    {
+                        id: 'allergies_intolerances',
+                        heading: 'zib_allergy_intolerance.heading',
+                        profiles: [
+                            'http://nictiz.nl/fhir/StructureDefinition/zib-AllergyIntolerance',
+                        ],
+                    },
+                ],
+            },
+            {
+                id: 'alerts',
+                icon: 'emergency_home',
+                heading: 'hc_alerts.heading',
+                subheading: 'hc_alerts.subheading',
+                subcategories: [
+                    {
+                        id: 'warnings',
+                        heading: 'zib_alert.heading',
+                        profiles: ['http://nictiz.nl/fhir/StructureDefinition/zib-Alert'],
+                    },
+                ],
+            },
+            {
+                id: 'vaccinations',
+                icon: 'syringe',
+                heading: 'hc_vaccinations.heading',
+                subheading: 'hc_vaccinations.subheading',
+                subcategories: [
+                    {
+                        id: 'vaccinations',
+                        heading: 'zib_vaccination.heading',
+                        profiles: [
+                            'http://nictiz.nl/fhir/StructureDefinition/zib-Vaccination',
+                            'http://nictiz.nl/fhir/StructureDefinition/imm-Vaccination-event',
+                        ],
+                    },
+                    {
+                        id: 'vaccination_recommendations',
+                        heading: 'zib_vaccination_recommendation.heading',
+                        profiles: [
+                            'http://nictiz.nl/fhir/StructureDefinition/zib-VaccinationRecommendation',
+                        ],
+                    },
+                ],
+            },
+            {
+                id: 'mental_wellbeing',
+                icon: 'psychology',
+                heading: 'hc_mental.heading',
+                subheading: 'hc_mental.subheading',
+                subcategories: [
+                    {
+                        id: 'mental_wellbeing_status',
+                        heading: 'zib_functional_or_mental_status.heading',
+                        profiles: [
+                            'http://nictiz.nl/fhir/StructureDefinition/zib-FunctionalOrMentalStatus',
+                        ],
+                    },
+                ],
+            },
+            {
+                id: 'lifestyle',
+                icon: 'nutrition',
+                heading: 'hc_lifestyle.heading',
+                subheading: 'hc_lifestyle.subheading',
+                subcategories: [
+                    {
+                        id: 'living_conditions',
+                        heading: 'zib_living_situation.heading',
+                        profiles: ['http://nictiz.nl/fhir/StructureDefinition/zib-LivingSituation'],
+                    },
+                    {
+                        id: 'drug_use',
+                        heading: 'zib_drug_use.heading',
+                        profiles: ['http://nictiz.nl/fhir/StructureDefinition/zib-DrugUse'],
+                    },
+                    {
+                        id: 'alcohol_use',
+                        heading: 'zib_alcohol_use.heading',
+                        profiles: ['http://nictiz.nl/fhir/StructureDefinition/zib-AlcoholUse'],
+                    },
+                    {
+                        id: 'smoking_status',
+                        heading: 'zib_tobacco_use.heading',
+                        profiles: ['http://nictiz.nl/fhir/StructureDefinition/zib-TobaccoUse'],
+                    },
+                    {
+                        id: 'nutrition_advice',
+                        heading: 'zib_nutrition_advice.heading',
+                        profiles: ['http://nictiz.nl/fhir/StructureDefinition/zib-NutritionAdvice'],
+                    },
+                    {
+                        id: 'family_situation',
+                        heading: 'zib_familiy_situation.heading',
+                        profiles: ['http://nictiz.nl/fhir/StructureDefinition/zib-FamilySituation'],
+                    },
+                    {
+                        id: 'social_participation',
+                        heading: 'zib_participation_in_society.heading',
+                        profiles: [
+                            'http://nictiz.nl/fhir/StructureDefinition/zib-ParticipationInSociety',
+                        ],
+                    },
+                ],
+            },
+        ],
+    },
+    {
+        id: 'care_treatment',
+        heading: 'mhc_care_treatment.heading',
+        categories: [
+            {
+                id: 'treatments',
+                icon: 'medical_services',
+                heading: 'hc_treatments.heading',
+                subheading: 'hc_treatments.subheading',
+                subcategories: [
+                    {
+                        id: 'treatment_procedures',
+                        heading: 'zib_procedure.heading',
+                        profiles: ['http://nictiz.nl/fhir/StructureDefinition/zib-Procedure'],
+                    },
+                    {
+                        id: 'planned_care_appointments',
+                        heading: 'zib_procedure_request.heading',
+                        profiles: [
+                            'http://nictiz.nl/fhir/StructureDefinition/zib-ProcedureRequest',
+                            'http://fhir.nl/fhir/StructureDefinition/nl-core-episodeofcare',
+                        ],
+                    },
+                ],
+            },
+            {
+                id: 'plans',
+                icon: 'patient_list',
+                heading: 'hc_plans.heading',
+                subheading: 'hc_plans.subheading',
+                subcategories: [
+                    {
+                        id: 'treatment_preferences',
+                        heading: 'zib_treatment_directive.heading',
+                        profiles: [
+                            'http://nictiz.nl/fhir/StructureDefinition/zib-TreatmentDirective',
+                        ],
+                    },
+                    {
+                        id: 'advance_directives',
+                        heading: 'zib_advance_directive.heading',
+                        profiles: [
+                            'http://nictiz.nl/fhir/StructureDefinition/zib-AdvanceDirective',
+                        ],
+                    },
+                    {
+                        id: 'care_plan',
+                        heading: 'zib_care_plan.heading',
+                        profiles: ['http://fhir.nl/fhir/StructureDefinition/nl-core-careplan'],
+                    },
+                ],
+            },
+            {
+                id: 'medication',
+                icon: 'pill',
+                heading: 'hc_medication.heading',
+                subheading: 'hc_medication.subheading',
+                subcategories: [
+                    {
+                        id: 'current_medication',
+                        heading: 'zib_medication_use.heading',
+                        profiles: ['http://nictiz.nl/fhir/StructureDefinition/zib-MedicationUse'],
+                    },
+                    {
+                        id: 'medication_agreements',
+                        heading: 'zib_medication_agreement.heading',
+                        profiles: [
+                            'http://nictiz.nl/fhir/StructureDefinition/zib-MedicationAgreement',
+                        ],
+                    },
+                    {
+                        id: 'medication_administration_plan',
+                        heading: 'zib_administration_agreement.heading',
+                        profiles: [
+                            'http://nictiz.nl/fhir/StructureDefinition/zib-AdministrationAgreement',
+                        ],
+                    },
+                ],
+            },
+            {
+                id: 'appointments',
+                icon: 'calendar_today',
+                heading: 'hc_appointments.heading',
+                subheading: 'hc_appointments.subheading',
+                subcategories: [
+                    {
+                        id: 'care_appointments',
+                        heading: 'eAfspraak_appointment.heading',
+                        profiles: [
+                            'http://nictiz.nl/fhir/StructureDefinition/eAfspraak-Appointment',
+                        ],
+                    },
+                    {
+                        id: 'care_contacts',
+                        heading: 'zib_encounter.heading',
+                        profiles: [
+                            'http://nictiz.nl/fhir/StructureDefinition/zib-Encounter',
+                            'http://nictiz.nl/fhir/StructureDefinition/gp-Encounter',
+                            'http://nictiz.nl/fhir/StructureDefinition/gp-EncounterReport',
+                        ],
+                    },
+                ],
+            },
+            {
+                id: 'documents',
+                icon: 'folder',
+                heading: 'hc_documents.heading',
+                subheading: 'hc_documents.subheading',
+                subcategories: [
+                    {
+                        id: 'documents',
+                        heading: 'ihe_mhd_minimal_document_reference.heading',
+                        profiles: [
+                            'http://nictiz.nl/fhir/StructureDefinition/IHE.MHD.Minimal.DocumentReference',
+                            'http://medmij.nl/fhir/StructureDefinition/bbs-DocumentReference',
+                        ],
+                    },
+                ],
+            },
+            {
+                id: 'medical_devices',
+                icon: 'health_and_safety',
+                heading: 'hc_devices.heading',
+                subheading: 'hc_devices.subheading',
+                subcategories: [
+                    {
+                        id: 'medical_aids',
+                        heading: 'zib_medical_device.heading',
+                        profiles: [
+                            'http://nictiz.nl/fhir/StructureDefinition/zib-MedicalDevice',
+                            'http://nictiz.nl/fhir/StructureDefinition/zib-MedicalDeviceProduct',
+                            'http://nictiz.nl/fhir/StructureDefinition/zib-MedicalDeviceRequest',
+                        ],
+                    },
+                ],
+            },
+        ],
+    },
+    {
+        id: 'examinations_results',
+        heading: 'mhc_examinations_results.heading',
+        categories: [
+            {
+                id: 'measurements',
+                icon: 'vital_signs',
+                heading: 'hc_measurements.heading',
+                subheading: 'hc_measurements.subheading',
+                subcategories: [
+                    {
+                        id: 'blood_pressure',
+                        heading: 'zib_blood_pressure.heading',
+                        profiles: ['http://nictiz.nl/fhir/StructureDefinition/zib-BloodPressure'],
+                    },
+                    {
+                        id: 'body_weight',
+                        heading: 'zib_body_weight.heading',
+                        profiles: ['http://nictiz.nl/fhir/StructureDefinition/zib-BodyWeight'],
+                    },
+                    {
+                        id: 'body_height',
+                        heading: 'zib_body_height.heading',
+                        profiles: ['http://nictiz.nl/fhir/StructureDefinition/zib-BodyHeight'],
+                    },
+                    {
+                        id: 'diagnostic_results',
+                        heading: 'gp_diagnostic_result.heading',
+                        profiles: ['http://nictiz.nl/fhir/StructureDefinition/gp-DiagnosticResult'],
+                    },
+                    {
+                        id: 'general_measurements',
+                        heading: 'zib_general_measurement.heading',
+                        profiles: [
+                            'http://nictiz.nl/fhir/StructureDefinition/zib-GeneralMeasurement',
+                        ],
+                    },
+                ],
+            },
+            {
+                id: 'lab_results',
+                icon: 'labs',
+                heading: 'hc_lab_results.heading',
+                subheading: 'hc_lab_results.subheading',
+                subcategories: [
+                    {
+                        id: 'laboratory_test_results',
+                        heading: 'zib_laboratory_test_result_observation.heading',
+                        profiles: [
+                            'http://nictiz.nl/fhir/StructureDefinition/zib-LaboratoryTestResult-Observation',
+                        ],
+                    },
+                    {
+                        id: 'gp_laboratory_results',
+                        heading: 'gp_laboratory_result.heading',
+                        profiles: ['http://nictiz.nl/fhir/StructureDefinition/gp-LaboratoryResult'],
+                    },
+                    {
+                        id: 'lab_specimens',
+                        heading: 'zib_laboratory_test_result_specimen.heading',
+                        profiles: [
+                            'http://nictiz.nl/fhir/StructureDefinition/zib-LaboratoryTestResult-Specimen',
+                        ],
+                    },
+                    {
+                        id: 'text_results',
+                        heading: 'zib_text_result.heading',
+                        profiles: ['http://nictiz.nl/fhir/StructureDefinition/zib-TextResult'],
+                    },
+                ],
+            },
+        ],
+    },
+    {
+        id: 'personal_administration',
+        heading: 'mhc_personal_administration.heading',
+        categories: [
+            {
+                id: 'patient',
+                icon: 'medical_information',
+                heading: 'hc_patient.heading',
+                subheading: 'hc_patient.subheading',
+                subcategories: [
+                    {
+                        id: 'personal_details',
+                        heading: 'zib_patient.heading',
+                        profiles: [
+                            'http://fhir.nl/fhir/StructureDefinition/nl-core-patient',
+                            'http://nictiz.nl/fhir/StructureDefinition/nl-core-Patient',
+                        ],
+                    },
+                    {
+                        id: 'payment_insurance_details',
+                        heading: 'zib_payer.heading',
+                        profiles: [
+                            'http://nictiz.nl/fhir/StructureDefinition/zib-Payer',
+                            'http://fhir.nl/fhir/StructureDefinition/nl-core-organization',
+                            'http://fhir.nl/fhir/StructureDefinition/nl-core-patient',
+                        ],
+                    },
+                    {
+                        id: 'contact_persons',
+                        heading: 'zib_contact_person.heading',
+                        profiles: [
+                            'http://nictiz.nl/fhir/StructureDefinition/nl-core-ContactPerson',
+                        ],
+                    },
+                ],
+            },
+            {
+                id: 'care_team',
+                icon: 'group',
+                heading: 'hc_care_team.heading',
+                subheading: 'hc_care_team.subheading',
+                subcategories: [
+                    {
+                        id: 'care_providers',
+                        heading: 'zib_care_team.heading',
+                        profiles: [
+                            'http://fhir.nl/fhir/StructureDefinition/nl-core-careteam',
+                            'http://fhir.nl/fhir/StructureDefinition/nl-core-practitioner',
+                        ],
+                    },
+                    {
+                        id: 'support_from_others',
+                        heading: 'zib_help_from_others.heading',
+                        profiles: ['http://nictiz.nl/fhir/StructureDefinition/zib-HelpFromOthers'],
+                    },
+                ],
+            },
+        ],
+    },
+] as const satisfies readonly MainHealthCategoryConfig[];
+
+export const healthCategoriesConfig: readonly MainHealthCategoryConfig[] =
+    rawHealthCategoriesConfig;
+
+export type LiteralMainHealthCategory = (typeof rawHealthCategoriesConfig)[number];
+export type LiteralHealthCategory = LiteralMainHealthCategory['categories'][number];
+export type LiteralSubHealthCategory = LiteralHealthCategory['subcategories'][number];

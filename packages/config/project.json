@@ -9,7 +9,10 @@
             "outputs": ["{projectRoot}/build"],
             "options": {
                 "cwd": "{projectRoot}",
-                "command": "cpx \"src/**/!(*.ts)\" build/"
+                "commands": [
+                    "pnpm exec cpx \"src/data-services/*.json\" build/data-services/",
+                    "pnpm exec tsx \"bin/write-health-categories-json.ts\""
+                ]
             }
         }
     }

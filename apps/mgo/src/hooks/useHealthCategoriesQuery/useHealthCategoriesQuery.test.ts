@@ -8,6 +8,7 @@ import {
 } from '$/config';
 import { Resource, useStore } from '$/store';
 import { faker } from '$test/faker';
+import { AppMessagesIds } from '@minvws/mgo-intl';
 import { useHealthCategoriesQuery } from './useHealthCategoriesQuery';
 import { SyncedQueryResult } from './useSyncedQueries';
 
@@ -51,7 +52,8 @@ type MinimalQueryConfig = {
 
 function mockSubcategoryConfig(profiles?: string[]): SubHealthCategoryConfig {
     return {
-        heading: faker.lorem.word(),
+        id: faker.string.uuid(),
+        heading: faker.lorem.word() as AppMessagesIds,
         profiles: profiles ?? [faker.lorem.word()],
     };
 }
@@ -60,8 +62,8 @@ function mockHealthCategoryConfig(subcategories?: SubHealthCategoryConfig[]): He
     return {
         id: faker.string.uuid(),
         icon: faker.lorem.word(),
-        heading: faker.lorem.word(),
-        subheading: faker.lorem.word(),
+        heading: faker.lorem.word() as AppMessagesIds,
+        subheading: faker.lorem.word() as AppMessagesIds,
         subcategories: subcategories ?? [mockSubcategoryConfig()],
     };
 }

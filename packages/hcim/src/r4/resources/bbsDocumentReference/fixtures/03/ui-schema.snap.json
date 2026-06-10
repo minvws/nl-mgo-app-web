@@ -1,0 +1,130 @@
+{
+    "label": "Onderzoek",
+    "children": [
+        {
+            "children": [
+                {
+                    "id": "r4.bbs_document_reference.author",
+                    "label": "Auteur",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "Cardioloog"
+                        },
+                        {
+                            "display": "Catharina Ziekenhuis Eindhoven, Radiotherapie, Algemeen ziekenhuis"
+                        }
+                    ]
+                },
+                {
+                    "id": "r4.bbs_document_reference.date",
+                    "label": "Datum tijd",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "22 augustus 2024 om 16:45:00 GMT+2"
+                    }
+                },
+                {
+                    "id": "r4.bbs_document_reference.subject",
+                    "label": "Patient",
+                    "type": "REFERENCE_VALUE",
+                    "display": "B. XXX-Aansluittest-B",
+                    "reference": "Patient/ImageAvailability-Patient-XXX-Aansluittest-B"
+                },
+                {
+                    "id": "r4.bbs_document_reference.type",
+                    "label": "Verrichting type",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "CT (77477000 in codesysteem http://snomed.info/sct)",
+                            "code": "77477000",
+                            "system": "http://snomed.info/sct"
+                        }
+                    ]
+                },
+                {
+                    "id": "r4.bbs_document_reference.master_identifier",
+                    "label": "Verslaginformatie identificatienummer",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "urn:uuid:a013c0cf-d4f9-4bc5-aa76-ac41347454bd"
+                    }
+                }
+            ]
+        },
+        {
+            "id": "r4.bbs_document_reference.content",
+            "label": "Inhoud",
+            "children": [
+                {
+                    "id": "r4.bbs_document_reference.content.format",
+                    "label": "Formaat",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "(1.2.840.10008.5.1.4.1.1.88.59 in codesysteem http://dicom.nema.org/resources/ontology/DCMUID)",
+                        "code": "1.2.840.10008.5.1.4.1.1.88.59",
+                        "system": "http://dicom.nema.org/resources/ontology/DCMUID"
+                    }
+                },
+                {
+                    "id": "MedMij PGO test CT",
+                    "type": "DOWNLOAD_LINK",
+                    "label": "MedMij PGO test CT",
+                    "url": "https://examplepacs.xis/wado/studies/1.3.12.2.1107.5.1.7.130290.30000024082216430327200000003/metadata"
+                }
+            ]
+        },
+        {
+            "id": "r4.bbs_document_reference.context",
+            "label": "Klinische context",
+            "children": [
+                {
+                    "id": "r4.bbs_document_reference.context.practice_setting",
+                    "label": "Afdeling specialisme",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "Radiological specialties (394734003 in codesysteem http://snomed.info/sct)",
+                            "code": "394734003",
+                            "system": "http://snomed.info/sct"
+                        }
+                    ]
+                },
+                {
+                    "id": "r4.bbs_document_reference.context.facility_type",
+                    "label": "Organisatie type",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "Algemeen ziekenhuis (V6 in codesysteem http://nictiz.nl/fhir/NamingSystem/organization-type)",
+                            "code": "V6",
+                            "system": "http://nictiz.nl/fhir/NamingSystem/organization-type"
+                        }
+                    ]
+                },
+                {
+                    "id": "r4.bbs_document_reference.context.source_patient_info",
+                    "label": "Patiënt informatie",
+                    "type": "REFERENCE_VALUE",
+                    "display": "B. XXX-Aansluittest-B",
+                    "reference": "Patient/ImageAvailability-Patient-XXX-Aansluittest-B"
+                },
+                {
+                    "id": "r4.bbs_document_reference.context.period",
+                    "label": "Verrichting eind datum",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                },
+                {
+                    "id": "r4.bbs_document_reference.context.period",
+                    "label": "Verrichting start datum",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "22 augustus 2024"
+                    }
+                }
+            ]
+        }
+    ]
+}

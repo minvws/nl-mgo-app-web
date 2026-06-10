@@ -1,15 +1,21 @@
-import womanWithPhoneLight from './illustrations/light/woman-with-phone.svg';
-import womanWithPhoneDark from './illustrations/dark/woman-with-phone.svg';
-import womanWithPhoneCheckLight from './illustrations/light/woman-with-phone-check.svg';
-import womanWithPhoneCheckDark from './illustrations/dark/woman-with-phone-check.svg';
-import womanOnCouchLight from './illustrations/light/woman-on-couch.svg';
-import womanOnCouchDark from './illustrations/dark/woman-on-couch.svg';
-import womanOnCouchSettingsLight from './illustrations/light/woman-on-couch-settings.svg';
-import womanOnCouchSettingsDark from './illustrations/dark/woman-on-couch-settings.svg';
-import womanOnCouchExclamationLight from './illustrations/light/woman-on-couch-exclamation.svg';
+import introductionDark from './illustrations/dark/introduction.svg';
 import womanOnCouchExclamationDark from './illustrations/dark/woman-on-couch-exclamation.svg';
+import womanOnCouchSettingsDark from './illustrations/dark/woman-on-couch-settings.svg';
+import womanOnCouchDark from './illustrations/dark/woman-on-couch.svg';
+import womanWithPhoneCheckDark from './illustrations/dark/woman-with-phone-check.svg';
+import womanWithPhoneDark from './illustrations/dark/woman-with-phone.svg';
+import introductionLight from './illustrations/light/introduction.svg';
+import womanOnCouchExclamationLight from './illustrations/light/woman-on-couch-exclamation.svg';
+import womanOnCouchSettingsLight from './illustrations/light/woman-on-couch-settings.svg';
+import womanOnCouchLight from './illustrations/light/woman-on-couch.svg';
+import womanWithPhoneCheckLight from './illustrations/light/woman-with-phone-check.svg';
+import womanWithPhoneLight from './illustrations/light/woman-with-phone.svg';
 
 export const illustrations = {
+    introduction: {
+        light: introductionLight,
+        dark: introductionDark,
+    },
     'woman-with-phone': {
         light: womanWithPhoneLight,
         dark: womanWithPhoneDark,

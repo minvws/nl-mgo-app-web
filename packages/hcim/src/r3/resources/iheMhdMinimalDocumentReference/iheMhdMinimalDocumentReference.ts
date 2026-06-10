@@ -4,6 +4,7 @@ import { generateUiSchema } from '@minvws/mgo-hcim-ui';
 import { map } from '@minvws/mgo-utils';
 import { type ResourceConfig } from '../../../resourceTypes.js';
 import { summary } from './summary.js';
+import { card } from './card.js';
 
 const profile = 'http://nictiz.nl/fhir/StructureDefinition/IHE.MHD.Minimal.DocumentReference'; // NOSONAR
 
@@ -45,4 +46,5 @@ export const iheMhdMinimalDocumentReference = {
     parse: parseIheMhdMinimalDocumentReference,
     uiSchema: generateUiSchema,
     summary,
+    card,
 } satisfies ResourceConfig<'R3', DocumentReference, IheMhdMinimalDocumentReference>;

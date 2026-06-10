@@ -48,7 +48,7 @@ he different profiles are ordered into categories. There are category levels, th
                         "heading": "zib_vaccination.heading",
                         "profiles": [
                             "http://nictiz.nl/fhir/StructureDefinition/zib-Vaccination",
-                            "http://nictiz.nl/fhir/StructureDefinition/nl-core-Vaccination-event"
+                            "http://nictiz.nl/fhir/StructureDefinition/imm-Vaccination-event"
                         ]
                     },
                     {

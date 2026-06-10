@@ -1,0 +1,130 @@
+{
+    "label": "Onderzoek",
+    "children": [
+        {
+            "children": [
+                {
+                    "id": "r4.bbs_document_reference.author",
+                    "label": "Auteur",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "Pieterssen, Orthopedisch chirurg"
+                        },
+                        {
+                            "display": "Stichting Spaarne Gasthuis, Radiologie, Algemeen ziekenhuis"
+                        }
+                    ]
+                },
+                {
+                    "id": "r4.bbs_document_reference.date",
+                    "label": "Datum tijd",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "3 maart 2020 om 12:00:00 GMT+1"
+                    }
+                },
+                {
+                    "id": "r4.bbs_document_reference.subject",
+                    "label": "Patient",
+                    "type": "REFERENCE_VALUE",
+                    "display": "de Graaff",
+                    "reference": "Patient/ImageAvailability-Patient-De-Graaff"
+                },
+                {
+                    "id": "r4.bbs_document_reference.type",
+                    "label": "Verrichting type",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "MRI van linker bovenbeen (16831000087101 in codesysteem http://snomed.info/sct)",
+                            "code": "16831000087101",
+                            "system": "http://snomed.info/sct"
+                        }
+                    ]
+                },
+                {
+                    "id": "r4.bbs_document_reference.master_identifier",
+                    "label": "Verslaginformatie identificatienummer",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "urn:uuid:e5864703-93bd-46dc-9754-fcd2c0f16489"
+                    }
+                }
+            ]
+        },
+        {
+            "id": "r4.bbs_document_reference.content",
+            "label": "Inhoud",
+            "children": [
+                {
+                    "id": "r4.bbs_document_reference.content.format",
+                    "label": "Formaat",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "(1.2.840.10008.5.1.4.1.1.88.59 in codesysteem http://dicom.nema.org/resources/ontology/DCMUID)",
+                        "code": "1.2.840.10008.5.1.4.1.1.88.59",
+                        "system": "http://dicom.nema.org/resources/ontology/DCMUID"
+                    }
+                },
+                {
+                    "id": "MRI van linker bovenbeen",
+                    "type": "DOWNLOAD_LINK",
+                    "label": "MRI van linker bovenbeen",
+                    "url": "https://examplepacs.xis/wado/metadata"
+                }
+            ]
+        },
+        {
+            "id": "r4.bbs_document_reference.context",
+            "label": "Klinische context",
+            "children": [
+                {
+                    "id": "r4.bbs_document_reference.context.practice_setting",
+                    "label": "Afdeling specialisme",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "Radiological specialties (394734003 in codesysteem http://snomed.info/sct)",
+                            "code": "394734003",
+                            "system": "http://snomed.info/sct"
+                        }
+                    ]
+                },
+                {
+                    "id": "r4.bbs_document_reference.context.facility_type",
+                    "label": "Organisatie type",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "Algemeen ziekenhuis (V6 in codesysteem http://nictiz.nl/fhir/NamingSystem/organization-type)",
+                            "code": "V6",
+                            "system": "http://nictiz.nl/fhir/NamingSystem/organization-type"
+                        }
+                    ]
+                },
+                {
+                    "id": "r4.bbs_document_reference.context.source_patient_info",
+                    "label": "Patiënt informatie",
+                    "type": "REFERENCE_VALUE",
+                    "display": "de Graaff",
+                    "reference": "Patient/ImageAvailability-Patient-De-Graaff"
+                },
+                {
+                    "id": "r4.bbs_document_reference.context.period",
+                    "label": "Verrichting eind datum",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                },
+                {
+                    "id": "r4.bbs_document_reference.context.period",
+                    "label": "Verrichting start datum",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "3 maart 2020"
+                    }
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,61 @@
+{
+    "id": "r3.zib_living_situation",
+    "label": "Eengezinswoning",
+    "children": [
+        {
+            "children": [
+                {
+                    "id": "r3.zib_living_situation.value_codeable_concept",
+                    "label": "Woontype",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "Eengezinswoning",
+                            "code": "EENGEZW",
+                            "system": "urn:oid:2.16.840.1.113883.2.4.3.11.60.40.4.13.1"
+                        }
+                    ]
+                },
+                {
+                    "id": "r3.zib_living_situation.effective_datetime",
+                    "label": "Laats bijgewerkt",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "30 juni 2016"
+                    }
+                }
+            ]
+        },
+        {
+            "id": "summary.r3.zib_living_situation.group_prescriber",
+            "label": "Vastgelegd door",
+            "children": [
+                {
+                    "id": "fhir.x.performer",
+                    "label": "Zorgverlener",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                },
+                {
+                    "id": "summary.organization",
+                    "label": "Zorgaanbieder",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                }
+            ]
+        },
+        {
+            "id": "Opties",
+            "label": "Opties",
+            "excludeFromPrint": true,
+            "children": [
+                {
+                    "id": "summary.show_details",
+                    "type": "REFERENCE_LINK",
+                    "label": "Bekijk alle gegevens",
+                    "reference": "Observation/zib-livingsituation-01"
+                }
+            ]
+        }
+    ]
+}

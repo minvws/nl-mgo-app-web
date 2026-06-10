@@ -5,7 +5,7 @@
             "children": [
                 {
                     "id": "r3.nl_core_episodeofcare.period",
-                    "label": "Begin datum",
+                    "label": "Begindatum",
                     "type": "SINGLE_VALUE",
                     "value": {
                         "display": "6 februari 2019"
@@ -27,11 +27,9 @@
                 },
                 {
                     "id": "r3.nl_core_episodeofcare.period",
-                    "label": "Eind datum",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "label": "Einddatum",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_episodeofcare.identifier",

@@ -269,9 +269,33 @@
   ],
   "r3.zib_alert": [
   ],
+  "r3.zib_alert.author": [
+  ],
+  "r3.zib_alert.code": [
+  ],
   "r3.zib_alert.identifier": [
   ],
+  "r3.zib_alert.period.end": [
+  ],
+  "r3.zib_alert.period.start": [
+  ],
+  "r3.zib_allergy_intolerance.category.allergie_categorie_codelijst": [
+  ],
+  "r3.zib_allergy_intolerance.clinical_status.allergie_status_codelijst": [
+  ],
+  "r3.zib_allergy_intolerance.criticality.critical_extent_codelist": [
+  ],
+  "r3.zib_allergy_intolerance.last_occurrence": [
+  ],
+  "r3.zib_allergy_intolerance.note": [
+  ],
+  "r3.zib_allergy_intolerance.onset_date_time": [
+  ],
+  "r3.zib_allergy_intolerance.reaction.manifestation": [
+  ],
   "r3.zib_allergy_intolerance.reaction.severity.severity_codelist": [
+  ],
+  "r3.zib_allergy_intolerance.verification_status": [
   ],
   "r3.zib_blood_pressure.component.diastolic_bp.value_quantity": [
   ],
@@ -279,13 +303,21 @@
   ],
   "r3.zib_body_weight.clothing": [
   ],
+  "r3.zib_drug_use.component.drug_or_medication_type.value_codeable_concept": [
+  ],
   "r3.zib_encounter.hospitalization": [
   ],
   "r3.zib_encounter.participant": [
   ],
   "r3.zib_family_situation.children": [
   ],
+  "r3.zib_family_situation.children.date_time": [
+  ],
   "r3.zib_family_situation.children.living_at_home": [
+  ],
+  "r3.zib_family_situation.component.number_of_children_living_at_home.value_quantity": [
+  ],
+  "r3.zib_functional_or_mental_status.effective_period.start": [
   ],
   "r3.zib_help_from_others": [
   ],
@@ -298,8 +330,6 @@
   "r3.zib_laboratory_test_result_observation.interpretation": [
   ],
   "r3.zib_laboratory_test_result_observation.lab_test": [
-  ],
-  "r3.zib_laboratory_test_result_observation.performer": [
   ],
   "r3.zib_laboratory_test_result_observation.reference_range.type": [
   ],
@@ -317,7 +347,15 @@
   ],
   "r3.zib_laboratory_test_result_substance": [
   ],
+  "r3.zib_living_situation": [
+  ],
+  "r3.zib_living_situation.comment": [
+  ],
   "r3.zib_living_situation.effective": [
+  ],
+  "r3.zib_living_situation.effective_datetime": [
+  ],
+  "r3.zib_living_situation.value_codeable_concept": [
   ],
   "r3.zib_medical_device.body_site.coding": [
   ],
@@ -367,7 +405,13 @@
   ],
   "r3.zib_nutrition_advice.orderer": [
   ],
+  "r3.zib_participation_in_society": [
+  ],
   "r3.zib_participation_in_society.component": [
+  ],
+  "r3.zib_participation_in_society.component.social_network.value_string": [
+  ],
+  "r3.zib_participation_in_society.component.work_situation.value_string": [
   ],
   "r3.zib_payer.beneficiary": [
   ],
@@ -397,15 +441,23 @@
   ],
   "r3.zib_procedure.body_site.procedure_laterality": [
   ],
+  "r3.zib_procedure.code": [
+  ],
   "r3.zib_procedure.focal_device": [
   ],
   "r3.zib_procedure.location": [
   ],
   "r3.zib_procedure.performed_period": [
   ],
+  "r3.zib_procedure.performed_period.end": [
+  ],
+  "r3.zib_procedure.performed_period.start": [
+  ],
   "r3.zib_procedure.performer.actor": [
   ],
   "r3.zib_procedure.procedure_method": [
+  ],
+  "r3.zib_procedure.reason_reference": [
   ],
   "r3.zib_procedure.report": [
   ],
@@ -426,6 +478,8 @@
   "r3.zib_text_result.performer": [
   ],
   "r3.zib_text_result.performer.actor": [
+  ],
+  "r3.zib_tobacco_use.component.typeOfTobaccoUsed.value_codeable_concept": [
   ],
   "r3.zib_treatment_directive.additional_sources": [
   ],

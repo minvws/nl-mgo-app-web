@@ -14,7 +14,7 @@ export interface ResourcesSlice {
         referenceId: string | undefined
     ) => Resource | undefined;
     getResourcesByProfiles: (
-        profile: string[],
+        profile: readonly string[],
         organizations?: HealthcareOrganization[]
     ) => Resource[];
 }

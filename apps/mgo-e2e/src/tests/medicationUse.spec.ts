@@ -60,7 +60,7 @@ test('User can see their medication use details', async ({
     });
 
     await test.step('Open medication details and match snapshot', async () => {
-        await pageHealthDataSummary.buttonDetails('r3.zib_medication_use').click();
+        await pageHealthDataSummary.buttonDetails().click();
         await expect(
             pageHealthDataDetail.heading(fhirMessage('r3.zib_medication_use'))
         ).toBeVisible();

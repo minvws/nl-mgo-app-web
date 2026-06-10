@@ -6,20 +6,8 @@
                 {
                     "id": "r3.gp_diagnostic_result.body_site",
                     "label": "Anatomische locatie",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
-                },
-                {
-                    "id": "r3.gp_diagnostic_result.performer",
-                    "label": "Auteur",
-                    "type": "MULTIPLE_VALUES",
-                    "value": [
-                        {
-                            "display": "Dokter Bernard"
-                        }
-                    ]
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.gp_diagnostic_result.code",
@@ -59,10 +47,8 @@
                 {
                     "id": "r3.gp_diagnostic_result.related",
                     "label": "Gerelateerde meetuitslagen",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.gp_diagnostic_result.identifier",
@@ -77,10 +63,8 @@
                 {
                     "id": "r3.gp_diagnostic_result.method",
                     "label": "Meetmethode",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.gp_diagnostic_result.subject",
@@ -92,18 +76,14 @@
                 {
                     "id": "r3.gp_diagnostic_result.status.result_status_codelist",
                     "label": "Resultaat status",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.gp_diagnostic_result.comment",
                     "label": "Toelichting",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.gp_diagnostic_result.value_quantity",
@@ -112,6 +92,16 @@
                     "value": {
                         "display": "120 /min"
                     }
+                },
+                {
+                    "id": "r3.gp_diagnostic_result.performer",
+                    "label": "Zorgverlener",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "Dokter Bernard"
+                        }
+                    ]
                 }
             ]
         }

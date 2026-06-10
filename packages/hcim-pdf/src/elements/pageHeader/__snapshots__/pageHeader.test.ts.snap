@@ -1,0 +1,78 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`pageHeader 1`] = `
+{
+  "children": [
+    {
+      "kind": "element",
+      "margin": {
+        "bottom": 0,
+        "left": 0,
+        "right": 0,
+        "top": 0,
+      },
+      "padding": {
+        "bottom": 0,
+        "left": 0,
+        "right": 0,
+        "top": 0,
+      },
+      "schema": {
+        "content": "Summary",
+        "fontName": "Helvetica-Bold",
+        "fontSize": 24,
+        "lineHeight": 1.2,
+        "name": "groupHeading1",
+        "readOnly": true,
+        "type": "text",
+      },
+      "type": "heading",
+    },
+    {
+      "kind": "element",
+      "margin": {
+        "bottom": 0,
+        "left": 1.411111111111111,
+        "right": 0,
+        "top": 0,
+      },
+      "padding": {
+        "bottom": 0,
+        "left": 0,
+        "right": 0,
+        "top": 0,
+      },
+      "schema": {
+        "content": "Saved today",
+        "fontColor": "#5D5D5D",
+        "fontName": "Helvetica",
+        "fontSize": 10,
+        "lineHeight": 1.2,
+        "name": "text2",
+        "readOnly": true,
+        "type": "text",
+      },
+      "type": "text",
+    },
+  ],
+  "columnWidths": [
+    "fill",
+    63.49999999999999,
+  ],
+  "kind": "element",
+  "layout": "row",
+  "margin": {
+    "bottom": 0,
+    "left": 0,
+    "right": 0,
+    "top": 0,
+  },
+  "padding": {
+    "bottom": 0,
+    "left": 0,
+    "right": 0,
+    "top": 0,
+  },
+  "type": "row",
+}
+`;

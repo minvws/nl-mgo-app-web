@@ -43,7 +43,6 @@ export const summary: SummarySchemaFunction<
         label: capitalize(resource.code?.coding.at(0)?.display) || formatMessage(i18n),
         children: [
             {
-                id: `summary.${i18n}.default`,
                 children: [
                     ...ui.oneOfValueX(`summary.${i18n}.effective`, resource, 'effective'),
                     ...ui.oneOfValueX(`summary.${i18n}.value`, resource),
@@ -72,11 +71,11 @@ export const summary: SummarySchemaFunction<
                 id: `summary.${i18n}.group_performer`,
                 label: formatMessage(`summary.${i18n}.group_performer`),
                 children: [
-                    ui.reference(`summary.${i18n}.performer`, resource.performer),
+                    ui.reference(`fhir.x.performer`, resource.performer),
                     common.organization(context, context.organization),
                 ],
             },
-            common.summaryOptions(context, i18n, resource),
+            common.summaryOptions(context, resource),
         ],
     };
 };

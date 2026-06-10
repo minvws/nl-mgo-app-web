@@ -23,10 +23,8 @@
                 {
                     "id": "r3.nl_core_relatedperson.period",
                     "label": "Periode",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_relatedperson.relationship",
@@ -69,18 +67,14 @@
                 {
                     "id": "r3.nl_core_humanname.family.humanname_partner_name",
                     "label": "Geslachtsnaam partner",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_humanname.given.initials",
                     "label": "Initialen",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_humanname.text",
@@ -93,26 +87,20 @@
                 {
                     "id": "r3.nl_core_humanname.given.call_name",
                     "label": "Roepnaam",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_humanname.humanname_assembly_order",
                     "label": "Voorkeursvolgorde van de naamdelen.",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_humanname.given.birth_name",
                     "label": "Voornaam",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_humanname.family.humanname_own_prefix",
@@ -125,10 +113,8 @@
                 {
                     "id": "r3.nl_core_humanname.family.humanname_partner_prefix",
                     "label": "Voorvoegsel geslachtsnaam partner",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         },
@@ -181,10 +167,8 @@
                 {
                     "id": "r3.nl_core_contactpoint.telecom_type",
                     "label": "Telecom type",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_contactpoint.system",
@@ -219,10 +203,8 @@
                 {
                     "id": "r3.nl_core_address.line.additional_locator",
                     "label": "Aanduiding bij huisnummer",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_address.address_type",
@@ -247,26 +229,20 @@
                 {
                     "id": "r3.nl_core_address.type",
                     "label": "Adres type",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_address.line.unit_id",
                     "label": "Extra informatie",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_address.district",
                     "label": "Gemeente",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_address.line.house_number",

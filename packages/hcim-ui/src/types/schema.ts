@@ -10,6 +10,10 @@ export interface DisplayValue {
     system?: string;
 }
 
+export interface EmptyValue extends BaseUiElement<'EMPTY_VALUE'> {
+    display: string;
+}
+
 export interface SingleValue extends BaseUiElement<'SINGLE_VALUE'> {
     value: DisplayValue | undefined;
 }
@@ -38,6 +42,7 @@ export interface ReferenceLink extends BaseUiElement<'REFERENCE_LINK'> {
 }
 
 export type UiElement =
+    | EmptyValue
     | SingleValue
     | MultipleValues
     | MultipleGroupedValues

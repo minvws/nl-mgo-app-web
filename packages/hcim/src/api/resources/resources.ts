@@ -28,3 +28,8 @@ export type MgoResource<V extends FhirVersion = FhirVersion> = FhirR3R4<
     MgoResourceR3,
     MgoResourceR4
 >;
+
+export type MgoResourceWithProfile<
+    P extends MgoResource<V>['profile'],
+    V extends FhirVersion = FhirVersion,
+> = Extract<MgoResource<V>, { profile: P }>;

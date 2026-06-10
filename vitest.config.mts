@@ -6,6 +6,7 @@ export default defineConfig({
             provider: 'v8',
             include: ['packages/*/src/**/*.{ts,tsx}', 'apps/*/src/**/*.{ts,tsx}'],
             exclude: [
+                'apps/dicom-api/**',
                 'apps/hcim-api/**',
                 'apps/mgo-e2e/**',
                 'apps/*/test/*',
@@ -15,6 +16,7 @@ export default defineConfig({
                 'packages/fhir-data/resource-labels/*',
                 'packages/fhir-data/schema-generator/*',
                 'packages/hcim-labels/**',
+                'packages/ts-json-schema/**',
                 '**/?*.config.ts',
                 '**/?*.stories.tsx',
                 '**/?*.d.ts',

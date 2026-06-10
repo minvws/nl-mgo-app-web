@@ -1,5 +1,5 @@
 /**
- * @see: https://simplifier.net/packages/nictiz.fhir.nl.r4.nl-core/0.8.0-beta.1/files/1946006
+ * @see: https://simplifier.net/packages/nictiz.fhir.nl.r4.immunization/2.0.0/files/2641659
  */
 export const vaccinationMotiveValueSet = [
     {

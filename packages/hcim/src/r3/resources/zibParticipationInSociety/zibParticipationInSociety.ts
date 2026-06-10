@@ -4,6 +4,8 @@ import { generateUiSchema } from '@minvws/mgo-hcim-ui';
 import { type ResourceConfig } from '../../../resourceTypes.js';
 import { omitUndefined } from '../../../utils/index.js';
 import { parseNlCoreObservationBase } from '../nlCoreObservation/nlCoreObservation.js';
+import { card } from './card.js';
+import { summary } from './summary.js';
 
 const profile = 'http://nictiz.nl/fhir/StructureDefinition/zib-ParticipationInSociety'; // NOSONAR
 
@@ -13,6 +15,30 @@ const profile = 'http://nictiz.nl/fhir/StructureDefinition/zib-ParticipationInSo
 function parseZibParticipationInSociety(resource: Observation) {
     const { comment, effectiveDateTime, effectivePeriod, identifier, performer, subject } =
         parseNlCoreObservationBase(resource);
+
+    const component = parseObservationComponents(resource.component, {
+        socialNetwork: {
+            coding: {
+                system: 'http://snomed.info/sct', // NOSONAR
+                code: '365469004',
+            },
+            type: 'string',
+        },
+        hobby: {
+            coding: {
+                system: 'http://snomed.info/sct', // NOSONAR
+                code: '405081003',
+            },
+            type: 'string',
+        },
+        workSituation: {
+            coding: {
+                system: 'http://snomed.info/sct', // NOSONAR
+                code: '364703007',
+            },
+            type: 'string',
+        },
+    });
 
     return {
         ...parse.resourceMeta(resource, profile, 'R3'),
@@ -28,30 +54,11 @@ function parseZibParticipationInSociety(resource: Observation) {
 
         // HCIM ParticipationInSociety-v3.1(2017EN)
         comment,
-        component: {
-            ...parseObservationComponents(resource.component, {
-                socialNetwork: {
-                    coding: {
-                        system: 'http://snomed.info/sct', // NOSONAR
-                        code: '365469004',
-                    },
-                    type: 'string',
-                },
-                hobby: {
-                    coding: {
-                        system: 'http://snomed.info/sct', // NOSONAR
-                        code: '405081003',
-                    },
-                    type: 'string',
-                },
-                workSituation: {
-                    coding: {
-                        system: 'http://snomed.info/sct', // NOSONAR
-                        code: '364703007',
-                    },
-                    type: 'string',
-                },
-            }),
+        component: component && {
+            ...component,
+            socialNetwork: component.socialNetwork?.[0],
+            hobby: component.hobby?.[0],
+            workSituation: component.workSituation?.[0],
         },
     };
 }
@@ -62,4 +69,6 @@ export const zibParticipationInSociety = {
     profile,
     parse: parseZibParticipationInSociety,
     uiSchema: generateUiSchema,
+    card,
+    summary,
 } satisfies ResourceConfig<'R3', Observation, ZibParticipationInSociety>;

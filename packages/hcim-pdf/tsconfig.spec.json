@@ -1,0 +1,28 @@
+{
+    "extends": "../../tsconfig.base.lib.json",
+    "compilerOptions": {
+        "outDir": "../../out-tsc/mgo-hcim-pdf/vitest",
+        "tsBuildInfoFile": "../../out-tsc/mgo-hcim-pdf/tsconfig.spec.tsbuildinfo",
+        "emitDeclarationOnly": false,
+        "types": ["vitest/importMeta", "vitest", "node"],
+        "paths": {
+            "$test": ["./test/index.ts"],
+            "$test/*": ["./test/*"]
+        }
+    },
+    "include": [
+        "vitest.config.ts",
+        "src/**/*.test.ts",
+        "src/**/*.d.ts",
+        "src/**/fixtures/**/*.ts",
+        "test/**/*.ts",
+        "test/**/*.d.ts",
+        "src/**/*.json"
+    ],
+    "exclude": ["src/**/*.snap.json"],
+    "references": [
+        {
+            "path": "./tsconfig.lib.json"
+        }
+    ]
+}

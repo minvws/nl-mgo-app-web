@@ -7,6 +7,12 @@ import { faker } from '@faker-js/faker';
 import { useConfig } from '@minvws/mgo-ui';
 import { MockWorker } from './MockWorker';
 
+/**
+ * TZ identifier
+ * @see https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+ */
+process.env.TZ = 'Europe/Amsterdam';
+
 configure({
     // Remove the huge error output from `testing-library`
     getElementError(message) {
@@ -25,12 +31,14 @@ vi.mock('zustand');
 vi.mock('$/config/app/app', () => ({
     appConfig: {
         enable_debug_logging: true,
+        enable_debug_mode: true,
         enable_missing_translation_errors: true,
         load_url: faker.internet.url(),
         dva_url: faker.internet.url(),
         pft_url: faker.internet.url(),
         organizations_url: faker.internet.url(),
         data_service_endpoints_url: faker.internet.url(),
+        data_service_auth_organization_ids: [],
     },
 }));
 

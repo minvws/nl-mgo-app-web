@@ -106,10 +106,8 @@
             {
                 "id": "r3.zib_administration_schedule.repeat.duration",
                 "label": "Toedieninsgduur",
-                "type": "SINGLE_VALUE",
-                "value": {
-                    "display": "Niet bekend"
-                }
+                "type": "EMPTY_VALUE",
+                "display": "Niet bekend"
             },
             {
                 "id": "r3.zib_administration_schedule.repeat.frequency",
@@ -122,10 +120,8 @@
             {
                 "id": "r3.zib_administration_schedule.repeat.frequency_max",
                 "label": "Maximum waarde",
-                "type": "SINGLE_VALUE",
-                "value": {
-                    "display": "Niet bekend"
-                }
+                "type": "EMPTY_VALUE",
+                "display": "Niet bekend"
             },
             {
                 "id": "r3.zib_administration_schedule.repeat.period",
@@ -138,26 +134,20 @@
             {
                 "id": "r3.zib_administration_schedule.repeat.day_of_week",
                 "label": "Weekdagen",
-                "type": "SINGLE_VALUE",
-                "value": {
-                    "display": "Niet bekend"
-                }
+                "type": "EMPTY_VALUE",
+                "display": "Niet bekend"
             },
             {
                 "id": "r3.zib_administration_schedule.repeat.time_of_day",
                 "label": "Toedientijd",
-                "type": "SINGLE_VALUE",
-                "value": {
-                    "display": "Niet bekend"
-                }
+                "type": "EMPTY_VALUE",
+                "display": "Niet bekend"
             },
             {
                 "id": "r3.zib_administration_schedule.repeat.when",
                 "label": "Dagdeel",
-                "type": "SINGLE_VALUE",
-                "value": {
-                    "display": "Niet bekend"
-                }
+                "type": "EMPTY_VALUE",
+                "display": "Niet bekend"
             }
         ]
     }

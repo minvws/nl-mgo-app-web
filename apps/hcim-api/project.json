@@ -10,7 +10,6 @@
             "dependsOn": ["@minvws/mgo-hcim-api:build-js", "@minvws/mgo-hcim-api:build-schema"]
         },
         "build-js": {
-            "cache": true,
             "executor": "@nx/vite:build",
             "dependsOn": ["^build"],
             "outputs": ["{projectRoot}/build/mgo-hcim-api.iife.js"],
@@ -21,7 +20,6 @@
             }
         },
         "build-schema": {
-            "cache": true,
             "executor": "nx:run-commands",
             "dependsOn": ["^build", "build-js"],
             "outputs": ["{projectRoot}/build/mgo-hcim-api.schema.json"],

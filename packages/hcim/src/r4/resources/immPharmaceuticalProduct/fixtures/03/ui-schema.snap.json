@@ -1,0 +1,113 @@
+{
+    "label": "Farmaceutisch product",
+    "children": [
+        {
+            "children": [
+                {
+                    "id": "r4.imm_pharmaceutical_product.batch.lot_number",
+                    "label": "Batchnummer",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                },
+                {
+                    "id": "r4.imm_pharmaceutical_product.form",
+                    "label": "Farmaceutische vorm",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "Tablet dose form (qualifier value) (385055001 in codesysteem http://snomed.info/sct)",
+                            "code": "385055001",
+                            "system": "http://snomed.info/sct"
+                        }
+                    ]
+                },
+                {
+                    "id": "r4.imm_pharmaceutical_product.description",
+                    "label": "Omschrijving",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "Oxycodone"
+                    }
+                },
+                {
+                    "id": "r4.imm_pharmaceutical_product.identifier",
+                    "label": "Serienummer",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                }
+            ]
+        },
+        {
+            "id": "r4.imm_pharmaceutical_product.code",
+            "label": "Code",
+            "children": [
+                {
+                    "id": "r4.imm_pharmaceutical_product.code.text",
+                    "label": "Product code",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                },
+                {
+                    "id": "r4.imm_pharmaceutical_product.code.coding",
+                    "label": "Product code",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "Oral Form Oxycodone (product) (430127000 in codesysteem http://snomed.info/sct)",
+                            "code": "430127000",
+                            "system": "http://snomed.info/sct"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "r4.imm_pharmaceutical_product.ingredient",
+            "label": "Ingrediënt",
+            "children": [
+                {
+                    "id": "r4.imm_pharmaceutical_product.ingredient.item_reference",
+                    "label": "Ingrediënt",
+                    "type": "REFERENCE_VALUE",
+                    "display": null,
+                    "reference": "#sub03"
+                },
+                {
+                    "id": "r4.imm_pharmaceutical_product.ingredient.strength",
+                    "label": "Sterkte",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "5"
+                    }
+                },
+                {
+                    "id": "r4.imm_pharmaceutical_product.ingredient.strength",
+                    "label": "Sterkte",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "1"
+                    }
+                }
+            ]
+        },
+        {
+            "id": "r4.imm_pharmaceutical_product.ingredient",
+            "label": "Ingrediënt",
+            "children": [
+                {
+                    "id": "r4.imm_pharmaceutical_product.ingredient.item_reference",
+                    "label": "Ingrediënt",
+                    "type": "REFERENCE_VALUE",
+                    "display": null,
+                    "reference": "#sub04"
+                },
+                {
+                    "id": "r4.imm_pharmaceutical_product.ingredient.strength",
+                    "label": "Sterkte",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                }
+            ]
+        }
+    ]
+}

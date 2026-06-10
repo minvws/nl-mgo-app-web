@@ -7,4 +7,5 @@
 
 export * from './nlCoreAddressInformation/nlCoreAddressInformation.js';
 export * from './nlCoreContactInformation/nlCoreContactInformation.js';
+export * from './nlCoreContactPerson/nlCoreContactPerson.js';
 export * from './nlCoreNameInformation/nlCoreNameInformation.js';

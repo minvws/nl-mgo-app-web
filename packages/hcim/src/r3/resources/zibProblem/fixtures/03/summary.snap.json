@@ -3,7 +3,6 @@
     "label": "Fracture of wrist (disorder)",
     "children": [
         {
-            "id": "summary.r3.zib_problem.default",
             "children": [
                 {
                     "id": "r3.zib_problem.code",
@@ -20,10 +19,8 @@
                 {
                     "id": "r3.zib_problem.body_site",
                     "label": "Locatie in het lichaam",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_problem.clinical_status",
@@ -72,16 +69,14 @@
             ]
         },
         {
-            "id": "summary.r3.zib_problem.group_health_professional",
+            "id": "summary.group_recorded_by",
             "label": "Vastgelegd door",
             "children": [
                 {
                     "id": "summary.organization",
                     "label": "Zorgaanbieder",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         },
@@ -91,9 +86,9 @@
             "excludeFromPrint": true,
             "children": [
                 {
-                    "id": "summary.r3.zib_problem.show_details",
+                    "id": "summary.show_details",
                     "type": "REFERENCE_LINK",
-                    "label": "Bekijk alle probleem gegevens",
+                    "label": "Bekijk alle gegevens",
                     "reference": "Condition/zib-problem-01"
                 }
             ]

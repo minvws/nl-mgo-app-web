@@ -63,10 +63,8 @@
                 {
                     "id": "r3.zib_text_result.performer",
                     "label": "Uitvoerder",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         }

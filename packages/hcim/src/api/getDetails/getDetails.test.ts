@@ -1,9 +1,5 @@
 import { faker } from '$test';
-import {
-    type HealthUiSchema,
-    type HealthUiSchemaFunction,
-    type SingleValue,
-} from '@minvws/mgo-hcim-ui';
+import { EmptyValue, type HealthUiSchema, type HealthUiSchemaFunction } from '@minvws/mgo-hcim-ui';
 import { expect, test, vi, type MockedFunction } from 'vitest';
 import { type ResourceConfig } from '../../resourceTypes.js';
 import { getResourceConfig } from '../getResourceConfig/getResourceConfig.js';
@@ -94,7 +90,7 @@ test('empty entries in the resulting ui schema are set with defaults', () => {
     });
 
     const result = getDetails(mgoResource as MgoResource<'R3'>);
-    const singleValueDisplay = (result?.children[0].children[0] as SingleValue).value?.display;
+    const singleValueDisplay = (result?.children[0].children[0] as EmptyValue)?.display;
 
     expect(singleValueDisplay).toBe(formatMessage('fhir.empty_value'));
 });

@@ -4,7 +4,7 @@
     "children": [
         {
             "id": "r3.zib_administration_schedule.repeat.bounds",
-            "label": "Begin datum",
+            "label": "Begindatum",
             "type": "SINGLE_VALUE",
             "value": {
                 "display": "6 februari 2019"
@@ -12,7 +12,7 @@
         },
         {
             "id": "r3.zib_administration_schedule.repeat.bounds",
-            "label": "Eind datum",
+            "label": "Einddatum",
             "type": "SINGLE_VALUE",
             "value": {
                 "display": "9 februari 2019"

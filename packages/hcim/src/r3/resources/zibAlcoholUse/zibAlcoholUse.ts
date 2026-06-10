@@ -3,6 +3,8 @@ import { parse, parseObservationComponents } from '@minvws/mgo-hcim-parse';
 import { generateUiSchema } from '@minvws/mgo-hcim-ui';
 import { type ResourceConfig } from '../../../resourceTypes.js';
 import { parseNlCoreObservationBase } from '../nlCoreObservation/nlCoreObservation.js';
+import { card } from './card.js';
+import { summary } from './summary.js';
 
 const profile = 'http://nictiz.nl/fhir/StructureDefinition/zib-AlcoholUse'; // NOSONAR
 
@@ -10,15 +12,18 @@ const profile = 'http://nictiz.nl/fhir/StructureDefinition/zib-AlcoholUse'; // N
  * @see: https://simplifier.net/packages/nictiz.fhir.nl.stu3.zib2017/2.2.18/files/2317134
  */
 function parseZibAlcoholUse(resource: Observation) {
-    const {
-        comment,
-        effectiveDateTime,
-        effectivePeriod,
-        identifier,
-        performer,
-        subject,
-        valueCodeableConcept,
-    } = parseNlCoreObservationBase(resource);
+    const { comment, effectivePeriod, identifier, performer, subject, valueCodeableConcept } =
+        parseNlCoreObservationBase(resource);
+
+    const component = parseObservationComponents(resource.component, {
+        amount: {
+            coding: {
+                system: 'http://snomed.info/sct', // NOSONAR
+                code: '160573003',
+            },
+            type: 'quantity',
+        },
+    });
 
     return {
         ...parse.resourceMeta(resource, profile, 'R3'),
@@ -26,22 +31,16 @@ function parseZibAlcoholUse(resource: Observation) {
         // HCIM BasicElements-v1.0(2017EN)
         identifier,
         subject,
-        effectiveDateTime,
         effectivePeriod,
         performer,
 
         // HCIM AlcoholUse-v3.1(2017EN)
         valueCodeableConcept,
         comment,
-        component: parseObservationComponents(resource.component, {
-            amount: {
-                coding: {
-                    system: 'http://snomed.info/sct', // NOSONAR
-                    code: '160573003',
-                },
-                type: 'quantity',
-            },
-        }),
+        component: component && {
+            ...component,
+            amount: component.amount?.[0],
+        },
     };
 }
 
@@ -51,4 +50,6 @@ export const zibAlcoholUse = {
     profile,
     parse: parseZibAlcoholUse,
     uiSchema: generateUiSchema,
+    card,
+    summary,
 } satisfies ResourceConfig<'R3', Observation, ZibAlcoholUse>;

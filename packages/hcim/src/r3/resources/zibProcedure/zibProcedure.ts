@@ -5,6 +5,8 @@ import { map } from '@minvws/mgo-utils';
 import { type ResourceConfig } from '../../../resourceTypes.js';
 import { parseFocalDevice, type FocalDevice } from './elements/focalDevice/focalDevice.js';
 import { parsePerformer, type Performer } from './elements/performer/performer.js';
+import { summary } from './summary.js';
+import { card } from './card.js';
 
 const profile = 'http://nictiz.nl/fhir/StructureDefinition/zib-Procedure'; // NOSONAR
 
@@ -54,4 +56,6 @@ export const zibProcedure = {
     profile,
     parse: parseZibProcedure,
     uiSchema: generateUiSchema,
+    summary: summary,
+    card: card,
 } satisfies ResourceConfig<'R3', Procedure, ZibProcedure>;

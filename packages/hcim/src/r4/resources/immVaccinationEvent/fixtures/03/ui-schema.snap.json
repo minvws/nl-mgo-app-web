@@ -1,0 +1,142 @@
+{
+    "label": "Vaccinatie",
+    "children": [
+        {
+            "children": [
+                {
+                    "id": "r4.imm_vaccination_event.occurrence_date_time",
+                    "label": "Datum van de vaccinatie",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "3 juni 2012"
+                    }
+                },
+                {
+                    "id": "r4.imm_vaccination_event.dose_quantity",
+                    "label": "Dosis",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "1 milliliter"
+                    }
+                },
+                {
+                    "id": "r4.imm_vaccination_event.pharmaceutical_product",
+                    "label": "Farmaceutisch product",
+                    "type": "REFERENCE_VALUE",
+                    "display": "HEPATITIS A, GEINACTIVEERD, INTACT VIRUS",
+                    "reference": "Medication/nl-core-Vaccination-03-PharmaceuticalProduct-01"
+                },
+                {
+                    "id": "r4.imm_vaccination_event.identifier",
+                    "label": "Identificatienummer",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                },
+                {
+                    "id": "r4.imm_vaccination_event.location",
+                    "label": "Locatie",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                },
+                {
+                    "id": "r4.imm_vaccination_event.patient",
+                    "label": "Patient",
+                    "type": "REFERENCE_VALUE",
+                    "display": "Patient, Johanna Petronella Maria (Jo) van Putten-van der Giessen",
+                    "reference": "Patient/nl-core-Patient-01"
+                },
+                {
+                    "id": "r4.imm_vaccination_event.vaccine_code",
+                    "label": "Product code",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "HEPATITIS A, GEINACTIVEERD, INTACT VIRUS (J07BC02 in codesysteem http://www.whocc.no/atc)",
+                            "code": "J07BC02",
+                            "system": "http://www.whocc.no/atc"
+                        }
+                    ]
+                },
+                {
+                    "id": "r4.imm_vaccination_event.protocol_applied",
+                    "label": "Protocol toegepast",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                },
+                {
+                    "id": "r4.imm_vaccination_event.performer",
+                    "label": "Toediener",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                },
+                {
+                    "id": "r4.imm_vaccination_event.route",
+                    "label": "Toedieningsweg",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "INTRAMUSCULAIR (2 in codesysteem urn:oid:2.16.840.1.113883.2.4.3.11.60.40.2.9.13.2)",
+                            "code": "2",
+                            "system": "urn:oid:2.16.840.1.113883.2.4.3.11.60.40.2.9.13.2"
+                        }
+                    ]
+                },
+                {
+                    "id": "r4.imm_vaccination_event.note",
+                    "label": "Toelichting",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                },
+                {
+                    "id": "r4.imm_vaccination_event.status",
+                    "label": "Vaccinatie gekregen?",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "completed"
+                    }
+                }
+            ]
+        },
+        {
+            "id": "r4.imm_vaccination_event.reason_code",
+            "label": "Vaccinatie",
+            "children": [
+                {
+                    "id": "r4.imm_vaccination_event.reason_code.vaccination_motive",
+                    "label": "Vaccinatie aanleiding",
+                    "type": "MULTIPLE_GROUPED_VALUES",
+                    "value": [
+                        [
+                            {
+                                "display": "Immunisatie nodig vanuit rijksvaccinatieprogramma (situatie) (159731000146104 in codesysteem http://snomed.info/sct)",
+                                "code": "159731000146104",
+                                "system": "http://snomed.info/sct"
+                            }
+                        ]
+                    ]
+                },
+                {
+                    "id": "r4.imm_vaccination_event.reason_code.vaccination_indication",
+                    "label": "Vaccinatie indicatie",
+                    "type": "MULTIPLE_GROUPED_VALUES",
+                    "value": [
+                        [
+                            {
+                                "display": "Kwetsbare oudere (bevinding) (404904002 in codesysteem http://snomed.info/sct)",
+                                "code": "404904002",
+                                "system": "http://snomed.info/sct"
+                            }
+                        ],
+                        [
+                            {
+                                "display": "Aandoening van long (aandoening) (19829001 in codesysteem http://snomed.info/sct)",
+                                "code": "19829001",
+                                "system": "http://snomed.info/sct"
+                            }
+                        ]
+                    ]
+                }
+            ]
+        }
+    ]
+}

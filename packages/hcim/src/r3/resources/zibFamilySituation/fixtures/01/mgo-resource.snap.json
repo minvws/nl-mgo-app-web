@@ -28,45 +28,39 @@
         "value": "Beide inwonende kinderen zijn zeer zelfstandig."
     },
     "component": {
-        "familyComposition": [
-            {
-                "valueCodeableConcept": {
-                    "_type": "codeableConcept",
-                    "text": "Woont samen met familie",
-                    "coding": [
-                        {
-                            "code": "160756002",
-                            "display": "Lives with relatives (finding)",
-                            "system": "http://snomed.info/sct"
-                        }
-                    ]
-                }
+        "familyComposition": {
+            "valueCodeableConcept": {
+                "_type": "codeableConcept",
+                "text": "Woont samen met familie",
+                "coding": [
+                    {
+                        "code": "160756002",
+                        "display": "Lives with relatives (finding)",
+                        "system": "http://snomed.info/sct"
+                    }
+                ]
             }
-        ],
-        "numberOfChildren": [
-            {
-                "valueQuantity": {
-                    "_type": "quantity",
-                    "value": 3,
-                    "comparator": null,
-                    "unit": null,
-                    "system": null,
-                    "code": null
-                }
+        },
+        "numberOfChildren": {
+            "valueQuantity": {
+                "_type": "quantity",
+                "value": 3,
+                "comparator": null,
+                "unit": null,
+                "system": null,
+                "code": null
             }
-        ],
-        "numberOfChildrenLivingAtHome": [
-            {
-                "valueQuantity": {
-                    "_type": "quantity",
-                    "value": 2,
-                    "comparator": null,
-                    "unit": null,
-                    "system": null,
-                    "code": null
-                }
+        },
+        "numberOfChildrenLivingAtHome": {
+            "valueQuantity": {
+                "_type": "quantity",
+                "value": 2,
+                "comparator": null,
+                "unit": null,
+                "system": null,
+                "code": null
             }
-        ],
+        },
         "careResponsibility": [
             {
                 "valueString": {

@@ -6,18 +6,14 @@
                 {
                     "id": "r3.zib_treatment_objective.expressed_by",
                     "label": "Auteur",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_treatment_objective.description",
                     "label": "Gewenst zorgresultaat",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_treatment_objective.identifier",
@@ -39,18 +35,14 @@
                 {
                     "id": "r3.zib_treatment_objective.addresses",
                     "label": "Probleem",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_treatment_objective.target.measure",
                     "label": "Streefwaarde / gewenste gezondheidstoestand",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         }

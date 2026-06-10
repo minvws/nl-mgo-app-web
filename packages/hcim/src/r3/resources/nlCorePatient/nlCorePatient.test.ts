@@ -1,6 +1,7 @@
 import { expectHealthCareUiSchemaJson, expectJson, testSchemaContext } from '$test';
 import { type Patient } from '@minvws/mgo-fhir/r3';
-import { test } from 'vitest';
+import { fhirMessage } from '@minvws/mgo-intl/test/shared';
+import { expect, test } from 'vitest';
 import input01 from './fixtures/01/fhir-resource.json' with { type: 'json' };
 import input02 from './fixtures/02/fhir-resource.json' with { type: 'json' };
 import input03 from './fixtures/03/fhir-resource.json' with { type: 'json' };
@@ -153,4 +154,17 @@ test('06: summary', async () => {
     await expectHealthCareUiSchemaJson(uiSchema).toMatchFileSnapshot(
         './fixtures/06/summary.snap.json'
     );
+});
+
+test('01: card', async () => {
+    const output = nlCorePatient.parse(input01 as Patient);
+    const card = nlCorePatient.card!(output, testSchemaContext({ isSummary: true }));
+    await expectJson(card).toMatchFileSnapshot('./fixtures/01/card.snap.json');
+});
+
+test('card returns default label if there is no name', () => {
+    const output = nlCorePatient.parse(input01 as Patient);
+    output.name = undefined;
+    const card = nlCorePatient.card!(output, testSchemaContext({ isSummary: true }));
+    expect(card.title).toEqual(fhirMessage('fhir.unknown'));
 });

@@ -51,7 +51,7 @@ export type Organization = {
 
 /**
  * We don't use the types from Orama as this does not work
- * well with the JSON schema generation in the org-search-api.
+ * well with the JSON schema generation.
  */
 export type SearchResult = {
     id: string;

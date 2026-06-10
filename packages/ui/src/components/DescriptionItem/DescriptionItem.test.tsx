@@ -10,8 +10,9 @@ test('render item', () => {
     } satisfies DescriptionItemProps;
 
     render(<DescriptionItem {...props} />);
-    const definition = screen.getByRole('definition', { name: props.term });
-    expect(definition).toHaveTextContent(props.details);
+    expect(screen.getByTestId('description-term')).toHaveTextContent(props.term as string);
+    expect(screen.getByTestId('description-details')).toHaveTextContent(props.details as string);
+    expect(screen.getByText(':')).toHaveClass('sr-only');
 });
 
 test('render item with undefined term', () => {
@@ -21,8 +22,7 @@ test('render item with undefined term', () => {
     } satisfies DescriptionItemProps;
 
     render(<DescriptionItem {...props} />);
-    const element = screen.getByText(props.details);
-    expect(element).toBeVisible();
+    expect(screen.getByTestId('description-details')).toHaveTextContent(props.details);
 });
 
 test('render item with undefined details', () => {
@@ -31,6 +31,6 @@ test('render item with undefined details', () => {
         details: undefined,
     } satisfies DescriptionItemProps;
     render(<DescriptionItem {...props} />);
-    const definition = screen.getByRole('definition', { name: props.term });
-    expect(definition).toHaveTextContent('');
+    expect(screen.getByTestId('description-term')).toHaveTextContent(props.term as string);
+    expect(screen.getByTestId('description-details')).toBeEmptyDOMElement();
 });

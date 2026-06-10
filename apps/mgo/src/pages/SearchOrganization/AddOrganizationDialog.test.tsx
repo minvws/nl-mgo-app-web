@@ -1,3 +1,4 @@
+import { appConfig } from '$/config';
 import { useStore } from '$/store';
 import { faker } from '$test/faker';
 import { setupWithAppProviders } from '$test/helpers';
@@ -11,12 +12,24 @@ import { AddOrganizationDialog } from './AddOrganizationDialog';
 
 const hoisted = vi.hoisted(() => ({
     mockNavigate: vi.fn(),
+    mockStartDataServiceAuth: vi.fn(),
 }));
 
 vi.mock('$/routing', () => ({
     useNavigate: () => hoisted.mockNavigate,
 }));
+vi.mock('$/hooks/useDataServiceAuth/useDataServiceAuth', () => ({
+    useDataServiceAuth: () => ({
+        startAuthRedirect: hoisted.mockStartDataServiceAuth,
+    }),
+}));
 vi.mock('$/hooks/useLogger/useLogger');
+
+function setAuthOrganizationIds(ids: string[]) {
+    (
+        appConfig as unknown as { data_service_auth_organization_ids: string[] }
+    ).data_service_auth_organization_ids = ids;
+}
 
 function createDataServiceEndpoints(organization: Organization) {
     return (organization.dataServices ?? []).reduce(
@@ -44,6 +57,7 @@ function createSelectedSearchResult(overrides: Partial<SearchResult> = {}): Sear
 
 beforeEach(() => {
     vi.resetAllMocks();
+    setAuthOrganizationIds([]);
     useStore.setState({
         organizations: [],
     });
@@ -186,4 +200,33 @@ test('logs error when an endpoint key is missing in dataServiceEndpoints', async
         'data-service-endpoint-not-found'
     );
     expect(hoisted.mockNavigate).toHaveBeenCalledWith('/zorgaanbieders');
+});
+
+test('starts data service auth when organization id is configured for auth flow', async () => {
+    const selectedSearchResult = createSelectedSearchResult();
+    setAuthOrganizationIds([selectedSearchResult.document.id]);
+    const dataServiceEndpoints = createDataServiceEndpoints(selectedSearchResult.document);
+    const { user } = setupWithAppProviders(
+        <AddOrganizationDialog
+            isOpen
+            setIsOpen={vi.fn()}
+            selectedSearchResult={selectedSearchResult}
+            dataServiceEndpoints={dataServiceEndpoints}
+            confirmDialogTriggerRef={createRef<HTMLButtonElement>()}
+        />
+    );
+
+    const confirmButtonName = appMessage('dialog.add_organization_yes');
+    const dialog = screen.getByRole('alertdialog');
+    await user.click(
+        within(dialog).getByRole('button', {
+            name: confirmButtonName,
+        })
+    );
+
+    expect(hoisted.mockStartDataServiceAuth).toHaveBeenCalledWith({
+        organizationId: selectedSearchResult.document.id,
+        dataServiceId: selectedSearchResult.document.dataServices![0]!.id,
+    });
+    expect(hoisted.mockNavigate).not.toHaveBeenCalled();
 });

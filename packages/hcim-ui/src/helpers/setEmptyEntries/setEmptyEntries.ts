@@ -12,8 +12,8 @@ function processGroup(group: HealthUiGroup, { formatMessage }: UiContext): Healt
                 ? {
                       id: entry.id,
                       label: entry.label,
-                      type: 'SINGLE_VALUE',
-                      value: { display: formatMessage('fhir.empty_value') },
+                      type: 'EMPTY_VALUE',
+                      display: formatMessage('fhir.empty_value'),
                   }
                 : entry;
         }),

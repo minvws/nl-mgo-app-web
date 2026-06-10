@@ -76,3 +76,16 @@ test('03: no bodysites - summary', async () => {
         './fixtures/03/summary.snap.json'
     );
 });
+
+test('01: card', async () => {
+    const mgoResource = zibProblem.parse(inputFhirData01 as Condition);
+    const card = zibProblem.card!(mgoResource, testSchemaContext({ isSummary: true }));
+    await expectJson(card).toMatchFileSnapshot('./fixtures/01/card.snap.json');
+});
+
+test('01: card label defaults to i18n when there is no code', () => {
+    const mgoResource = zibProblem.parse(inputFhirData01 as Condition);
+    mgoResource.code = undefined;
+    const card = zibProblem.card!(mgoResource, testSchemaContext({ isSummary: true }));
+    expect(card.title).toEqual(fhirMessage('r3.zib_problem'));
+});

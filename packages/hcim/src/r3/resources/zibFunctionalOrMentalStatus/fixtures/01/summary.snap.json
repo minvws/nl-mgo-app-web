@@ -1,0 +1,95 @@
+{
+    "id": "r3.zib_functional_or_mental_status",
+    "label": "Zich wassen",
+    "children": [
+        {
+            "children": [
+                {
+                    "id": "summary.r3.zib_functional_or_mental_status.code",
+                    "label": "Onderwerp",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "Zich wassen",
+                            "code": "d510",
+                            "system": "http://hl7.org/fhir/sid/icf-nl"
+                        }
+                    ]
+                },
+                {
+                    "id": "summary.r3.zib_functional_or_mental_status.value_codeable_concept",
+                    "label": "Huidige status",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "ERNSTIGE stoornis (aanzienlijk, hoog, sterk, ...) 50-95%",
+                            "code": "d510.3",
+                            "system": "http://hl7.org/fhir/sid/icf-nl"
+                        }
+                    ]
+                },
+                {
+                    "id": "r3.zib_functional_or_mental_status.medical_device",
+                    "label": "Hulpmiddel",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "Gehoorapparaat"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "summary.r3.zib_functional_or_mental_status.group_period",
+            "label": "Belangrijke data",
+            "children": [
+                {
+                    "id": "r3.zib_functional_or_mental_status.effective_period",
+                    "label": "Vastgesteld op",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "2001"
+                    }
+                },
+                {
+                    "id": "r3.zib_functional_or_mental_status.effective_period",
+                    "label": "Einddatum",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                }
+            ]
+        },
+        {
+            "id": "summary.r3.zib_functional_or_mental_status.group_prescriber",
+            "label": "Vastgelegd door",
+            "children": [
+                {
+                    "id": "fhir.x.performer",
+                    "label": "Zorgverlener",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                },
+                {
+                    "id": "summary.organization",
+                    "label": "Zorgaanbieder",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                }
+            ]
+        },
+        {
+            "id": "Opties",
+            "label": "Opties",
+            "excludeFromPrint": true,
+            "children": [
+                {
+                    "id": "summary.show_details",
+                    "type": "REFERENCE_LINK",
+                    "label": "Bekijk alle gegevens",
+                    "reference": "Observation/zib-functionalormentalstatus-01"
+                }
+            ]
+        }
+    ]
+}

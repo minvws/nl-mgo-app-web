@@ -27,6 +27,8 @@ DIR_FHIR_DEFINITIONS="../fhir-definitions"
 NPM_ID_ZIBS_STU3="nictiz.fhir.nl.stu3.zib2017"
 NPM_ID_NL_CORE_R4="nictiz.fhir.nl.r4.nl-core"
 NPM_ID_ZIBS_R4="nictiz.fhir.nl.r4.zib2020"
+NPM_ID_IMG_R4="medmij.fhir.nl.r4.imageavailability"
+NPM_ID_IMMUNIZATION_R4="nictiz.fhir.nl.r4.immunization"
 
 echo "Download fhir structure definition files from Simplifier 🌍"
 
@@ -41,7 +43,8 @@ rm -rf ./*
 npmDownload $NPM_ID_ZIBS_STU3 "2.2.18"
 npmDownload $NPM_ID_NL_CORE_R4 "0.11.0-beta.1"
 npmDownload $NPM_ID_ZIBS_R4 "0.11.0-beta.1"
-
+npmDownload $NPM_ID_IMG_R4 "1.0.0-rc.1"
+npmDownload $NPM_ID_IMMUNIZATION_R4 "2.0.0"
 # Uncomment to remove all files except StructureDefinitions
 # filterDefinitions $NPM_ID_ZIBS_STU3
 # filterDefinitions $NPM_ID_NL_CORE_R4

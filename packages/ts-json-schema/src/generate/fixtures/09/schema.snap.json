@@ -1,0 +1,54 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "definitions": {
+        "DateTimeValue": {
+            "type": "object",
+            "properties": {
+                "_type": {
+                    "type": "string",
+                    "const": "dateTime"
+                },
+                "value": {
+                    "type": "string"
+                }
+            },
+            "required": [
+                "_type",
+                "value"
+            ],
+            "additionalProperties": false
+        },
+        "ExpandedReturnType": {
+            "type": "object",
+            "properties": {
+                "boundedRange": {
+                    "type": "object",
+                    "properties": {
+                        "end": {
+                            "type": "string"
+                        },
+                        "start": {
+                            "type": "string"
+                        }
+                    },
+                    "required": [
+                        "end",
+                        "start"
+                    ],
+                    "additionalProperties": false
+                },
+                "referenceId": {
+                    "type": "string"
+                },
+                "startDateTime": {
+                    "$ref": "#/definitions/DateTimeValue"
+                }
+            },
+            "required": [
+                "boundedRange",
+                "referenceId"
+            ],
+            "additionalProperties": false
+        }
+    }
+}

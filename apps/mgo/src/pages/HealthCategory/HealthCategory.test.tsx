@@ -23,6 +23,7 @@ const hoisted = vi.hoisted(() => ({
         >(),
     useRetryQuery: vi.fn(),
     useFailedAndPausedHealthQueries: vi.fn(),
+    createCategoryPdfBlob: vi.fn(async () => new Blob(['pdf'])),
 }));
 
 vi.mock('$/hooks', async (importOriginal) => {
@@ -36,7 +37,17 @@ vi.mock('$/hooks', async (importOriginal) => {
     };
 });
 
+vi.mock('./useCategoryPdfBlob/useCategoryPdfBlob', () => ({
+    useCategoryPdfBlob: () => ({
+        createCategoryPdfBlob: hoisted.createCategoryPdfBlob,
+    }),
+}));
+
+vi.mock('$/components/PdfDownloadLink/PdfDownloadLink');
+
 beforeEach(() => {
+    hoisted.createCategoryPdfBlob.mockClear();
+
     mockUseParamsData.mockImplementation(() => ({
         organization: undefined,
         healthCategory: healthCategories[0],
@@ -98,6 +109,29 @@ test('show loading state', async () => {
     });
 
     expect(screen.getByRole('progressbar')).toBeVisible();
+});
+
+test('exports category pdf with heading and subcategories', async () => {
+    const healthCategoryQuery = {
+        category: mockHealthCategoryWithResources(),
+        isLoading: false,
+        isError: false,
+        isEmpty: false,
+        isPaused: false,
+        retry: vi.fn(),
+    };
+
+    hoisted.useHealthCategoriesQuery.mockImplementation(() => [healthCategoryQuery]);
+
+    const { user } = setupWithAppProviders(<HealthCategory />);
+
+    await user.click(screen.getByRole('button', { name: appMessage('export_pdf.menu.save_pdf') }));
+
+    expect(hoisted.createCategoryPdfBlob).toHaveBeenCalledOnce();
+    expect(hoisted.createCategoryPdfBlob).toHaveBeenCalledWith({
+        categoryHeading: appMessage(healthCategoryQuery.category.heading as AppMessagesIds),
+        subCategories: healthCategoryQuery.category.subcategories,
+    });
 });
 
 test('shows category content', async () => {

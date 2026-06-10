@@ -1,0 +1,77 @@
+{
+    "id": "r3.zib_tobacco_use",
+    "label": "Ex-smoker (finding)",
+    "children": [
+        {
+            "children": [
+                {
+                    "id": "r3.zib_tobacco_use.component.typeOfTobaccoUsed.value_codeable_concept",
+                    "label": "Status",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "Ex-smoker (finding)",
+                            "code": "8517006",
+                            "system": "http://snomed.info/sct"
+                        }
+                    ]
+                },
+                {
+                    "id": "r3.zib_tobacco_use.component.amount.value_quantity",
+                    "label": "Hoeveelheid",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "2 packs per week"
+                    }
+                }
+            ]
+        },
+        {
+            "id": "summary.r3.zib_tobacco_use.group_period",
+            "label": "Periode",
+            "children": [
+                {
+                    "id": "r3.zib_tobacco_use.effective_period",
+                    "label": "Start datum",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "1980"
+                    }
+                },
+                {
+                    "id": "r3.zib_tobacco_use.effective_period",
+                    "label": "Stop datum",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "1983"
+                    }
+                }
+            ]
+        },
+        {
+            "id": "summary.r3.zib_tobacco_use.group_performer",
+            "label": "Vastgelegd door",
+            "children": [
+                {
+                    "id": "summary.organization",
+                    "label": "Zorgaanbieder",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                }
+            ]
+        },
+        {
+            "id": "Opties",
+            "label": "Opties",
+            "excludeFromPrint": true,
+            "children": [
+                {
+                    "id": "summary.show_details",
+                    "type": "REFERENCE_LINK",
+                    "label": "Bekijk alle gegevens",
+                    "reference": "Observation/zib-tobaccouse-01"
+                }
+            ]
+        }
+    ]
+}

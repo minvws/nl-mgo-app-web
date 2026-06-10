@@ -1,5 +1,6 @@
 import { App } from '$/App';
 import { VadAuthProvider } from '$/auth';
+import { DebugModeProvider } from '$/debug';
 import { IntlProvider } from '$/intl';
 import { routes, type To } from '$/routing/routes';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
@@ -53,7 +54,9 @@ export const TestAppProviders = ({ children, queryClient }: TestAppProvidersProp
             <IntlProvider>
                 <HelmetProvider>
                     <VadAuthProvider navigate={vi.fn()}>
-                        <StaticRouter location="/">{children}</StaticRouter>
+                        <DebugModeProvider>
+                            <StaticRouter location="/">{children}</StaticRouter>
+                        </DebugModeProvider>
                     </VadAuthProvider>
                 </HelmetProvider>
             </IntlProvider>

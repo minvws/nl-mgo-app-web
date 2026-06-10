@@ -6,6 +6,7 @@
         "aanbieder",
         "Apothekers",
         "Codelijst",
+        "Dicom",
         "Fysiotherapeuten",
         "GHSA",
         "Ghsas",
@@ -16,6 +17,7 @@
         "minvws",
         "Nictiz",
         "rijkslint",
+        "Serie",
         "Verloskundigen",
         "Ziekenhuizen",
         "zorgaanbieder"

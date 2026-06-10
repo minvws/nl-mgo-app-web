@@ -28,29 +28,23 @@
         "value": "Bezoekt activiteitencentrum 2 maal per week."
     },
     "component": {
-        "socialNetwork": [
-            {
-                "valueString": {
-                    "_type": "string",
-                    "value": "Heeft veel aanloop van buren"
-                }
+        "socialNetwork": {
+            "valueString": {
+                "_type": "string",
+                "value": "Heeft veel aanloop van buren"
             }
-        ],
-        "hobby": [
-            {
-                "valueString": {
-                    "_type": "string",
-                    "value": "Nordic walking"
-                }
+        },
+        "hobby": {
+            "valueString": {
+                "_type": "string",
+                "value": "Nordic walking"
             }
-        ],
-        "workSituation": [
-            {
-                "valueString": {
-                    "_type": "string",
-                    "value": "ICT-er"
-                }
+        },
+        "workSituation": {
+            "valueString": {
+                "_type": "string",
+                "value": "ICT-er"
             }
-        ]
+        }
     }
 }

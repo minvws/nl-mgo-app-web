@@ -1,9 +1,12 @@
 import { common } from '@minvws/mgo-hcim-ui';
 import { map } from '@minvws/mgo-utils';
-import { capitalize } from 'lodash-es';
 import { type SummarySchemaFunction } from '../../../resourceTypes.js';
 import { zibInstructionsForUse } from '../../elements/index.js';
+import { card } from './card.js';
 import { type ZibMedicationUse } from './zibMedicationUse.js';
+
+export const i18n = `r3.zib_medication_use`;
+
 /**
  * @see: https://simplifier.net/packages/nictiz.fhir.nl.stu3.zib2017/2.2.18/files/2317343
  */
@@ -17,14 +20,11 @@ export const summary: SummarySchemaFunction<ZibMedicationUse> = (resource, conte
     );
     const hasSingleInstruction = instructions.length === 1;
 
-    const i18n = `r3.zib_medication_use`;
-
     return {
         id: i18n,
-        label: capitalize(resource.medicationReference?.display) || formatMessage(i18n),
+        label: card(resource, context).title,
         children: [
             {
-                id: `summary.${i18n}.default`,
                 children: [
                     ...(hasSingleInstruction ? instructions[0].children : []),
                     ui.code(`summary.${i18n}.status`, resource.status, {
@@ -47,7 +47,7 @@ export const summary: SummarySchemaFunction<ZibMedicationUse> = (resource, conte
                     common.organization(context, context.organization),
                 ],
             },
-            common.summaryOptions(context, i18n, resource),
+            common.summaryOptions(context, resource),
         ],
     };
 };

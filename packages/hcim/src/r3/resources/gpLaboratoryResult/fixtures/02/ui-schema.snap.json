@@ -6,20 +6,8 @@
                 {
                     "id": "r3.gp_laboratory_result.based_on",
                     "label": "Aanvrager",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
-                },
-                {
-                    "id": "r3.gp_laboratory_result.performer",
-                    "label": "Auteur",
-                    "type": "MULTIPLE_VALUES",
-                    "value": [
-                        {
-                            "display": "Dokter Bernard"
-                        }
-                    ]
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.gp_laboratory_result.context",
@@ -31,10 +19,8 @@
                 {
                     "id": "r3.gp_laboratory_result.related",
                     "label": "Gerelateerde uitslag",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.gp_laboratory_result.identifier",
@@ -49,18 +35,14 @@
                 {
                     "id": "r3.gp_laboratory_result.interpretation.interpretatie_vlaggen_codelijst",
                     "label": "Interpretatie vlaggen",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.gp_laboratory_result.specimen",
                     "label": "Monster",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.gp_laboratory_result.subject",
@@ -108,18 +90,24 @@
                 {
                     "id": "r3.gp_laboratory_result.method",
                     "label": "Testmethode",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.gp_laboratory_result.comment",
                     "label": "Toelichting",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                },
+                {
+                    "id": "r3.gp_laboratory_result.performer",
+                    "label": "Zorgverlener",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "Dokter Bernard"
+                        }
+                    ]
                 }
             ]
         },
@@ -142,10 +130,8 @@
                 {
                     "id": "r3.gp_laboratory_result.category.result_type",
                     "label": "Resultaat type",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         },

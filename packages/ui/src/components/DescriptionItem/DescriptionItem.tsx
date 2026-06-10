@@ -1,5 +1,4 @@
 import { type HTMLAttributes } from 'react';
-import { useUniqueId } from '../../hooks';
 import { cn } from '../../utils';
 import { Text } from '../Text/Text';
 
@@ -9,22 +8,28 @@ export type DescriptionItemProps = HTMLAttributes<HTMLElement> & {
 };
 
 export const DescriptionItem = ({ term, details, className }: DescriptionItemProps) => {
-    const termId = useUniqueId('term');
-
     return (
         <div className={cn('flex items-center', className)}>
             <div className="w-full">
                 {term ? (
                     <>
-                        <Text as="dt" id={termId} size="sm" className="text-t-label-secondary mb-1">
+                        <Text
+                            as="span"
+                            size="sm"
+                            className="text-t-label-secondary mb-1 block"
+                            data-testid="description-term"
+                        >
                             {term}
+                            <span className="sr-only">:</span>
                         </Text>
-                        <Text as="dd" aria-labelledby={termId}>
+                        <Text as="span" data-testid="description-details">
                             {details}
                         </Text>
                     </>
                 ) : (
-                    <Text className="grow">{details}</Text>
+                    <Text className="grow" data-testid="description-details">
+                        {details}
+                    </Text>
                 )}
             </div>
         </div>

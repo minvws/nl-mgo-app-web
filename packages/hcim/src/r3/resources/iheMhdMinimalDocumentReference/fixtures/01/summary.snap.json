@@ -3,7 +3,6 @@
     "label": "Kopie van ontslagbrief",
     "children": [
         {
-            "id": "summary.r3.ihe_mhd_minimal_document_reference.default",
             "children": [
                 {
                     "id": "r3.ihe_mhd_minimal_document_reference.indexed",
@@ -56,10 +55,8 @@
                 {
                     "id": "summary.organization",
                     "label": "Zorgaanbieder",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         },
@@ -69,9 +66,9 @@
             "excludeFromPrint": true,
             "children": [
                 {
-                    "id": "summary.r3.ihe_mhd_minimal_document_reference.show_details",
+                    "id": "summary.show_details",
                     "type": "REFERENCE_LINK",
-                    "label": "Bekijk alle documentgegevens",
+                    "label": "Bekijk alle gegevens",
                     "reference": "DocumentReference/pdfa-documentreference-01"
                 }
             ]

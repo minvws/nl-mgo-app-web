@@ -1,0 +1,100 @@
+{
+    "label": "Tabak gebruik",
+    "children": [
+        {
+            "children": [
+                {
+                    "id": "r3.zib_tobacco_use.identifier",
+                    "label": "Identificatie",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "1eb10781-8fdf-11ec-7373-020000000000"
+                        }
+                    ]
+                },
+                {
+                    "id": "r3.zib_tobacco_use.subject",
+                    "label": "Onderwerp",
+                    "type": "REFERENCE_VALUE",
+                    "display": "Johan XXX_Helleman",
+                    "reference": "Patient/nl-core-patient-01"
+                },
+                {
+                    "id": "r3.zib_tobacco_use.effective_period",
+                    "label": "Start datum",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "1980"
+                    }
+                },
+                {
+                    "id": "r3.zib_tobacco_use.effective_period",
+                    "label": "Stop datum",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "1983"
+                    }
+                },
+                {
+                    "id": "r3.zib_tobacco_use.value_codeable_concept",
+                    "label": "Tabak gebruik status",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "Ex-smoker (finding) (8517006 in codesysteem http://snomed.info/sct)",
+                            "code": "8517006",
+                            "system": "http://snomed.info/sct"
+                        }
+                    ]
+                },
+                {
+                    "id": "r3.zib_tobacco_use.comment",
+                    "label": "Toelichting",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                },
+                {
+                    "id": "r3.zib_tobacco_use.performer",
+                    "label": "Zorgverlener",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                }
+            ]
+        },
+        {
+            "id": "r3.zib_tobacco_use.component",
+            "label": "Onderliggende metingen",
+            "children": [
+                {
+                    "id": "r3.zib_tobacco_use.component.amount.value_quantity",
+                    "label": "Hoeveelheid",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "2 packs per week"
+                    }
+                },
+                {
+                    "id": "r3.zib_tobacco_use.component.pack_years.value_quantity",
+                    "label": "Pack years",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "1 PackYears"
+                    }
+                },
+                {
+                    "id": "r3.zib_tobacco_use.component.type_of_tobacco_used.value_codeable_concept",
+                    "label": "Soort tabak gebruik",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "Cigarette smoker (finding) (65568007 in codesysteem http://snomed.info/sct)",
+                            "code": "65568007",
+                            "system": "http://snomed.info/sct"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -4,6 +4,18 @@
         {
             "children": [
                 {
+                    "id": "r3.zib_procedure.code",
+                    "label": "Behandeling",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "Surgical reduction of fracture (procedure) (274051007 in codesysteem http://snomed.info/sct)",
+                            "code": "274051007",
+                            "system": "http://snomed.info/sct"
+                        }
+                    ]
+                },
+                {
                     "id": "r3.zib_procedure.identifier",
                     "label": "Identificatie",
                     "type": "MULTIPLE_VALUES",
@@ -14,28 +26,22 @@
                     ]
                 },
                 {
-                    "id": "r3.zib_procedure.reason_reference",
-                    "label": "Indicatie",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "id": "r3.zib_procedure.based_on",
+                    "label": "Lichaamsdeel",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_procedure.location",
                     "label": "Locatie",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_procedure.focal_device",
                     "label": "Medisch hulpmiddel",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_procedure.subject",
@@ -45,56 +51,34 @@
                     "reference": "Patient/nl-core-patient-01"
                 },
                 {
-                    "id": "r3.zib_procedure.report",
-                    "label": "Resultaat",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "id": "r3.zib_procedure.reason_reference",
+                    "label": "Reden van behandelingen",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
-                    "id": "r3.zib_procedure.based_on",
-                    "label": "Verrichting",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "id": "r3.zib_procedure.report",
+                    "label": "Resultaat",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_procedure.body_site",
                     "label": "Verrichting anatomische locatie",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_procedure.performed_period",
                     "label": "Verrichting datum",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_procedure.procedure_method",
                     "label": "Verrichting methode",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
-                },
-                {
-                    "id": "r3.zib_procedure.code",
-                    "label": "Verrichting type",
-                    "type": "MULTIPLE_VALUES",
-                    "value": [
-                        {
-                            "display": "Surgical reduction of fracture (procedure) (274051007 in codesysteem http://snomed.info/sct)",
-                            "code": "274051007",
-                            "system": "http://snomed.info/sct"
-                        }
-                    ]
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         },

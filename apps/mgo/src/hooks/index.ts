@@ -1,3 +1,4 @@
+export { useDataServiceAuth } from './useDataServiceAuth/useDataServiceAuth';
 export { useFailedAndPausedHealthQueries } from './useFailedHealthQueries/useFailedAndPausedHealthQueries';
 export { useHcim } from './useHcim/useHcim';
 export { useHealthCategoriesQuery } from './useHealthCategoriesQuery/useHealthCategoriesQuery';
@@ -11,5 +12,5 @@ export { useKeyDown, type KeyDownOptions } from './useKeyDown/useKeyDown';
 export { useLogger } from './useLogger/useLogger';
 export { useOnboardingSeen } from './useOnboardingSeen/useOnboardingSeen';
 export { useResourceDetailsRoutePath } from './useResourceDetailsRoutePath/useResourceRouteDetailsPath';
-export { useRootRedirect } from './useRootRedirect/useRootRedirect';
 export { useRetryQuery } from './useRetryQuery/useRetryQuery';
+export { useRootRedirect } from './useRootRedirect/useRootRedirect';

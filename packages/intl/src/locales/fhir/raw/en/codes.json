@@ -12,5 +12,8 @@
     "codes.r3.zib_medication_use.status.entered-in-error": "",
     "codes.r3.zib_medication_use.status.intended": "",
     "codes.r3.zib_medication_use.status.on-hold": "",
-    "codes.r3.zib_medication_use.status.stopped": ""
+    "codes.r3.zib_medication_use.status.stopped": "",
+    "codes.rx.status.completed": "",
+    "codes.rx.status.entered-in-error": "",
+    "codes.rx.status.not-done": ""
 }

@@ -1,23 +1,26 @@
-import { HealthSubCategoryList } from '$/components/HealthSubCategoryList/HealthSubCategoryList';
 import { LoadingSpinner } from '$/components/LoadingSpinner/LoadingSpinner';
 import { useFailedAndPausedHealthQueries, useHealthCategoriesQuery } from '$/hooks';
 import { useIntl } from '$/intl';
 import { Navigate, useParamsData } from '$/routing';
 import { useStore } from '$/store';
-import { Heading, Stack } from '@minvws/mgo-ui';
+import { Heading } from '@minvws/mgo-ui';
 import { Helmet } from 'react-helmet-async';
 import { NotFound } from '../NotFound/NotFound';
 import { ErrorNoData } from './ErrorNoData';
 import { NoData } from './NoData';
 
 import { Breadcrumbs } from '$/components/Breadcrumbs/Breadcrumbs';
-import { AppMessagesIds } from '@minvws/mgo-intl';
-import { PdfDownloadLink } from './PdfDownloadLink';
 import { HealthQueryErrorNotice } from '$/components/HealthQueryErrorNotice/HealthQueryErrorNotice';
+import { PdfDownloadLink } from '$/components/PdfDownloadLink/PdfDownloadLink';
+import { HealthCategoryId } from '@minvws/mgo-config';
+import { AppMessagesIds } from '@minvws/mgo-intl';
+import { useCategoryPdfBlob } from './useCategoryPdfBlob/useCategoryPdfBlob';
+import { healthCategoryViews } from './views';
 
 export function HealthCategory() {
     const { organization, healthCategory, organizationSlug } = useParamsData();
     const { formatMessage } = useIntl();
+    const { createCategoryPdfBlob } = useCategoryPdfBlob();
     const allOrganizations = useStore.use.organizations();
 
     const organizations = organization ? [organization] : allOrganizations;
@@ -46,6 +49,9 @@ export function HealthCategory() {
     const { isLoading, isError, isEmpty, isPaused, category } = categoryQuery;
     const heading = formatMessage(category.heading as AppMessagesIds);
 
+    const CategoryView =
+        healthCategoryViews[healthCategory.id as HealthCategoryId] ?? healthCategoryViews.default;
+
     return (
         <>
             <Helmet title={heading} />
@@ -62,8 +68,12 @@ export function HealthCategory() {
                     <Breadcrumbs />
 
                     <PdfDownloadLink
-                        categoryHeading={heading}
-                        subCategories={category.subcategories}
+                        createPdfBlob={() =>
+                            createCategoryPdfBlob({
+                                categoryHeading: heading,
+                                subCategories: category.subcategories,
+                            })
+                        }
                     />
                 </div>
 
@@ -81,15 +91,7 @@ export function HealthCategory() {
                     ) : isEmpty ? (
                         <NoData />
                     ) : (
-                        <Stack className="gap-4 md:gap-6">
-                            {category.subcategories.map(({ heading, resources }) => (
-                                <HealthSubCategoryList
-                                    key={`subcategorylist-${heading}`}
-                                    heading={heading as AppMessagesIds}
-                                    resources={resources}
-                                />
-                            ))}
-                        </Stack>
+                        <CategoryView category={category} />
                     )}
                 </div>
             </section>

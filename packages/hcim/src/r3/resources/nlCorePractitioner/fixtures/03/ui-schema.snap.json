@@ -6,18 +6,14 @@
                 {
                     "id": "r3.nl_core_practitioner.address",
                     "label": "Adresgegevens",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_practitioner.telecom",
                     "label": "Contactgegevens",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         },
@@ -28,18 +24,14 @@
                 {
                     "id": "r3.nl_core_practitioner.identifier.agb",
                     "label": "AGB",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_practitioner.identifier.big",
                     "label": "BIG",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_practitioner.identifier.other",
@@ -54,10 +46,8 @@
                 {
                     "id": "r3.nl_core_practitioner.identifier.uzi",
                     "label": "UZI",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         },
@@ -76,10 +66,8 @@
                 {
                     "id": "r3.nl_core_humanname.family.humanname_partner_name",
                     "label": "Geslachtsnaam partner",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_humanname.given.initials",
@@ -94,18 +82,14 @@
                 {
                     "id": "r3.nl_core_humanname.text",
                     "label": "Naam",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_humanname.given.call_name",
                     "label": "Roepnaam",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_humanname.humanname_assembly_order",
@@ -118,10 +102,8 @@
                 {
                     "id": "r3.nl_core_humanname.given.birth_name",
                     "label": "Voornaam",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_humanname.family.humanname_own_prefix",
@@ -134,10 +116,8 @@
                 {
                     "id": "r3.nl_core_humanname.family.humanname_partner_prefix",
                     "label": "Voorvoegsel geslachtsnaam partner",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         }

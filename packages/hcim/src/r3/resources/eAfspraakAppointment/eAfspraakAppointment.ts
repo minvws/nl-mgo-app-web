@@ -4,6 +4,7 @@ import { generateUiSchema } from '@minvws/mgo-hcim-ui';
 import { map } from '@minvws/mgo-utils';
 import { type ResourceConfig } from '../../../resourceTypes.js';
 import { summary } from './summary.js';
+import { card } from './card.js';
 
 const profile = 'http://nictiz.nl/fhir/StructureDefinition/eAfspraak-Appointment'; // NOSONAR
 
@@ -78,4 +79,5 @@ export const eAfspraakAppointment = {
     parse: parseEAfspraakAppointment,
     uiSchema: generateUiSchema,
     summary,
+    card,
 } satisfies ResourceConfig<'R3', Appointment, EAfspraakAppointment>;

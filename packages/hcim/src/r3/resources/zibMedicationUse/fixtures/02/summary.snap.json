@@ -3,7 +3,6 @@
     "label": "Doxycycline tablet 100mg",
     "children": [
         {
-            "id": "summary.r3.zib_medication_use.default",
             "children": [
                 {
                     "id": "summary.r3.zib_medication_use.status",
@@ -16,10 +15,8 @@
                 {
                     "id": "r3.zib_medication_use.reason_code.text",
                     "label": "Reden gebruik",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         },
@@ -82,10 +79,8 @@
                 {
                     "id": "r3.zib_medication_use.effective_period",
                     "label": "Einddatum",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         },
@@ -96,18 +91,14 @@
                 {
                     "id": "summary.r3.zib_medication_use.prescriber",
                     "label": "Zorgverlener",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "summary.organization",
                     "label": "Zorgaanbieder",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         },
@@ -117,9 +108,9 @@
             "excludeFromPrint": true,
             "children": [
                 {
-                    "id": "summary.r3.zib_medication_use.show_details",
+                    "id": "summary.show_details",
                     "type": "REFERENCE_LINK",
-                    "label": "Bekijk alle medicijngegevens",
+                    "label": "Bekijk alle gegevens",
                     "reference": "MedicationStatement/zib-medicationuse-01"
                 }
             ]

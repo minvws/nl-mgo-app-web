@@ -1,8 +1,8 @@
 # compiled output and coverage
-build
-dist
+/*/*/build/
+/*/*/dist/
+/*/*/out-tsc/
 tmp
-out-tsc
 
 /coverage
 /.nx/cache
@@ -19,6 +19,7 @@ packages/fhir-data/build
 packages/intl/src/locales
 packages/org-search/src/benchmark/data
 packages/org-search/src/benchmark/results
+*.snap.html
 *.snap.json
 *-snapshots/
 apps/mgo/build

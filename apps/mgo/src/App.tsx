@@ -3,6 +3,7 @@ import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { Helmet, HelmetProvider } from 'react-helmet-async';
 import { RouterProvider, type RouterProviderProps } from 'react-router-dom';
 import { VadAuthProvider } from './auth';
+import { DebugModeProvider } from './debug';
 import { router as defaultRouter } from './routing';
 
 const queryClient = new QueryClient({
@@ -30,7 +31,9 @@ export const App = ({ router = defaultRouter }: AppProps = {}) => {
                 <HelmetProvider>
                     <DefaultHelmet />
                     <VadAuthProvider navigate={router.navigate}>
-                        <RouterProvider router={router} />
+                        <DebugModeProvider>
+                            <RouterProvider router={router} />
+                        </DebugModeProvider>
                     </VadAuthProvider>
                 </HelmetProvider>
             </IntlProvider>

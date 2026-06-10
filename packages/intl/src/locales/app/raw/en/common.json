@@ -29,7 +29,10 @@
     "common.rijkslint_login_link": "",
     "common.search": "",
     "common.search_organizations": "",
+    "common.today": "",
     "common.try_again": "",
     "common.unknown": "",
-    "common.voice_over_close": ""
+    "common.unknown_date": "",
+    "common.voice_over_close": "",
+    "common.yesterday": ""
 }

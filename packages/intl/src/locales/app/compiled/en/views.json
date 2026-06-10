@@ -111,6 +111,24 @@
   ],
   "health_category.empty.subheading": [
   ],
+  "health_category.num_results": [
+    {
+      "offset": 0,
+      "options": {
+        "one": {
+          "value": [
+          ]
+        },
+        "other": {
+          "value": [
+          ]
+        }
+      },
+      "pluralType": "cardinal",
+      "type": 6,
+      "value": "amount"
+    }
+  ],
   "introduction.heading": [
   ],
   "introduction.subheading": [
@@ -256,6 +274,10 @@
   "search_organization.dialog.subheading": [
   ],
   "search_organization.dialog.yes": [
+  ],
+  "search_organization.error.heading": [
+  ],
+  "search_organization.error.subheading": [
   ],
   "search_organization.heading": [
   ],

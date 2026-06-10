@@ -6,18 +6,8 @@
                 {
                     "id": "r3.zib_general_measurement.body_site",
                     "label": "Anatomische locatie",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
-                },
-                {
-                    "id": "r3.zib_general_measurement.performer",
-                    "label": "Auteur",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_general_measurement.identifier",
@@ -32,10 +22,8 @@
                 {
                     "id": "r3.zib_general_measurement.method",
                     "label": "Meetmethode",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_general_measurement.subject",
@@ -71,10 +59,14 @@
                 {
                     "id": "r3.zib_general_measurement.comment",
                     "label": "Toelichting",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                },
+                {
+                    "id": "r3.zib_general_measurement.performer",
+                    "label": "Zorgverlener",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         },
@@ -92,10 +84,8 @@
                 {
                     "id": "r3.zib_general_measurement.related.type",
                     "label": "Type",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         },
@@ -113,10 +103,8 @@
                 {
                     "id": "r3.zib_general_measurement.related.type",
                     "label": "Type",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         }

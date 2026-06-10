@@ -6,10 +6,8 @@
                 {
                     "id": "r3.zib_encounter.reason",
                     "label": "Afwijkende uitslag",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_encounter.period",
@@ -104,10 +102,8 @@
                 {
                     "id": "r3.zib_encounter.hospitalization.discharge_disposition",
                     "label": "Bestemming",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_encounter.hospitalization.admit_source",

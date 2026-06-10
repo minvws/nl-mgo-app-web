@@ -1,0 +1,101 @@
+{
+    "id": "r3.zib_drug_use",
+    "label": "Amphetamine",
+    "children": [
+        {
+            "children": [
+                {
+                    "id": "r3.zib_drug_use.component.drug_or_medication_type.value_codeable_concept",
+                    "label": "Middel",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "Amphetamine",
+                            "code": "703842006",
+                            "system": "http://snomed.info/sct"
+                        }
+                    ]
+                },
+                {
+                    "id": "r3.zib_drug_use.component.amount.value_string",
+                    "label": "Hoeveelheid",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "3 times a year"
+                        }
+                    ]
+                },
+                {
+                    "id": "r3.zib_drug_use.component.route_of_administration.value_codeable_concept",
+                    "label": "Toedieningsweg",
+                    "type": "MULTIPLE_GROUPED_VALUES",
+                    "value": [
+                        [
+                            {
+                                "display": "NASAAL",
+                                "code": "6",
+                                "system": "urn:oid:2.16.840.1.113883.2.4.4.9"
+                            }
+                        ]
+                    ]
+                },
+                {
+                    "id": "r3.zib_drug_use.comment",
+                    "label": "Toelichting",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "Op feestjes en in uitgaanscircuit."
+                    }
+                }
+            ]
+        },
+        {
+            "id": "summary.r3.zib_drug_use.group_period",
+            "label": "Periode",
+            "children": [
+                {
+                    "id": "r3.zib_drug_use.effective_period",
+                    "label": "Start datum",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "1981"
+                    }
+                },
+                {
+                    "id": "r3.zib_drug_use.effective_period",
+                    "label": "Stop datum",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "1983"
+                    }
+                }
+            ]
+        },
+        {
+            "id": "summary.r3.zib_drug_use.group_performer",
+            "label": "Vastgelegd door",
+            "children": [
+                {
+                    "id": "summary.organization",
+                    "label": "Zorgaanbieder",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                }
+            ]
+        },
+        {
+            "id": "Opties",
+            "label": "Opties",
+            "excludeFromPrint": true,
+            "children": [
+                {
+                    "id": "summary.show_details",
+                    "type": "REFERENCE_LINK",
+                    "label": "Bekijk alle gegevens",
+                    "reference": "Observation/zib-druguse-01"
+                }
+            ]
+        }
+    ]
+}

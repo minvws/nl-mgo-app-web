@@ -10,6 +10,12 @@
             "path": "./apps/mgo"
         },
         {
+            "path": "./apps/hcim-api"
+        },
+        {
+            "path": "./apps/dicom-api"
+        },
+        {
             "path": "./packages/config"
         },
         {
@@ -34,13 +40,7 @@
             "path": "./packages/hcim"
         },
         {
-            "path": "./apps/hcim-api"
-        },
-        {
             "path": "./packages/org-search"
-        },
-        {
-            "path": "./apps/org-search-api"
         },
         {
             "path": "./packages/ts-json-schema"
@@ -50,6 +50,12 @@
         },
         {
             "path": "./packages/hcim-labels"
+        },
+        {
+            "path": "./packages/hcim-pdf"
+        },
+        {
+            "path": "./packages/dicom"
         }
     ]
 }

@@ -4,6 +4,24 @@
         {
             "children": [
                 {
+                    "id": "r3.zib_procedure.code",
+                    "label": "Behandeling",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "Implantation of Swanson prosthesis of knee (procedure) (60159002 in codesysteem http://snomed.info/sct)",
+                            "code": "60159002",
+                            "system": "http://snomed.info/sct"
+                        }
+                    ]
+                },
+                {
+                    "id": "r3.zib_procedure.performed_period",
+                    "label": "Einddatum behandeling",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                },
+                {
                     "id": "r3.zib_procedure.identifier",
                     "label": "Identificatie",
                     "type": "MULTIPLE_VALUES",
@@ -14,22 +32,16 @@
                     ]
                 },
                 {
-                    "id": "r3.zib_procedure.reason_reference",
-                    "label": "Indicatie",
-                    "type": "MULTIPLE_VALUES",
-                    "value": [
-                        {
-                            "display": "Arthropathy (disorder)"
-                        }
-                    ]
+                    "id": "r3.zib_procedure.based_on",
+                    "label": "Lichaamsdeel",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_procedure.location",
                     "label": "Locatie",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_procedure.focal_device.manipulated",
@@ -46,56 +58,34 @@
                     "reference": "Patient/nl-core-patient-01"
                 },
                 {
+                    "id": "r3.zib_procedure.reason_reference",
+                    "label": "Reden van behandelingen",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "Arthropathy (disorder)"
+                        }
+                    ]
+                },
+                {
                     "id": "r3.zib_procedure.report",
                     "label": "Resultaat",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
-                },
-                {
-                    "id": "r3.zib_procedure.based_on",
-                    "label": "Verrichting",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_procedure.performed_period",
-                    "label": "Verrichting eind datum",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
-                },
-                {
-                    "id": "r3.zib_procedure.procedure_method",
-                    "label": "Verrichting methode",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
-                },
-                {
-                    "id": "r3.zib_procedure.performed_period",
-                    "label": "Verrichting start datum",
+                    "label": "Startdatum behandeling",
                     "type": "SINGLE_VALUE",
                     "value": {
                         "display": "5 juni 2012"
                     }
                 },
                 {
-                    "id": "r3.zib_procedure.code",
-                    "label": "Verrichting type",
-                    "type": "MULTIPLE_VALUES",
-                    "value": [
-                        {
-                            "display": "Implantation of Swanson prosthesis of knee (procedure) (60159002 in codesysteem http://snomed.info/sct)",
-                            "code": "60159002",
-                            "system": "http://snomed.info/sct"
-                        }
-                    ]
+                    "id": "r3.zib_procedure.procedure_method",
+                    "label": "Verrichting methode",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_procedure.body_site.procedure_laterality",
@@ -125,10 +115,8 @@
                 {
                     "id": "r3.zib_procedure.performer.health_professional_role",
                     "label": "Zorgverlener rol",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         }

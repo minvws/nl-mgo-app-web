@@ -1,0 +1,130 @@
+{
+    "label": "Onderzoek",
+    "children": [
+        {
+            "children": [
+                {
+                    "id": "r4.bbs_document_reference.author",
+                    "label": "Auteur",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "A.C.H. de Pater, Orthopedisch chirurg"
+                        },
+                        {
+                            "display": "OLVG, Radiologie, Algemeen ziekenhuis"
+                        }
+                    ]
+                },
+                {
+                    "id": "r4.bbs_document_reference.date",
+                    "label": "Datum tijd",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "23 mei 2024 om 12:00:00 GMT+2"
+                    }
+                },
+                {
+                    "id": "r4.bbs_document_reference.subject",
+                    "label": "Patient",
+                    "type": "REFERENCE_VALUE",
+                    "display": "Pieter Blaak",
+                    "reference": "Patient/ImageAvailability-Patient-Blaak"
+                },
+                {
+                    "id": "r4.bbs_document_reference.type",
+                    "label": "Verrichting type",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "röntgenfoto van rechter sleutelbeen (3511000087103 in codesysteem http://snomed.info/sct)",
+                            "code": "3511000087103",
+                            "system": "http://snomed.info/sct"
+                        }
+                    ]
+                },
+                {
+                    "id": "r4.bbs_document_reference.master_identifier",
+                    "label": "Verslaginformatie identificatienummer",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "urn:uuid:7ce26098-1b2f-4ad8-bd45-d1e931e94ca0"
+                    }
+                }
+            ]
+        },
+        {
+            "id": "r4.bbs_document_reference.content",
+            "label": "Inhoud",
+            "children": [
+                {
+                    "id": "r4.bbs_document_reference.content.format",
+                    "label": "Formaat",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "(1.2.840.10008.5.1.4.1.1.88.59 in codesysteem http://dicom.nema.org/resources/ontology/DCMUID)",
+                        "code": "1.2.840.10008.5.1.4.1.1.88.59",
+                        "system": "http://dicom.nema.org/resources/ontology/DCMUID"
+                    }
+                },
+                {
+                    "id": "röntgenfoto van rechter sleutelbeen",
+                    "type": "DOWNLOAD_LINK",
+                    "label": "röntgenfoto van rechter sleutelbeen",
+                    "url": "https://examplepacs.xis/wado/metadata"
+                }
+            ]
+        },
+        {
+            "id": "r4.bbs_document_reference.context",
+            "label": "Klinische context",
+            "children": [
+                {
+                    "id": "r4.bbs_document_reference.context.practice_setting",
+                    "label": "Afdeling specialisme",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "Radiological specialties (394734003 in codesysteem http://snomed.info/sct)",
+                            "code": "394734003",
+                            "system": "http://snomed.info/sct"
+                        }
+                    ]
+                },
+                {
+                    "id": "r4.bbs_document_reference.context.facility_type",
+                    "label": "Organisatie type",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "Algemeen ziekenhuis (V6 in codesysteem http://nictiz.nl/fhir/NamingSystem/organization-type)",
+                            "code": "V6",
+                            "system": "http://nictiz.nl/fhir/NamingSystem/organization-type"
+                        }
+                    ]
+                },
+                {
+                    "id": "r4.bbs_document_reference.context.source_patient_info",
+                    "label": "Patiënt informatie",
+                    "type": "REFERENCE_VALUE",
+                    "display": "Pieter Blaak",
+                    "reference": "Patient/ImageAvailability-Patient-Blaak"
+                },
+                {
+                    "id": "r4.bbs_document_reference.context.period",
+                    "label": "Verrichting eind datum",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                },
+                {
+                    "id": "r4.bbs_document_reference.context.period",
+                    "label": "Verrichting start datum",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "23 mei 2024"
+                    }
+                }
+            ]
+        }
+    ]
+}

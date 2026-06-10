@@ -1,6 +1,42 @@
 {
     "$schema": "http://json-schema.org/draft-07/schema#",
     "definitions": {
+        "Box_Of_Box_Of_string": {
+            "type": "object",
+            "properties": {
+                "value": {
+                    "$ref": "#/definitions/Box_Of_string"
+                }
+            },
+            "required": [
+                "value"
+            ],
+            "additionalProperties": false
+        },
+        "Box_Of_number": {
+            "type": "object",
+            "properties": {
+                "value": {
+                    "type": "number"
+                }
+            },
+            "required": [
+                "value"
+            ],
+            "additionalProperties": false
+        },
+        "Box_Of_string": {
+            "type": "object",
+            "properties": {
+                "value": {
+                    "type": "string"
+                }
+            },
+            "required": [
+                "value"
+            ],
+            "additionalProperties": false
+        },
         "ValueA": {
             "type": "object",
             "properties": {
@@ -30,42 +66,6 @@
             "required": [
                 "a",
                 "nested"
-            ],
-            "additionalProperties": false
-        },
-        "Box_Of_string": {
-            "type": "object",
-            "properties": {
-                "value": {
-                    "type": "string"
-                }
-            },
-            "required": [
-                "value"
-            ],
-            "additionalProperties": false
-        },
-        "Box_Of_number": {
-            "type": "object",
-            "properties": {
-                "value": {
-                    "type": "number"
-                }
-            },
-            "required": [
-                "value"
-            ],
-            "additionalProperties": false
-        },
-        "Box_Of_Box_Of_string": {
-            "type": "object",
-            "properties": {
-                "value": {
-                    "$ref": "#/definitions/Box_Of_string"
-                }
-            },
-            "required": [
-                "value"
             ],
             "additionalProperties": false
         }

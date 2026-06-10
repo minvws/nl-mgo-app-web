@@ -4,30 +4,30 @@
         "InterfaceA": {
             "type": "object",
             "properties": {
-                "name": {
-                    "type": "string"
-                },
                 "age": {
                     "type": "number"
+                },
+                "name": {
+                    "type": "string"
                 }
             },
             "required": [
-                "name",
-                "age"
+                "age",
+                "name"
             ],
             "additionalProperties": false
         },
         "InterfaceExtendedA": {
             "type": "object",
             "properties": {
-                "name": {
-                    "type": "string"
-                },
                 "age": {
                     "type": "number"
                 },
                 "extended": {
                     "type": "boolean"
+                },
+                "name": {
+                    "type": "string"
                 }
             },
             "required": [
@@ -57,14 +57,14 @@
             "type": "object",
             "additionalProperties": false,
             "properties": {
-                "c": {
-                    "type": "boolean"
-                },
                 "a": {
                     "type": "string"
                 },
                 "b": {
                     "type": "number"
+                },
+                "c": {
+                    "type": "boolean"
                 }
             },
             "required": [

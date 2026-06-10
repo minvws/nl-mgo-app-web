@@ -4,7 +4,7 @@
         "outDir": "../../out-tsc/mgo-intl/vitest",
         "tsBuildInfoFile": "../../out-tsc/mgo-intl/tsconfig.spec.tsbuildinfo",
         "emitDeclarationOnly": false,
-        "types": ["vitest/globals", "vitest/importMeta", "vitest"]
+        "types": ["vitest/importMeta", "vitest"]
     },
     "include": [
         "vitest.config.ts",

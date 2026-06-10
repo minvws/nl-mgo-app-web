@@ -5,7 +5,7 @@
             "children": [
                 {
                     "id": "r3.nl_core_careplan.period",
-                    "label": "Begin datum",
+                    "label": "Begindatum",
                     "type": "SINGLE_VALUE",
                     "value": {
                         "display": "6 februari 2019"
@@ -23,11 +23,9 @@
                 },
                 {
                     "id": "r3.nl_core_careplan.period",
-                    "label": "Eind datum",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "label": "Einddatum",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_careplan.identifier",
@@ -65,82 +63,62 @@
                 {
                     "id": "r3.nl_core_careplan.activity.nursing_intervention.detail.goal",
                     "label": "Behandeldoel",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_careplan.activity.nursing_intervention.detail.scheduled_timing",
                     "label": "Frequentie",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_careplan.activity.nursing_intervention.detail.reason_reference",
                     "label": "Indicatie",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_careplan.activity.nursing_intervention.detail.description",
                     "label": "Instructie",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_careplan.activity.nursing_intervention.detail.code",
                     "label": "Interventie",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_careplan.activity.nursing_intervention.detail.medical_device",
                     "label": "Medisch hulpmiddel",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_careplan.activity.nursing_intervention.outcome_reference",
                     "label": "Meetwaarde",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_careplan.activity.nursing_intervention.comment",
                     "label": "Opmerkingen",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_careplan.activity.nursing_intervention.detail.performer",
                     "label": "Uitvoerder",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_careplan.activity.nursing_intervention.outcome_codeable_concept",
                     "label": "Zorgresultaat",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         },
@@ -151,18 +129,14 @@
                 {
                     "id": "r3.nl_core_careplan.activity.nursing_intervention.detail.scheduled_timing.repeat.count",
                     "label": "Aantal herhalingen",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_careplan.activity.nursing_intervention.reference",
                     "label": "Aanvrager",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_careplan.activity.nursing_intervention.detail.goal",
@@ -177,26 +151,20 @@
                 {
                     "id": "r3.nl_core_careplan.activity.nursing_intervention.detail.scheduled_timing.repeat.day_of_week",
                     "label": "Dag(en) van de week",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_careplan.activity.nursing_intervention.detail.scheduled_timing.repeat.duration",
                     "label": "Duur van elke gebeurtenis",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_careplan.activity.nursing_intervention.detail.scheduled_timing.repeat.duration_unit",
                     "label": "Duureenheid",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_careplan.activity.nursing_intervention.detail.scheduled_timing.repeat.period_unit",
@@ -217,10 +185,8 @@
                 {
                     "id": "r3.nl_core_careplan.activity.nursing_intervention.detail.scheduled_timing.event",
                     "label": "Gebeurtenistijdstippen",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_careplan.activity.nursing_intervention.detail.reason_reference",
@@ -235,10 +201,8 @@
                 {
                     "id": "r3.nl_core_careplan.activity.nursing_intervention.detail.description",
                     "label": "Instructie",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_careplan.activity.nursing_intervention.detail.scheduled_timing.repeat.period",
@@ -263,26 +227,20 @@
                 {
                     "id": "r3.nl_core_careplan.activity.nursing_intervention.detail.scheduled_timing.repeat.frequency_max",
                     "label": "Maximale frequentie",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_careplan.activity.nursing_intervention.detail.scheduled_timing.repeat.period_max",
                     "label": "Maximale herhalingsperiode",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_careplan.activity.nursing_intervention.detail.scheduled_timing.repeat.countMax",
                     "label": "Maximum aantal herhalingen",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_careplan.activity.nursing_intervention.detail.medical_device",
@@ -307,10 +265,8 @@
                 {
                     "id": "r3.nl_core_careplan.activity.nursing_intervention.detail.scheduled_timing.repeat.when",
                     "label": "Momenten van de dag",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_careplan.activity.nursing_intervention.comment",
@@ -323,42 +279,32 @@
                 {
                     "id": "r3.nl_core_careplan.activity.nursing_intervention.detail.scheduled_timing.repeat.offset",
                     "label": "Tijdsafwijking",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_careplan.activity.nursing_intervention.detail.scheduled_timing.code",
                     "label": "Tijdschema-code",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_careplan.activity.nursing_intervention.detail.scheduled_timing.repeat.time_of_day",
                     "label": "Tijdstip(pen) van de dag",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_careplan.activity.nursing_intervention.detail.performer",
                     "label": "Uitvoerder",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.nl_core_careplan.activity.nursing_intervention.outcome_codeable_concept",
                     "label": "Zorgresultaat",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         }

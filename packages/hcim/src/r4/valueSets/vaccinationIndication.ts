@@ -1,5 +1,5 @@
 /**
- * @see: https://simplifier.net/packages/nictiz.fhir.nl.r4.nl-core/0.11.0-beta.1/files/2628292
+ * @see: https://simplifier.net/packages/nictiz.fhir.nl.r4.immunization/2.0.0/files/2641661
  */
 export const vaccinationIndicationValueSet = [
     {

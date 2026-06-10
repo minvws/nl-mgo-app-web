@@ -26,5 +26,11 @@
   "codes.r3.zib_medication_use.status.on-hold": [
   ],
   "codes.r3.zib_medication_use.status.stopped": [
+  ],
+  "codes.rx.status.completed": [
+  ],
+  "codes.rx.status.entered-in-error": [
+  ],
+  "codes.rx.status.not-done": [
   ]
 }

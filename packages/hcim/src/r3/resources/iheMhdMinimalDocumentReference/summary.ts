@@ -1,9 +1,10 @@
 import { common } from '@minvws/mgo-hcim-ui';
 import { map } from '@minvws/mgo-utils';
 import { SummarySchemaFunction } from '../../../resourceTypes.js';
+import { card } from './card.js';
 import { type IheMhdMinimalDocumentReference } from './iheMhdMinimalDocumentReference.js';
 
-const i18n = 'r3.ihe_mhd_minimal_document_reference';
+export const i18n = 'r3.ihe_mhd_minimal_document_reference';
 
 export const summary: SummarySchemaFunction<IheMhdMinimalDocumentReference> = (
     resource,
@@ -13,10 +14,9 @@ export const summary: SummarySchemaFunction<IheMhdMinimalDocumentReference> = (
 
     return {
         id: i18n,
-        label: resource.content?.[0]?.attachment?.title ?? formatMessage('fhir.unknown'),
+        label: card(resource, context).title,
         children: [
             {
-                id: `summary.${i18n}.default`,
                 children: [
                     ui.instant(`${i18n}.indexed`, resource.indexed),
                     ui.codeableConcept(`${i18n}.type`, resource.type),
@@ -39,7 +39,7 @@ export const summary: SummarySchemaFunction<IheMhdMinimalDocumentReference> = (
                     common.organization(context, context.organization),
                 ],
             },
-            common.summaryOptions(context, i18n, resource),
+            common.summaryOptions(context, resource),
         ],
     };
 };

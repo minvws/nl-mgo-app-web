@@ -104,3 +104,16 @@ test('summary returns default label if context not supplied', () => {
     );
     expect(summary.label).toBe(fhirMessage(i18n));
 });
+
+test('01: card', async () => {
+    const mgoResource = gpLaboratoryResult.parse(input01 as Observation);
+    const card = gpLaboratoryResult.card!(mgoResource, testSchemaContext({ isSummary: true }));
+    await expectJson(card).toMatchFileSnapshot('./fixtures/01/card.snap.json');
+});
+
+test('card returns default label if context not supplied', () => {
+    const mgoResource = gpLaboratoryResult.parse(input01 as Observation);
+    mgoResource.context = undefined;
+    const card = gpLaboratoryResult.card!(mgoResource, testSchemaContext({ isSummary: true }));
+    expect(card.title).toBe(fhirMessage(i18n));
+});

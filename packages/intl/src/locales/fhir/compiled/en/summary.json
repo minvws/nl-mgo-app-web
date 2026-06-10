@@ -1,25 +1,37 @@
 {
+  "summary.group_period": [
+  ],
+  "summary.group_recorded_by": [
+  ],
   "summary.options": [
   ],
   "summary.organization": [
   ],
   "summary.r3.e_afspraak_appointment.group_actor_title": [
   ],
-  "summary.r3.e_afspraak_appointment.show_details": [
-  ],
   "summary.r3.ihe_mhd_minimal_document_reference.group_attachment": [
   ],
   "summary.r3.ihe_mhd_minimal_document_reference.group_author": [
-  ],
-  "summary.r3.ihe_mhd_minimal_document_reference.show_details": [
-  ],
-  "summary.r3.nl_core_patient.group_author": [
   ],
   "summary.r3.nl_core_patient.group_contact_details": [
   ],
   "summary.r3.nl_core_patient.group_contacts": [
   ],
-  "summary.r3.nl_core_patient.show_details": [
+  "summary.r3.zib_alert.group_diagnosed_by": [
+  ],
+  "summary.r3.zib_allergy_intolerance.group_important_data": [
+  ],
+  "summary.r3.zib_family_situation.group_child": [
+  ],
+  "summary.r3.zib_family_situation.group_children": [
+  ],
+  "summary.r3.zib_functional_or_mental_status.code": [
+  ],
+  "summary.r3.zib_functional_or_mental_status.comment": [
+  ],
+  "summary.r3.zib_functional_or_mental_status.group_period": [
+  ],
+  "summary.r3.zib_functional_or_mental_status.value_codeable_concept": [
   ],
   "summary.r3.zib_instructions_for_use": [
   ],
@@ -43,15 +55,11 @@
   ],
   "summary.r3.zib_laboratory_test_result_observation.interpretation": [
   ],
-  "summary.r3.zib_laboratory_test_result_observation.performer": [
-  ],
   "summary.r3.zib_laboratory_test_result_observation.reference_range": [
   ],
   "summary.r3.zib_laboratory_test_result_observation.reference_range.high": [
   ],
   "summary.r3.zib_laboratory_test_result_observation.reference_range.low": [
-  ],
-  "summary.r3.zib_laboratory_test_result_observation.show_details": [
   ],
   "summary.r3.zib_laboratory_test_result_observation.specimen": [
   ],
@@ -65,22 +73,22 @@
   ],
   "summary.r3.zib_medication_use.prescriber": [
   ],
-  "summary.r3.zib_medication_use.show_details": [
-  ],
   "summary.r3.zib_medication_use.status": [
   ],
   "summary.r3.zib_problem.group_about": [
   ],
   "summary.r3.zib_problem.group_body_site": [
   ],
-  "summary.r3.zib_problem.group_health_professional": [
+  "summary.r3.zib_vaccination.vaccine_code": [
   ],
-  "summary.r3.zib_problem.group_period_of_time": [
+  "summary.r3.zib_vaccination_recommendation.group_prescriber": [
   ],
-  "summary.r3.zib_problem.show_details": [
+  "summary.r3.zib_vaccination_recommendation.recommendation.vaccine_code": [
   ],
-  "summary.r4.nl_core_vaccination_event.group_performer": [
+  "summary.r4.imm_vaccination_event.group_performer": [
   ],
-  "summary.r4.nl_core_vaccination_event.show_details": [
+  "summary.r4.imm_vaccination_event.vaccine_code": [
+  ],
+  "summary.show_details": [
   ]
 }

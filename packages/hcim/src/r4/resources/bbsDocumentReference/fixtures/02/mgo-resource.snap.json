@@ -1,0 +1,101 @@
+{
+    "id": "ImageAvailability-DocumentReference-De-Graaff-Image-3-1",
+    "referenceId": "DocumentReference/ImageAvailability-DocumentReference-De-Graaff-Image-3-1",
+    "resourceType": "DocumentReference",
+    "profile": "http://medmij.nl/fhir/StructureDefinition/bbs-DocumentReference",
+    "fhirVersion": "R4",
+    "masterIdentifier": {
+        "_type": "identifier",
+        "use": null,
+        "system": "urn:ietf:rfc:3986",
+        "value": "urn:uuid:e5864703-93bd-46dc-9754-fcd2c0f16489",
+        "type": null
+    },
+    "type": {
+        "_type": "codeableConcept",
+        "text": null,
+        "coding": [
+            {
+                "code": "16831000087101",
+                "display": "MRI van linker bovenbeen",
+                "system": "http://snomed.info/sct"
+            }
+        ]
+    },
+    "subject": {
+        "_type": "reference",
+        "reference": "Patient/ImageAvailability-Patient-De-Graaff",
+        "display": "de Graaff"
+    },
+    "date": {
+        "_type": "dateTime",
+        "value": "2020-03-03T12:00:00+01:00"
+    },
+    "author": [
+        {
+            "_type": "reference",
+            "reference": "PractitionerRole/ImageAvailability-PractitionerRole-Pieterssen",
+            "display": "Pieterssen, Orthopedisch chirurg"
+        },
+        {
+            "_type": "reference",
+            "reference": "Organization/ImageAvailability-Organization-Spaarne",
+            "display": "Stichting Spaarne Gasthuis, Radiologie, Algemeen ziekenhuis"
+        }
+    ],
+    "content": [
+        {
+            "attachment": {
+                "_type": "attachment",
+                "contentType": "application/dicom+json",
+                "language": "nl",
+                "data": null,
+                "url": "https://examplepacs.xis/wado/metadata",
+                "size": null,
+                "hash": null,
+                "title": "MRI van linker bovenbeen",
+                "creation": "2020-03-03T12:00:00+01:00"
+            },
+            "format": {
+                "_type": "coding",
+                "code": "1.2.840.10008.5.1.4.1.1.88.59",
+                "display": null,
+                "system": "http://dicom.nema.org/resources/ontology/DCMUID"
+            }
+        }
+    ],
+    "context": {
+        "period": {
+            "_type": "period",
+            "start": "2020-03-03",
+            "end": null
+        },
+        "facilityType": {
+            "_type": "codeableConcept",
+            "text": null,
+            "coding": [
+                {
+                    "code": "V6",
+                    "display": "Algemeen ziekenhuis",
+                    "system": "http://nictiz.nl/fhir/NamingSystem/organization-type"
+                }
+            ]
+        },
+        "practiceSetting": {
+            "_type": "codeableConcept",
+            "text": null,
+            "coding": [
+                {
+                    "code": "394734003",
+                    "display": "Radiological specialties",
+                    "system": "http://snomed.info/sct"
+                }
+            ]
+        },
+        "sourcePatientInfo": {
+            "_type": "reference",
+            "reference": "Patient/ImageAvailability-Patient-De-Graaff",
+            "display": "de Graaff"
+        }
+    }
+}

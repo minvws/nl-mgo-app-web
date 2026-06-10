@@ -1,0 +1,18 @@
+{
+    "extends": "../../tsconfig.base.lib.json",
+    "compilerOptions": {
+        "rootDir": "src",
+        "outDir": "dist",
+        "tsBuildInfoFile": "../../out-tsc/mgo-dicom/tsconfig.lib.tsbuildinfo",
+        "emitDeclarationOnly": false,
+        "types": [],
+        "lib": ["es2022"]
+    },
+    "include": ["src/**/*.ts"],
+    "references": [
+        {
+            "path": "../utils/tsconfig.lib.json"
+        }
+    ],
+    "exclude": ["src/**/*.test.ts"]
+}

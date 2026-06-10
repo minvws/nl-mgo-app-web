@@ -1,4 +1,16 @@
 {
+  "summary.group_period": [
+    {
+      "type": 0,
+      "value": "Periode"
+    }
+  ],
+  "summary.group_recorded_by": [
+    {
+      "type": 0,
+      "value": "Vastgelegd door"
+    }
+  ],
   "summary.options": [
     {
       "type": 0,
@@ -17,12 +29,6 @@
       "value": "Met wie u de afspraak had"
     }
   ],
-  "summary.r3.e_afspraak_appointment.show_details": [
-    {
-      "type": 0,
-      "value": "Bekijk alle afspraakgegevens"
-    }
-  ],
   "summary.r3.ihe_mhd_minimal_document_reference.group_attachment": [
     {
       "type": 0,
@@ -33,18 +39,6 @@
     {
       "type": 0,
       "value": "Opgesteld door"
-    }
-  ],
-  "summary.r3.ihe_mhd_minimal_document_reference.show_details": [
-    {
-      "type": 0,
-      "value": "Bekijk alle documentgegevens"
-    }
-  ],
-  "summary.r3.nl_core_patient.group_author": [
-    {
-      "type": 0,
-      "value": "Vastgelegd door"
     }
   ],
   "summary.r3.nl_core_patient.group_contact_details": [
@@ -59,10 +53,56 @@
       "value": "Contactpersoon"
     }
   ],
-  "summary.r3.nl_core_patient.show_details": [
+  "summary.r3.zib_alert.group_diagnosed_by": [
     {
       "type": 0,
-      "value": "Bekijk alle persoonsgegevens"
+      "value": "Vastgeled door"
+    }
+  ],
+  "summary.r3.zib_allergy_intolerance.group_important_data": [
+    {
+      "type": 0,
+      "value": "Belangrijke data"
+    }
+  ],
+  "summary.r3.zib_family_situation.group_child": [
+    {
+      "type": 0,
+      "value": "Kind "
+    },
+    {
+      "type": 1,
+      "value": "index"
+    }
+  ],
+  "summary.r3.zib_family_situation.group_children": [
+    {
+      "type": 0,
+      "value": "Kinderen"
+    }
+  ],
+  "summary.r3.zib_functional_or_mental_status.code": [
+    {
+      "type": 0,
+      "value": "Onderwerp"
+    }
+  ],
+  "summary.r3.zib_functional_or_mental_status.comment": [
+    {
+      "type": 0,
+      "value": "Extra uitleg"
+    }
+  ],
+  "summary.r3.zib_functional_or_mental_status.group_period": [
+    {
+      "type": 0,
+      "value": "Belangrijke data"
+    }
+  ],
+  "summary.r3.zib_functional_or_mental_status.value_codeable_concept": [
+    {
+      "type": 0,
+      "value": "Huidige status"
     }
   ],
   "summary.r3.zib_instructions_for_use": [
@@ -108,13 +148,13 @@
   "summary.r3.zib_laboratory_test_result_observation.effective.end": [
     {
       "type": 0,
-      "value": "Eind datum van de uitslag"
+      "value": "Einddatum van de uitslag"
     }
   ],
   "summary.r3.zib_laboratory_test_result_observation.effective.start": [
     {
       "type": 0,
-      "value": "Begin datum van de uitslag"
+      "value": "Begindatum van de uitslag"
     }
   ],
   "summary.r3.zib_laboratory_test_result_observation.group_performer": [
@@ -135,12 +175,6 @@
       "value": "Interpretatie"
     }
   ],
-  "summary.r3.zib_laboratory_test_result_observation.performer": [
-    {
-      "type": 0,
-      "value": "Zorgverlener"
-    }
-  ],
   "summary.r3.zib_laboratory_test_result_observation.reference_range": [
     {
       "type": 0,
@@ -157,12 +191,6 @@
     {
       "type": 0,
       "value": "Minimale waarde"
-    }
-  ],
-  "summary.r3.zib_laboratory_test_result_observation.show_details": [
-    {
-      "type": 0,
-      "value": "Bekijk alle uitslaggegevens"
     }
   ],
   "summary.r3.zib_laboratory_test_result_observation.specimen": [
@@ -201,12 +229,6 @@
       "value": "Zorgverlener"
     }
   ],
-  "summary.r3.zib_medication_use.show_details": [
-    {
-      "type": 0,
-      "value": "Bekijk alle medicijngegevens"
-    }
-  ],
   "summary.r3.zib_medication_use.status": [
     {
       "type": 0,
@@ -225,34 +247,40 @@
       "value": "Anatomische locatie"
     }
   ],
-  "summary.r3.zib_problem.group_health_professional": [
+  "summary.r3.zib_vaccination.vaccine_code": [
     {
       "type": 0,
-      "value": "Vastgelegd door"
+      "value": "Vaccin"
     }
   ],
-  "summary.r3.zib_problem.group_period_of_time": [
+  "summary.r3.zib_vaccination_recommendation.group_prescriber": [
     {
       "type": 0,
-      "value": "Periode"
+      "value": "Aangevraagd door"
     }
   ],
-  "summary.r3.zib_problem.show_details": [
+  "summary.r3.zib_vaccination_recommendation.recommendation.vaccine_code": [
     {
       "type": 0,
-      "value": "Bekijk alle probleem gegevens"
+      "value": "Vaccinatie"
     }
   ],
-  "summary.r4.nl_core_vaccination_event.group_performer": [
+  "summary.r4.imm_vaccination_event.group_performer": [
     {
       "type": 0,
       "value": "Gegeven door"
     }
   ],
-  "summary.r4.nl_core_vaccination_event.show_details": [
+  "summary.r4.imm_vaccination_event.vaccine_code": [
     {
       "type": 0,
-      "value": "Bekijk alle vaccinatiegegevens"
+      "value": "Vaccin"
+    }
+  ],
+  "summary.show_details": [
+    {
+      "type": 0,
+      "value": "Bekijk alle gegevens"
     }
   ]
 }

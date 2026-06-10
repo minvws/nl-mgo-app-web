@@ -6,10 +6,8 @@
                 {
                     "id": "r3.zib_advance_directive.disorder",
                     "label": "Aandoening",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_advance_directive.identifier",
@@ -30,10 +28,8 @@
                 {
                     "id": "r3.zib_advance_directive.consenting_party",
                     "label": "Vertegenwoordiger",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_advance_directive.date_time",

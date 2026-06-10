@@ -1,0 +1,23 @@
+{
+    "extends": "../../tsconfig.base.lib.json",
+    "compilerOptions": {
+        "outDir": "../../out-tsc/mgo-dicom/vitest",
+        "tsBuildInfoFile": "../../out-tsc/mgo-dicom/tsconfig.spec.tsbuildinfo",
+        "emitDeclarationOnly": false,
+        "types": ["vitest/importMeta", "vitest"]
+    },
+    "include": [
+        "vitest.config.ts",
+        "src/**/*.test.ts",
+        "src/**/*.d.ts",
+        "test/**/*.ts",
+        "test/**/*.d.ts",
+        "src/**/*.json"
+    ],
+    "exclude": ["src/**/snapshot.json"],
+    "references": [
+        {
+            "path": "./tsconfig.lib.json"
+        }
+    ]
+}

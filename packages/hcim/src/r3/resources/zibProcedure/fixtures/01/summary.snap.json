@@ -1,0 +1,103 @@
+{
+    "id": "r3.zib_procedure",
+    "label": "Implantation of Swanson prosthesis of knee (procedure)",
+    "children": [
+        {
+            "children": [
+                {
+                    "id": "r3.zib_procedure.code",
+                    "label": "Behandeling",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "Implantation of Swanson prosthesis of knee (procedure) (60159002 in codesysteem http://snomed.info/sct)",
+                            "code": "60159002",
+                            "system": "http://snomed.info/sct"
+                        }
+                    ]
+                },
+                {
+                    "id": "r3.zib_procedure.reason_reference",
+                    "label": "Reden van behandelingen",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "Arthropathy (disorder)"
+                        }
+                    ]
+                },
+                {
+                    "id": "r3.zib_procedure.location",
+                    "label": "Locatie",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                },
+                {
+                    "id": "r3.zib_procedure.focal_device.manipulated",
+                    "label": "Medisch hulpmiddel",
+                    "type": "REFERENCE_VALUE",
+                    "display": "Knee joint prosthesis, device (physical object)",
+                    "reference": "Device/zib-medicaldeviceproduct-01"
+                },
+                {
+                    "id": "r3.zib_procedure.report",
+                    "label": "Resultaat",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                },
+                {
+                    "id": "r3.zib_procedure.performer.actor",
+                    "label": "Uitgevoerd door",
+                    "type": "REFERENCE_VALUE",
+                    "display": "UMCG - Afdeling Orthopedie",
+                    "reference": "Organization/nl-core-organization-02"
+                },
+                {
+                    "id": "r3.zib_procedure.based_on",
+                    "label": "Lichaamsdeel",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                },
+                {
+                    "id": "r3.zib_procedure.performed_period",
+                    "label": "Startdatum behandeling",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "5 juni 2012"
+                    }
+                },
+                {
+                    "id": "r3.zib_procedure.performed_period",
+                    "label": "Einddatum behandeling",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                }
+            ]
+        },
+        {
+            "id": "summary.group_recorded_by",
+            "label": "Vastgelegd door",
+            "children": [
+                {
+                    "id": "summary.organization",
+                    "label": "Zorgaanbieder",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                }
+            ]
+        },
+        {
+            "id": "Opties",
+            "label": "Opties",
+            "excludeFromPrint": true,
+            "children": [
+                {
+                    "id": "summary.show_details",
+                    "type": "REFERENCE_LINK",
+                    "label": "Bekijk alle gegevens",
+                    "reference": "Procedure/zib-procedure-01"
+                }
+            ]
+        }
+    ]
+}

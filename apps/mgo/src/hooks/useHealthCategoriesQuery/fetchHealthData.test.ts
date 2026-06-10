@@ -82,6 +82,7 @@ test('returns mgo resources from the response bundle', async () => {
     } as Bundle);
 
     const result = await fetchHealthData({
+        organizationId: faker.string.uuid(),
         dataServiceId: `${faker.number.int()}`,
         endpointId: faker.lorem.word(),
         resourceEndpoint: faker.internet.url(),
@@ -96,6 +97,7 @@ test('replaces {{today}} in the endpoint path with the current date', async () =
     } as DataServiceEndpointConfig);
 
     await fetchHealthData({
+        organizationId: faker.string.uuid(),
         dataServiceId: `${faker.number.int()}`,
         endpointId: faker.lorem.word(),
         resourceEndpoint: faker.internet.url(),
@@ -109,6 +111,7 @@ test('replaces {{today}} in the endpoint path with the current date', async () =
 test('throws if the response data does not contain a bundle', async () => {
     hoisted.isFhirResource.mockReturnValue(false);
     const args = {
+        organizationId: faker.string.uuid(),
         dataServiceId: `${faker.number.int()}`,
         endpointId: faker.lorem.word(),
         resourceEndpoint: faker.internet.url(),
@@ -124,6 +127,7 @@ test('throws if there is no data service', async () => {
     hoisted.createDataService.mockReturnValue(undefined);
     expect(async () => {
         await fetchHealthData({
+            organizationId: faker.string.uuid(),
             dataServiceId: `${faker.number.int()}`,
             endpointId: faker.lorem.word(),
             resourceEndpoint: faker.internet.url(),
@@ -135,6 +139,7 @@ test('throws if there is no endpoint config', async () => {
     hoisted.getDataServiceEndpointConfig.mockReturnValue(undefined);
     expect(async () => {
         await fetchHealthData({
+            organizationId: faker.string.uuid(),
             dataServiceId: `${faker.number.int()}`,
             endpointId: faker.lorem.word(),
             resourceEndpoint: faker.internet.url(),

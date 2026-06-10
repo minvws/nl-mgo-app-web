@@ -1,0 +1,65 @@
+{
+    "label": "Farmaceutisch product",
+    "children": [
+        {
+            "children": [
+                {
+                    "id": "r4.imm_pharmaceutical_product.batch.lot_number",
+                    "label": "Batchnummer",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                },
+                {
+                    "id": "r4.imm_pharmaceutical_product.form",
+                    "label": "Farmaceutische vorm",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                },
+                {
+                    "id": "r4.imm_pharmaceutical_product.ingredient",
+                    "label": "Ingrediënt",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                },
+                {
+                    "id": "r4.imm_pharmaceutical_product.description",
+                    "label": "Omschrijving",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                },
+                {
+                    "id": "r4.imm_pharmaceutical_product.identifier",
+                    "label": "Serienummer",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                }
+            ]
+        },
+        {
+            "id": "r4.imm_pharmaceutical_product.code",
+            "label": "Code",
+            "children": [
+                {
+                    "id": "r4.imm_pharmaceutical_product.code.text",
+                    "label": "Product code",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "Methotrexaat injvlst 25mg/ml 0,6 ml"
+                    }
+                },
+                {
+                    "id": "r4.imm_pharmaceutical_product.code.coding",
+                    "label": "Product code",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "Methotrexaat injvlst 25mg/ml 0,6 ml (89907 in codesysteem urn:oid:2.16.840.1.113883.2.4.4.1)",
+                            "code": "89907",
+                            "system": "urn:oid:2.16.840.1.113883.2.4.4.1"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

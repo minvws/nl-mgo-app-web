@@ -1,0 +1,147 @@
+{
+    "id": "r3.zib_allergy_intolerance",
+    "label": "Bee venom",
+    "children": [
+        {
+            "children": [
+                {
+                    "id": "r3.zib_allergy_intolerance.code",
+                    "label": "Veroorzakende stof",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "Bee venom (288328004 in codesysteem http://snomed.info/sct)",
+                            "code": "288328004",
+                            "system": "http://snomed.info/sct"
+                        }
+                    ]
+                },
+                {
+                    "id": "r3.zib_allergy_intolerance.category.allergie_categorie_codelijst",
+                    "label": "Soort allergie",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "Allergy to substance (419199007 in codesysteem http://snomed.info/sct)",
+                            "code": "419199007",
+                            "system": "http://snomed.info/sct"
+                        }
+                    ]
+                },
+                {
+                    "id": "r3.zib_allergy_intolerance.criticality.critical_extent_codelist",
+                    "label": "Ernst van de allergie",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "Severe (24484000 in codesysteem http://snomed.info/sct)",
+                            "code": "24484000",
+                            "system": "http://snomed.info/sct"
+                        }
+                    ]
+                },
+                {
+                    "id": "r3.zib_allergy_intolerance.reaction.manifestation",
+                    "label": "Klachten",
+                    "type": "MULTIPLE_GROUPED_VALUES",
+                    "value": [
+                        [
+                            {
+                                "display": "Nausea and vomiting (16932000 in codesysteem http://snomed.info/sct)",
+                                "code": "16932000",
+                                "system": "http://snomed.info/sct"
+                            }
+                        ]
+                    ]
+                },
+                {
+                    "id": "r3.zib_allergy_intolerance.clinical_status.allergie_status_codelijst",
+                    "label": "Heeft u er nog last van",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "Active (active in codesysteem http://hl7.org/fhir/v3/ActStatus)",
+                            "code": "active",
+                            "system": "http://hl7.org/fhir/v3/ActStatus"
+                        }
+                    ]
+                },
+                {
+                    "id": "r3.zib_allergy_intolerance.verification_status",
+                    "label": "Is het vastgesteld?",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "confirmed"
+                    }
+                },
+                {
+                    "id": "r3.zib_allergy_intolerance.note",
+                    "label": "Toelichting",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                }
+            ]
+        },
+        {
+            "id": "summary.r3.zib_allergy_intolerance.group_important_data",
+            "label": "Belangrijke data",
+            "children": [
+                {
+                    "id": "r3.zib_allergy_intolerance.onset_date_time",
+                    "label": "Vastgesteld op",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "8 november 2008"
+                    }
+                },
+                {
+                    "id": "r3.zib_allergy_intolerance.last_occurrence",
+                    "label": "Laatste reactie",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "15 november 2009"
+                    }
+                },
+                {
+                    "id": "r3.zib_allergy_intolerance.reaction.severity.severity_codelist",
+                    "label": "Ernst van de reactie",
+                    "type": "MULTIPLE_GROUPED_VALUES",
+                    "value": [
+                        [
+                            {
+                                "display": "Severe (24484000 in codesysteem http://snomed.info/sct)",
+                                "code": "24484000",
+                                "system": "http://snomed.info/sct"
+                            }
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "summary.group_recorded_by",
+            "label": "Vastgelegd door",
+            "children": [
+                {
+                    "id": "summary.organization",
+                    "label": "Zorgaanbieder",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                }
+            ]
+        },
+        {
+            "id": "Opties",
+            "label": "Opties",
+            "excludeFromPrint": true,
+            "children": [
+                {
+                    "id": "summary.show_details",
+                    "type": "REFERENCE_LINK",
+                    "label": "Bekijk alle gegevens",
+                    "reference": "AllergyIntolerance/zib-allergyintolerance-01"
+                }
+            ]
+        }
+    ]
+}

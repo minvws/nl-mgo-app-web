@@ -28,10 +28,8 @@
                 {
                     "id": "r3.zib_medication_use.repeat_period_cyclical_schedule",
                     "label": "Herhaalperiode cyclisch schema",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_medication_use.identifier",
@@ -49,10 +47,8 @@
                 {
                     "id": "r3.zib_medication_use.information_source",
                     "label": "Informatiebron",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_medication_use.medication_treatment",
@@ -80,18 +76,14 @@
                 {
                     "id": "r3.zib_medication_use.reason_code",
                     "label": "Reden gebruik",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_medication_use.reason_for_change_or_discontinuation_of_use",
                     "label": "Reden wijzigen of stoppen gebruik",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_medication_use.date_asserted",
@@ -104,10 +96,8 @@
                 {
                     "id": "r3.zib_medication_use.note",
                     "label": "Toelichting",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_medication_use.as_agreed_indicator",
@@ -120,10 +110,8 @@
                 {
                     "id": "r3.zib_medication_use.prescriber",
                     "label": "Voorschrijver",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         },
@@ -134,10 +122,8 @@
                 {
                     "id": "r3.zib_medication_use.effective_period",
                     "label": "Einddatum",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_medication_use.effective_period",
@@ -164,18 +150,14 @@
                 {
                     "id": "r3.zib_instructions_for_use.additional_instruction",
                     "label": "Aanvullende instructie",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_administration_schedule.repeat.when",
                     "label": "Dagdeel",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_administration_schedule.repeat.bounds_duration",
@@ -220,18 +202,14 @@
                 {
                     "id": "r3.zib_instructions_for_use.max_dose_per_period",
                     "label": "Maximale dosering",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_administration_schedule.repeat.frequency_max",
                     "label": "Maximum waarde",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_instructions_for_use.text",
@@ -256,26 +234,20 @@
                 {
                     "id": "r3.zib_administration_schedule.repeat.duration",
                     "label": "Toedieninsgduur",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_administration_schedule.repeat.duration_unit",
                     "label": "Toedieninsgduur",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_administration_schedule.repeat.time_of_day",
                     "label": "Toedientijd",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_instructions_for_use.sequence",
@@ -288,18 +260,14 @@
                 {
                     "id": "r3.zib_administration_schedule.repeat.day_of_week",
                     "label": "Weekdagen",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_instructions_for_use.as_needed_codeable_concept",
                     "label": "Zo nodig",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         },
@@ -310,18 +278,14 @@
                 {
                     "id": "r3.zib_instructions_for_use.additional_instruction",
                     "label": "Aanvullende instructie",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_administration_schedule.repeat.when",
                     "label": "Dagdeel",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_administration_schedule.repeat.bounds_duration",
@@ -366,18 +330,14 @@
                 {
                     "id": "r3.zib_instructions_for_use.max_dose_per_period",
                     "label": "Maximale dosering",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_administration_schedule.repeat.frequency_max",
                     "label": "Maximum waarde",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_instructions_for_use.text",
@@ -402,26 +362,20 @@
                 {
                     "id": "r3.zib_administration_schedule.repeat.duration",
                     "label": "Toedieninsgduur",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_administration_schedule.repeat.duration_unit",
                     "label": "Toedieninsgduur",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_administration_schedule.repeat.time_of_day",
                     "label": "Toedientijd",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_instructions_for_use.sequence",
@@ -434,18 +388,14 @@
                 {
                     "id": "r3.zib_administration_schedule.repeat.day_of_week",
                     "label": "Weekdagen",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_instructions_for_use.as_needed_codeable_concept",
                     "label": "Zo nodig",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         }

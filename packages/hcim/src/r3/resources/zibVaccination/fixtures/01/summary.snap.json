@@ -1,0 +1,73 @@
+{
+    "id": "r3.zib_vaccination",
+    "label": "Hepatitis a immunoglobulin",
+    "children": [
+        {
+            "children": [
+                {
+                    "id": "summary.r3.zib_vaccination.vaccine_code",
+                    "label": "Vaccin",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "hepatitis A immunoglobulin",
+                            "code": "J06BB11",
+                            "system": "http://www.whocc.no/atc"
+                        }
+                    ]
+                },
+                {
+                    "id": "r3.zib_vaccination.date",
+                    "label": "Vaccinatie datum",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "9 maart 1999"
+                    }
+                },
+                {
+                    "id": "r3.zib_vaccination.note.text",
+                    "label": "Toelichting",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "Bezoek aan Guatemala"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "summary.r3.zib_vaccination.group_performer",
+            "label": "Vastgelegd door",
+            "children": [
+                {
+                    "id": "r3.zib_vaccination.practitioner.actor",
+                    "label": "Toediener",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "Henk de Vries"
+                    }
+                },
+                {
+                    "id": "summary.organization",
+                    "label": "Zorgaanbieder",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                }
+            ]
+        },
+        {
+            "id": "Opties",
+            "label": "Opties",
+            "excludeFromPrint": true,
+            "children": [
+                {
+                    "id": "summary.show_details",
+                    "type": "REFERENCE_LINK",
+                    "label": "Bekijk alle gegevens",
+                    "reference": "Immunization/zib-vaccination-01"
+                }
+            ]
+        }
+    ]
+}

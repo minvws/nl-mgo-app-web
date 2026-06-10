@@ -1,0 +1,56 @@
+{
+    "id": "r3.zib_vaccination_recommendation",
+    "label": "Hepatitis a immunoglobulin",
+    "children": [
+        {
+            "id": "summary.r3.zib_vaccination_recommendation.recommendation.0",
+            "children": [
+                {
+                    "id": "summary.r3.zib_vaccination_recommendation.recommendation.vaccine_code",
+                    "label": "Vaccinatie",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "hepatitis A immunoglobulin",
+                            "code": "J06BB11",
+                            "system": "http://www.whocc.no/atc"
+                        }
+                    ]
+                },
+                {
+                    "id": "r3.zib_vaccination_recommendation.recommendation.date",
+                    "label": "Gewenste datum hervaccinatie",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "2019"
+                    }
+                }
+            ]
+        },
+        {
+            "id": "summary.r3.zib_vaccination_recommendation.group_prescriber",
+            "label": "Aangevraagd door",
+            "children": [
+                {
+                    "id": "summary.organization",
+                    "label": "Zorgaanbieder",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                }
+            ]
+        },
+        {
+            "id": "Opties",
+            "label": "Opties",
+            "excludeFromPrint": true,
+            "children": [
+                {
+                    "id": "summary.show_details",
+                    "type": "REFERENCE_LINK",
+                    "label": "Bekijk alle gegevens",
+                    "reference": "ImmunizationRecommendation/zib-vaccinationrecommendation-01"
+                }
+            ]
+        }
+    ]
+}

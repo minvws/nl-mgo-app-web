@@ -77,10 +77,8 @@
                 {
                     "id": "r3.zib_problem.category",
                     "label": "Soort klacht",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_problem.onset_date_time",
@@ -93,10 +91,8 @@
                 {
                     "id": "r3.zib_problem.asserter",
                     "label": "Vastgelegd door (zorgverlener)",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_problem.verification_status.verificatie_status_codelijst",

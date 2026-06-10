@@ -4,14 +4,6 @@
         {
             "children": [
                 {
-                    "id": "r3.zib_family_situation.performer",
-                    "label": "Auteur",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
-                },
-                {
                     "id": "r3.zib_family_situation.effective_date_time",
                     "label": "Datum",
                     "type": "SINGLE_VALUE",
@@ -43,6 +35,12 @@
                     "value": {
                         "display": "Beide inwonende kinderen zijn zeer zelfstandig."
                     }
+                },
+                {
+                    "id": "r3.zib_family_situation.performer",
+                    "label": "Zorgverlener",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         },
@@ -59,14 +57,6 @@
                     }
                 },
                 {
-                    "id": "r3.zib_family_situation.component.number_of_children_living_at_home.value_quantity",
-                    "label": "Aantal kinderen inwonend",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "2"
-                    }
-                },
-                {
                     "id": "r3.zib_family_situation.component.family_composition.value_codeable_concept",
                     "label": "Gezinssamenstelling",
                     "type": "MULTIPLE_VALUES",
@@ -77,6 +67,14 @@
                             "system": "http://snomed.info/sct"
                         }
                     ]
+                },
+                {
+                    "id": "r3.zib_family_situation.component.number_of_children_living_at_home.value_quantity",
+                    "label": "Thuiswonende kinderen",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "2"
+                    }
                 },
                 {
                     "id": "r3.zib_family_situation.component.care_responsibility.value_string",
@@ -94,7 +92,7 @@
             "children": [
                 {
                     "id": "r3.zib_family_situation.children.date_time",
-                    "label": "Datum",
+                    "label": "Geboortedatum",
                     "type": "SINGLE_VALUE",
                     "value": {
                         "display": "2 augustus 2009"
@@ -116,7 +114,7 @@
             "children": [
                 {
                     "id": "r3.zib_family_situation.children.date_time",
-                    "label": "Datum",
+                    "label": "Geboortedatum",
                     "type": "SINGLE_VALUE",
                     "value": {
                         "display": "2 april 2011"
@@ -138,7 +136,7 @@
             "children": [
                 {
                     "id": "r3.zib_family_situation.children.date_time",
-                    "label": "Datum",
+                    "label": "Geboortedatum",
                     "type": "SINGLE_VALUE",
                     "value": {
                         "display": "2 april 2006"

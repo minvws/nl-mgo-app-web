@@ -1,0 +1,95 @@
+{
+    "id": "r4.imm_vaccination_event",
+    "label": "Hepatitis a-vaccin",
+    "children": [
+        {
+            "children": [
+                {
+                    "id": "summary.r4.imm_vaccination_event.vaccine_code",
+                    "label": "Vaccin",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "Hepatitis A-vaccin",
+                            "code": "J07BC02",
+                            "system": "http://www.whocc.no/atc"
+                        }
+                    ]
+                },
+                {
+                    "id": "r4.imm_vaccination_event.occurrence_date_time",
+                    "label": "Datum van de vaccinatie",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "3 juni 2012"
+                    }
+                },
+                {
+                    "id": "r4.imm_vaccination_event.protocol_applied.target_disease.target_disease",
+                    "label": "De vaccinatie is tegen deze ziekte",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                },
+                {
+                    "id": "r4.imm_vaccination_event.note.text",
+                    "label": "Extra uitleg",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "Bezoek aan Guatemala."
+                        }
+                    ]
+                },
+                {
+                    "id": "r4.imm_vaccination_event.status",
+                    "label": "Vaccinatie gekregen?",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "Voldaan"
+                    }
+                },
+                {
+                    "id": "r4.imm_pharmaceutical_product.batch.lot_number",
+                    "label": "Batchnummer",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "AW1898"
+                    }
+                }
+            ]
+        },
+        {
+            "id": "summary.r4.imm_vaccination_event.group_performer",
+            "label": "Gegeven door",
+            "children": [
+                {
+                    "id": "fhir.x.performer",
+                    "label": "Zorgverlener",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "Healthcare professional (role)"
+                    }
+                },
+                {
+                    "id": "summary.organization",
+                    "label": "Zorgaanbieder",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                }
+            ]
+        },
+        {
+            "id": "Opties",
+            "label": "Opties",
+            "excludeFromPrint": true,
+            "children": [
+                {
+                    "id": "summary.show_details",
+                    "type": "REFERENCE_LINK",
+                    "label": "Bekijk alle gegevens",
+                    "reference": "Immunization/nl-core-Vaccination-event-02"
+                }
+            ]
+        }
+    ]
+}

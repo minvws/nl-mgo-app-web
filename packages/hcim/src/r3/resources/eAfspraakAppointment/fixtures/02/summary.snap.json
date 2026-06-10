@@ -3,7 +3,6 @@
     "label": "Afspraak",
     "children": [
         {
-            "id": "summary.r3.e_afspraak_appointment.default",
             "children": [
                 {
                     "id": "r3.e_afspraak_appointment.appointment_type",
@@ -19,7 +18,7 @@
                 },
                 {
                     "id": "r3.e_afspraak_appointment.start",
-                    "label": "Begin datum",
+                    "label": "Begindatum",
                     "type": "SINGLE_VALUE",
                     "value": {
                         "display": "1 januari 2018 om 09:00"
@@ -101,9 +100,9 @@
             "excludeFromPrint": true,
             "children": [
                 {
-                    "id": "summary.r3.e_afspraak_appointment.show_details",
+                    "id": "summary.show_details",
                     "type": "REFERENCE_LINK",
-                    "label": "Bekijk alle afspraakgegevens",
+                    "label": "Bekijk alle gegevens",
                     "reference": "Appointment/eafspraak-appointment-01"
                 }
             ]

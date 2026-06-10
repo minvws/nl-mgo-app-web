@@ -3,6 +3,8 @@ import { parse } from '@minvws/mgo-hcim-parse';
 import { generateUiSchema } from '@minvws/mgo-hcim-ui';
 import { map } from '@minvws/mgo-utils';
 import { type ResourceConfig } from '../../../resourceTypes.js';
+import { card } from './card.js';
+import { summary } from './summary.js';
 
 const profile = 'http://nictiz.nl/fhir/StructureDefinition/zib-VaccinationRecommendation'; // NOSONAR
 
@@ -43,4 +45,6 @@ export const zibVaccinationRecommendation = {
     profile,
     parse: parseZibVaccinationRecommendation,
     uiSchema: generateUiSchema,
+    summary,
+    card,
 } satisfies ResourceConfig<'R3', ImmunizationRecommendation, ZibVaccinationRecommendation>;

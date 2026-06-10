@@ -1,0 +1,149 @@
+{
+    "id": "r3.zib_family_situation",
+    "label": "Lives with relatives (finding)",
+    "children": [
+        {
+            "children": [
+                {
+                    "id": "r3.zib_family_situation.component.family_composition.value_codeable_concept",
+                    "label": "Gezinssamenstelling",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "Lives with relatives (finding)",
+                            "code": "160756002",
+                            "system": "http://snomed.info/sct"
+                        }
+                    ]
+                },
+                {
+                    "id": "r3.zib_family_situation.comment",
+                    "label": "Toelichting",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "Beide inwonende kinderen zijn zeer zelfstandig."
+                    }
+                }
+            ]
+        },
+        {
+            "id": "summary.r3.zib_family_situation.group_children",
+            "label": "Kinderen",
+            "children": [
+                {
+                    "id": "r3.zib_family_situation.component.number_of_children.value_quantity",
+                    "label": "Aantal kinderen",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "3"
+                    }
+                },
+                {
+                    "id": "r3.zib_family_situation.component.number_of_children_living_at_home.value_quantity",
+                    "label": "Thuiswonende kinderen",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "2"
+                    }
+                }
+            ]
+        },
+        {
+            "id": "r3.zib_family_situation.children",
+            "label": "Kind 1",
+            "children": [
+                {
+                    "id": "r3.zib_family_situation.children.date_time",
+                    "label": "Geboortedatum",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "2 augustus 2009"
+                    }
+                },
+                {
+                    "id": "r3.zib_family_situation.children.living_at_home",
+                    "label": "Thuiswonend",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "Ja"
+                    }
+                }
+            ]
+        },
+        {
+            "id": "r3.zib_family_situation.children",
+            "label": "Kind 2",
+            "children": [
+                {
+                    "id": "r3.zib_family_situation.children.date_time",
+                    "label": "Geboortedatum",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "2 april 2011"
+                    }
+                },
+                {
+                    "id": "r3.zib_family_situation.children.living_at_home",
+                    "label": "Thuiswonend",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "Ja"
+                    }
+                }
+            ]
+        },
+        {
+            "id": "r3.zib_family_situation.children",
+            "label": "Kind 3",
+            "children": [
+                {
+                    "id": "r3.zib_family_situation.children.date_time",
+                    "label": "Geboortedatum",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "2 april 2006"
+                    }
+                },
+                {
+                    "id": "r3.zib_family_situation.children.living_at_home",
+                    "label": "Thuiswonend",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "Nee"
+                    }
+                }
+            ]
+        },
+        {
+            "id": "summary.group_recorded_by",
+            "label": "Vastgelegd door",
+            "children": [
+                {
+                    "id": "fhir.x.performer",
+                    "label": "Zorgverlener",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                },
+                {
+                    "id": "summary.organization",
+                    "label": "Zorgaanbieder",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                }
+            ]
+        },
+        {
+            "id": "Opties",
+            "label": "Opties",
+            "excludeFromPrint": true,
+            "children": [
+                {
+                    "id": "summary.show_details",
+                    "type": "REFERENCE_LINK",
+                    "label": "Bekijk alle gegevens",
+                    "reference": "Observation/zib-familysituation-01"
+                }
+            ]
+        }
+    ]
+}

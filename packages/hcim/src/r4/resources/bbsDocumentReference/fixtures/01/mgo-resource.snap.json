@@ -1,0 +1,101 @@
+{
+    "id": "ImageAvailability-DocumentReference-Blaak-Image-1-1",
+    "referenceId": "DocumentReference/ImageAvailability-DocumentReference-Blaak-Image-1-1",
+    "resourceType": "DocumentReference",
+    "profile": "http://medmij.nl/fhir/StructureDefinition/bbs-DocumentReference",
+    "fhirVersion": "R4",
+    "masterIdentifier": {
+        "_type": "identifier",
+        "use": null,
+        "system": "urn:ietf:rfc:3986",
+        "value": "urn:uuid:7ce26098-1b2f-4ad8-bd45-d1e931e94ca0",
+        "type": null
+    },
+    "type": {
+        "_type": "codeableConcept",
+        "text": null,
+        "coding": [
+            {
+                "code": "3511000087103",
+                "display": "röntgenfoto van rechter sleutelbeen",
+                "system": "http://snomed.info/sct"
+            }
+        ]
+    },
+    "subject": {
+        "_type": "reference",
+        "reference": "Patient/ImageAvailability-Patient-Blaak",
+        "display": "Pieter Blaak"
+    },
+    "date": {
+        "_type": "dateTime",
+        "value": "2024-05-23T12:00:00+02:00"
+    },
+    "author": [
+        {
+            "_type": "reference",
+            "reference": "PractitionerRole/ImageAvailability-PractitionerRole-De-Pater",
+            "display": "A.C.H. de Pater, Orthopedisch chirurg"
+        },
+        {
+            "_type": "reference",
+            "reference": "Organization/ImageAvailability-Organization-OLVG",
+            "display": "OLVG, Radiologie, Algemeen ziekenhuis"
+        }
+    ],
+    "content": [
+        {
+            "attachment": {
+                "_type": "attachment",
+                "contentType": "application/dicom+json",
+                "language": "nl",
+                "data": null,
+                "url": "https://examplepacs.xis/wado/metadata",
+                "size": null,
+                "hash": null,
+                "title": "röntgenfoto van rechter sleutelbeen",
+                "creation": "2024-05-23T12:00:00+02:00"
+            },
+            "format": {
+                "_type": "coding",
+                "code": "1.2.840.10008.5.1.4.1.1.88.59",
+                "display": null,
+                "system": "http://dicom.nema.org/resources/ontology/DCMUID"
+            }
+        }
+    ],
+    "context": {
+        "period": {
+            "_type": "period",
+            "start": "2024-05-23",
+            "end": null
+        },
+        "facilityType": {
+            "_type": "codeableConcept",
+            "text": null,
+            "coding": [
+                {
+                    "code": "V6",
+                    "display": "Algemeen ziekenhuis",
+                    "system": "http://nictiz.nl/fhir/NamingSystem/organization-type"
+                }
+            ]
+        },
+        "practiceSetting": {
+            "_type": "codeableConcept",
+            "text": null,
+            "coding": [
+                {
+                    "code": "394734003",
+                    "display": "Radiological specialties",
+                    "system": "http://snomed.info/sct"
+                }
+            ]
+        },
+        "sourcePatientInfo": {
+            "_type": "reference",
+            "reference": "Patient/ImageAvailability-Patient-Blaak",
+            "display": "Pieter Blaak"
+        }
+    }
+}

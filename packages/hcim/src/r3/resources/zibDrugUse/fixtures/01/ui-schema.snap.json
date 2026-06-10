@@ -1,0 +1,106 @@
+{
+    "label": "Drugs gebruik",
+    "children": [
+        {
+            "children": [
+                {
+                    "id": "r3.zib_drug_use.value_codeable_concept",
+                    "label": "Drug gebruik status",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "Misused drugs in past (finding) (44870007 in codesysteem http://snomed.info/sct)",
+                            "code": "44870007",
+                            "system": "http://snomed.info/sct"
+                        }
+                    ]
+                },
+                {
+                    "id": "r3.zib_drug_use.identifier",
+                    "label": "Identificatie",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "19a199c7-8fdf-11ec-9837-020000000000"
+                        }
+                    ]
+                },
+                {
+                    "id": "r3.zib_drug_use.subject",
+                    "label": "Onderwerp",
+                    "type": "REFERENCE_VALUE",
+                    "display": "Johan XXX_Helleman",
+                    "reference": "Patient/nl-core-patient-01"
+                },
+                {
+                    "id": "r3.zib_drug_use.effective_period",
+                    "label": "Start datum",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "1981"
+                    }
+                },
+                {
+                    "id": "r3.zib_drug_use.effective_period",
+                    "label": "Stop datum",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "1983"
+                    }
+                },
+                {
+                    "id": "r3.zib_drug_use.comment",
+                    "label": "Toelichting",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "Op feestjes en in uitgaanscircuit."
+                    }
+                },
+                {
+                    "id": "r3.zib_drug_use.performer",
+                    "label": "Zorgverlener",
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
+                }
+            ]
+        },
+        {
+            "id": "r3.zib_drug_use.component",
+            "label": "Onderliggende metingen",
+            "children": [
+                {
+                    "id": "r3.zib_drug_use.component.amount.value_string",
+                    "label": "Hoeveelheid",
+                    "type": "SINGLE_VALUE",
+                    "value": {
+                        "display": "3 times a year"
+                    }
+                },
+                {
+                    "id": "r3.zib_drug_use.component.drug_or_medication_type.value_codeable_concept",
+                    "label": "Middel",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "Amphetamine (703842006 in codesysteem http://snomed.info/sct)",
+                            "code": "703842006",
+                            "system": "http://snomed.info/sct"
+                        }
+                    ]
+                },
+                {
+                    "id": "r3.zib_drug_use.component.route_of_administration.value_codeable_concept",
+                    "label": "Toedieningsweg",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "NASAAL (6 in codesysteem urn:oid:2.16.840.1.113883.2.4.4.9)",
+                            "code": "6",
+                            "system": "urn:oid:2.16.840.1.113883.2.4.4.9"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

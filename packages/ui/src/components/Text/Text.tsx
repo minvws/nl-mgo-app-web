@@ -15,19 +15,7 @@ export type TextProps = TextBaseProps &
           }
         | {
               asChild?: never;
-              as?:
-                  | 'p'
-                  | 'h1'
-                  | 'h2'
-                  | 'h3'
-                  | 'h4'
-                  | 'h5'
-                  | 'h6'
-                  | 'span'
-                  | 'div'
-                  | 'dt'
-                  | 'dd'
-                  | 'nav';
+              as?: 'p' | 'h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6' | 'span' | 'div' | 'nav';
           }
     );
 

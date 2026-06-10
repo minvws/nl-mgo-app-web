@@ -4,16 +4,6 @@
         {
             "children": [
                 {
-                    "id": "r3.zib_body_height.performer",
-                    "label": "Auteur",
-                    "type": "MULTIPLE_VALUES",
-                    "value": [
-                        {
-                            "display": "Vaste Huisarts 1"
-                        }
-                    ]
-                },
-                {
                     "id": "r3.zib_body_height.identifier",
                     "label": "Identificatie",
                     "type": "MULTIPLE_VALUES",
@@ -49,10 +39,8 @@
                 {
                     "id": "r3.zib_body_height.effective_period",
                     "label": "Periode",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.zib_body_height.code",
@@ -78,6 +66,16 @@
                     "value": {
                         "display": "met schoenen aan"
                     }
+                },
+                {
+                    "id": "r3.zib_body_height.performer",
+                    "label": "Zorgverlener",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "Vaste Huisarts 1"
+                        }
+                    ]
                 }
             ]
         }

@@ -16,16 +16,6 @@
                     ]
                 },
                 {
-                    "id": "r3.gp_diagnostic_result.performer",
-                    "label": "Auteur",
-                    "type": "MULTIPLE_VALUES",
-                    "value": [
-                        {
-                            "display": "Dokter Bernard"
-                        }
-                    ]
-                },
-                {
                     "id": "r3.gp_diagnostic_result.code",
                     "label": "Code",
                     "type": "MULTIPLE_VALUES",
@@ -73,10 +63,8 @@
                 {
                     "id": "r3.gp_diagnostic_result.method",
                     "label": "Meetmethode",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.gp_diagnostic_result.subject",
@@ -88,18 +76,14 @@
                 {
                     "id": "r3.gp_diagnostic_result.status.result_status_codelist",
                     "label": "Resultaat status",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.gp_diagnostic_result.comment",
                     "label": "Toelichting",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.gp_diagnostic_result.value_quantity",
@@ -108,6 +92,16 @@
                     "value": {
                         "display": "37.3 Cel"
                     }
+                },
+                {
+                    "id": "r3.gp_diagnostic_result.performer",
+                    "label": "Zorgverlener",
+                    "type": "MULTIPLE_VALUES",
+                    "value": [
+                        {
+                            "display": "Dokter Bernard"
+                        }
+                    ]
                 }
             ]
         },
@@ -125,10 +119,8 @@
                 {
                     "id": "r3.gp_diagnostic_result.related.type",
                     "label": "Type",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         }

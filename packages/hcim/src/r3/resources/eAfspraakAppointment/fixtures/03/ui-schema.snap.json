@@ -19,7 +19,7 @@
                 },
                 {
                     "id": "r3.e_afspraak_appointment.start",
-                    "label": "Begin datum",
+                    "label": "Begindatum",
                     "type": "SINGLE_VALUE",
                     "value": {
                         "display": "1 januari 2018 om 09:00:00 GMT+1"
@@ -93,7 +93,7 @@
                 },
                 {
                     "id": "r3.e_afspraak_appointment.end",
-                    "label": "Eind datum",
+                    "label": "Einddatum",
                     "type": "SINGLE_VALUE",
                     "value": {
                         "display": "1 januari 2018 om 09:45:00 GMT+1"
@@ -189,18 +189,14 @@
                 {
                     "id": "r3.e_afspraak_appointment.participant.required",
                     "label": "Vereist",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.e_afspraak_appointment.participant.type.health_professional_role",
                     "label": "Zorgverlener rol",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         },
@@ -226,10 +222,8 @@
                 {
                     "id": "r3.e_afspraak_appointment.participant.required",
                     "label": "Vereist",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.e_afspraak_appointment.participant.type.health_professional_role",
@@ -269,18 +263,14 @@
                 {
                     "id": "r3.e_afspraak_appointment.participant.required",
                     "label": "Vereist",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 },
                 {
                     "id": "r3.e_afspraak_appointment.participant.type.health_professional_role",
                     "label": "Zorgverlener rol",
-                    "type": "SINGLE_VALUE",
-                    "value": {
-                        "display": "Niet bekend"
-                    }
+                    "type": "EMPTY_VALUE",
+                    "display": "Niet bekend"
                 }
             ]
         }

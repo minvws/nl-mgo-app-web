@@ -19,9 +19,10 @@ test('01: ui-schema', async () => {
     );
 });
 
-test('summary uses fallback when there is no medication reference', async () => {
+test('summary uses fallback when there is no medication reference or id', async () => {
     const mgoResource = zibMedicationUse.parse(inputFhirData01 as MedicationStatement);
     mgoResource.medicationReference = undefined;
+    mgoResource.id = undefined;
     const schema = zibMedicationUse.summary(mgoResource, testSchemaContext({ isSummary: true }));
     expect(schema.label).toEqual(fhirMessage('r3.zib_medication_use'));
 });
