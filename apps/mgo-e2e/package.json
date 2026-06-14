@@ -19,7 +19,7 @@
         "@playwright/test": "1.56.1",
         "@types/node": "^22.19.15",
         "dotenv": "^16.4.7",
-        "esbuild": "^0.25.1",
+        "esbuild": "^0.28.1",
         "esbuild-register": "^3.6.0",
         "type-fest": "^5.5.0",
         "typescript": "^5.4.5"
