@@ -29,7 +29,7 @@
         "escape-string-regexp": "^5.0.0",
         "html-escaper": "^3.0.3",
         "intl-messageformat": "^10.7.15",
-        "markdown-it": "^14.1.1",
+        "markdown-it": "^14.2.0",
         "prettier": "^3.8.1",
         "sanitize-html": ">=2.17.4",
         "type-fest": "^5.5.0",
